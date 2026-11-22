@@ -28,10 +28,22 @@ export function pageAlternates(page: PageKey, guide?: CareGuideId): Record<Local
 
 export const absoluteUrl = (path: string) => new URL(path, siteSettings.origin).href;
 const sharingPhoto = photoSlots.examination;
-export const sharingImage = {
+const practiceImage = {
   url: absoluteUrl(`/images/${sharingPhoto.base}-1600.webp`),
   width: Math.min(1600, sharingPhoto.width),
   height: Math.round(sharingPhoto.height * Math.min(1600, sharingPhoto.width) / sharingPhoto.width),
+};
+
+export const sharingImage = {
+  url: absoluteUrl('/images/og-image.jpg'),
+  width: 1200,
+  height: 630,
+  type: 'image/jpeg',
+  alt: {
+    fr: 'Ophtalmo Luxembourg — Dr M’Hamed EL HIRECH, ophtalmologie à Mamer. Photo du cabinet.',
+    en: 'Ophtalmo Luxembourg — Dr M’Hamed EL HIRECH, ophthalmology in Mamer. Photograph of the practice.',
+    lb: 'Ophtalmo Luxembourg — Dr M’Hamed EL HIRECH, Aenheilkunde zu Mamer. Foto vun der Praxis.',
+  },
 };
 
 /** Only supported identity facts belong here; hours, counts and clinical promises are omitted. */
@@ -94,9 +106,9 @@ export function structuredData(locale: Locale, page: PageKey, guide?: CareGuideI
       {
         '@type': 'ImageObject',
         '@id': imageId,
-        contentUrl: sharingImage.url,
-        width: sharingImage.width,
-        height: sharingImage.height,
+        contentUrl: practiceImage.url,
+        width: practiceImage.width,
+        height: practiceImage.height,
         caption: t.photos.examination,
       },
       {

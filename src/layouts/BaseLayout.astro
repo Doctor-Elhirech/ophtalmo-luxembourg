@@ -77,15 +77,15 @@ if (analyticsId && import.meta.env.PUBLIC_GA_PRIVACY_NOTICE_READY !== 'true') {
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={t.fullName} />
     <meta property="og:image" content={sharingImage.url} />
-    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:type" content={sharingImage.type} />
     <meta property="og:image:width" content={String(sharingImage.width)} />
     <meta property="og:image:height" content={String(sharingImage.height)} />
-    <meta property="og:image:alt" content={t.photos.examination} />
+    <meta property="og:image:alt" content={sharingImage.alt[locale]} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageMeta.title} />
     <meta name="twitter:description" content={pageMeta.description} />
     <meta name="twitter:image" content={sharingImage.url} />
-    <meta name="twitter:image:alt" content={t.photos.examination} />
+    <meta name="twitter:image:alt" content={sharingImage.alt[locale]} />
     <script type="application/ld+json" set:html={graph} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     {analyticsId && <link rel="stylesheet" href={analyticsStyles} />}
