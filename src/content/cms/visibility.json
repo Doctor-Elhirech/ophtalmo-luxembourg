@@ -1,0 +1,9 @@
+{
+  "doctor": true,
+  "expertise": true,
+  "practice": true,
+  "contact": true,
+  "legal": true,
+  "privacy": true,
+  "homepage": ""
+}

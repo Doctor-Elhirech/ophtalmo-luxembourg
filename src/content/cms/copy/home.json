@@ -1,0 +1,322 @@
+{
+  "hero": {
+    "fr": {
+      "eyebrow": "{{brandName}} · Ophtalmologie à Mamer",
+      "line1": "L’attention,",
+      "line2": "à chaque regard.",
+      "intro": "L’ophtalmologie pour les adultes et les enfants, à Mamer.",
+      "provider": "Avec le Dr M’Hamed EL HIRECH",
+      "bookingNote": "Disponibilités et réservation sur Doctena",
+      "caption": "Vue de la rue à Mamer",
+      "coordinate": "110 Route d’Arlon · Luxembourg",
+      "trustCue": "Plus de 500 patients traités"
+    },
+    "en": {
+      "eyebrow": "{{brandName}} · Ophthalmology in Mamer",
+      "line1": "Your vision.",
+      "line2": "Our attention.",
+      "intro": "Eye care for adults and children in Mamer.",
+      "provider": "With Dr M’Hamed EL HIRECH",
+      "bookingNote": "Availability and booking through Doctena",
+      "caption": "Street view in Mamer",
+      "coordinate": "110 Route d’Arlon · Luxembourg",
+      "trustCue": "500+ patients treated"
+    },
+    "lb": {
+      "eyebrow": "{{brandName}} · Aepraxis zu Mamer",
+      "line1": "Är Siicht.",
+      "line2": "Eis Suergfalt.",
+      "intro": "Aebetreiung fir Erwuessener a Kanner zu Mamer.",
+      "provider": "Mam Dr M’Hamed EL HIRECH",
+      "bookingNote": "Fräi Rendez-vousen a Reservatioun iwwer Doctena",
+      "caption": "Stroossebléck zu Mamer",
+      "coordinate": "110 Route d’Arlon · Lëtzebuerg",
+      "trustCue": "Méi wéi 500 Patiente behandelt"
+    }
+  },
+  "introduction": {
+    "fr": {
+      "label": "Une attention personnelle",
+      "title": "Votre regard mérite",
+      "emphasis": "toute notre attention.",
+      "text": "Au cabinet de Mamer, je vous reçois pour prendre soin de votre vision et de la santé de vos yeux. Une consultation permet de faire le point sur votre gêne, votre correction visuelle et les prochaines étapes de votre suivi."
+    },
+    "en": {
+      "label": "Personal attention",
+      "title": "Your vision deserves",
+      "emphasis": "our full attention.",
+      "text": "At my practice in Mamer, I welcome you for the care of your vision and eye health. Your consultation is a chance to discuss what is troubling you, your visual correction and the next steps in your care. Consultations are available in English and French."
+    },
+    "lb": {
+      "label": "Perséinlech Betreiung",
+      "title": "Zäit fir Är Aen.",
+      "emphasis": "Opmierksam fir Iech.",
+      "text": "A menger Praxis zu Mamer empfänken ech Iech fir Är Siicht an d’Gesondheet vun Ären Aen. Bei der Consultatioun schwätze mir iwwer Är Problemer mat den Aen, Är Siichtkorrektur an déi nächst Schrëtt an Ärer Betreiung."
+    }
+  },
+  "doctorSection": {
+    "fr": {
+      "label": "Votre ophtalmologue",
+      "nameFirst": "Dr M’Hamed",
+      "nameLast": "EL HIRECH",
+      "role": "Médecin ophtalmologue",
+      "title": "Un parcours médical.",
+      "emphasis": "Une présence attentive.",
+      "qualifications": [
+        "Diplômé de la Faculté de médecine de Besançon, France",
+        "Ancien assistant des hôpitaux et praticien hospitalier",
+        "Ancien attaché des hôpitaux de Paris"
+      ],
+      "caption": "Au cabinet · Espace de consultation",
+      "source": "Parcours publié sur Doctena",
+      "profilesLabel": "Profils professionnels",
+      "doctenaProfile": "Profil sur Doctena",
+      "doctiproProfile": "Profil sur Doctipro"
+    },
+    "en": {
+      "label": "Your ophthalmologist",
+      "nameFirst": "Dr M’Hamed",
+      "nameLast": "EL HIRECH",
+      "role": "Ophthalmologist",
+      "title": "Medical expertise.",
+      "emphasis": "Personal attention.",
+      "qualifications": [
+        "Graduate of the Faculty of Medicine of Besançon, France",
+        "Former hospital assistant and hospital practitioner",
+        "Former hospital attaché in Paris"
+      ],
+      "caption": "At the practice · Consultation space",
+      "source": "Professional background published on Doctena",
+      "profilesLabel": "Professional profiles",
+      "doctenaProfile": "Profile on Doctena",
+      "doctiproProfile": "Profile on Doctipro"
+    },
+    "lb": {
+      "label": "Ären Aendokter",
+      "nameFirst": "Dr M’Hamed",
+      "nameLast": "EL HIRECH",
+      "role": "Aendokter",
+      "title": "Medezinesch Erfarung.",
+      "emphasis": "Perséinlech Betreiung.",
+      "qualifications": [
+        "Ofschloss op der medezinescher Fakultéit zu Besançon, Frankräich",
+        "Fréiere Spidolsassistent a Spidolsdokter",
+        "Fréier als « attaché des hôpitaux de Paris » täteg"
+      ],
+      "caption": "An der Praxis · Consultatiounsraum",
+      "source": "Beruffleche Wee op Doctena publizéiert",
+      "profilesLabel": "Berufflech Profiller",
+      "doctenaProfile": "Profil op Doctena",
+      "doctiproProfile": "Profil op Doctipro"
+    }
+  },
+  "expertiseSection": {
+    "fr": {
+      "label": "Les domaines de consultation",
+      "title": "À chaque âge,",
+      "emphasis": "votre vision.",
+      "intro": "Les domaines de consultation de votre ophtalmologue à Mamer.",
+      "items": [
+        {
+          "name": "Ophtalmologie générale",
+          "detail": "Consultation ophtalmologique"
+        },
+        {
+          "name": "Ophtalmologie pédiatrique",
+          "detail": "Vision et développement de l’enfant"
+        },
+        {
+          "name": "Lunettes & lentilles",
+          "detail": "Correction optique"
+        },
+        {
+          "name": "Chirurgie de la cataracte",
+          "detail": "Prise en charge chirurgicale"
+        },
+        {
+          "name": "Chirurgie de la myopie",
+          "detail": "Prise en charge chirurgicale"
+        },
+        {
+          "name": "Chirurgie du strabisme",
+          "detail": "Prise en charge chirurgicale"
+        }
+      ]
+    },
+    "en": {
+      "label": "Areas of expertise",
+      "title": "At every age,",
+      "emphasis": "your vision.",
+      "intro": "Explore the care areas of your ophthalmologist in Mamer.",
+      "items": [
+        {
+          "name": "General ophthalmology",
+          "detail": "Eye consultations"
+        },
+        {
+          "name": "Paediatric ophthalmology",
+          "detail": "Children’s vision and visual development"
+        },
+        {
+          "name": "Glasses & contact lenses",
+          "detail": "Vision correction"
+        },
+        {
+          "name": "Cataract surgery",
+          "detail": "Surgical care"
+        },
+        {
+          "name": "Myopia surgery",
+          "detail": "Surgical care"
+        },
+        {
+          "name": "Strabismus surgery",
+          "detail": "Surgical care"
+        }
+      ]
+    },
+    "lb": {
+      "label": "Beräicher vun der Aebetreiung",
+      "title": "Fir all Alter,",
+      "emphasis": "Är Siicht.",
+      "intro": "Entdeckt d’Fachberäicher vun Ärem Aendokter zu Mamer.",
+      "items": [
+        {
+          "name": "Allgemeng Ophtalmologie",
+          "detail": "Consultatiounen iwwer d’Aen an d’Siicht"
+        },
+        {
+          "name": "Ophtalmologie fir Kanner",
+          "detail": "Siicht a visuell Entwécklung vum Kand"
+        },
+        {
+          "name": "Brëller & Kontaktlënsen",
+          "detail": "Korrektur vun der Siicht"
+        },
+        {
+          "name": "Kataraktchirurgie",
+          "detail": "Chirurgesch Behandlung"
+        },
+        {
+          "name": "Chirurgie bei Kuerzsiichtegkeet",
+          "detail": "Chirurgesch Behandlung"
+        },
+        {
+          "name": "Chirurgie bei Schielen",
+          "detail": "Chirurgesch Behandlung"
+        }
+      ]
+    }
+  },
+  "practiceSection": {
+    "fr": {
+      "label": "Le cabinet",
+      "title": "Avant votre visite,",
+      "emphasis": "entrez un instant.",
+      "intro": "Quelques vues du cabinet et de ses espaces de consultation, au 110 Route d’Arlon à Mamer.",
+      "more": "Préparer votre visite",
+      "view": "Voir les photographies",
+      "captions": [
+        "La façade",
+        "La salle d’examen",
+        "Un autre regard sur le cabinet"
+      ],
+      "attribution": "Photographies du cabinet fournies depuis Google Maps"
+    },
+    "en": {
+      "label": "The practice",
+      "title": "Before your visit,",
+      "emphasis": "take a look inside.",
+      "intro": "Explore the practice and its consultation spaces at 110 Route d’Arlon in Mamer.",
+      "more": "Plan your visit",
+      "view": "View the photographs",
+      "captions": [
+        "The facade",
+        "The examination room",
+        "Another view of the practice"
+      ],
+      "attribution": "Practice photographs supplied from Google Maps"
+    },
+    "lb": {
+      "label": "D’Praxis",
+      "title": "Ier Dir kommt,",
+      "emphasis": "kuckt Iech emol ëm.",
+      "intro": "Entdeckt d’Praxis an hir Consultatiounsraim op der 110 Route d’Arlon zu Mamer.",
+      "more": "Äre Besuch virbereeden",
+      "view": "Fotoen ukucken",
+      "captions": [
+        "D’Fassad",
+        "Den Ënnersichungsraum",
+        "Eng aner Vue op d’Praxis"
+      ],
+      "attribution": "Fotoe vun der Praxis iwwer Google Maps zur Verfügung gestallt"
+    }
+  },
+  "reviews": {
+    "fr": {
+      "label": "La parole aux patients",
+      "title": "Une expérience",
+      "emphasis": "qui se partage.",
+      "openQuote": "« ",
+      "closeQuote": " »",
+      "ratingLabel": "Avis Google",
+      "liveAction": "Voir les avis actuels sur Google Maps",
+      "source": "Avis Google",
+      "verifiedTag": "Avis vérifié Google",
+      "starsAria": "5 étoiles sur 5",
+      "pauseLabel": "Mettre en pause le défilement automatique",
+      "resumeLabel": "Reprendre le défilement automatique",
+      "pauseText": "Pause",
+      "resumeText": "Reprendre",
+      "note": "Extraits d’avis Google, affichés dans la langue de cette page. Consultez les avis d’origine via les liens ci-dessus."
+    },
+    "en": {
+      "label": "In our patients’ words",
+      "title": "An experience",
+      "emphasis": "worth sharing.",
+      "openQuote": "“",
+      "closeQuote": "”",
+      "ratingLabel": "Google reviews",
+      "liveAction": "See current reviews on Google Maps",
+      "source": "Google review",
+      "verifiedTag": "Verified Google review",
+      "starsAria": "5 out of 5 stars",
+      "pauseLabel": "Pause automatic scrolling",
+      "resumeLabel": "Resume automatic scrolling",
+      "pauseText": "Pause",
+      "resumeText": "Resume",
+      "note": "Excerpts from Google reviews, shown in this page’s language. Read the original reviews using the links above."
+    },
+    "lb": {
+      "label": "Dat soe Patienten",
+      "title": "Eng Erfarung,",
+      "emphasis": "déi gedeelt gëtt.",
+      "openQuote": "„",
+      "closeQuote": "“",
+      "ratingLabel": "Google-Bewäertungen",
+      "liveAction": "Aktuell Bewäertungen op Google Maps kucken",
+      "source": "Google-Bewäertung",
+      "verifiedTag": "Verifizéiert Google-Bewäertung",
+      "starsAria": "5 vu 5 Stären",
+      "pauseLabel": "Automatescht Scrollen pauséieren",
+      "resumeLabel": "Automatescht Scrollen weiderféieren",
+      "pauseText": "Paus",
+      "resumeText": "Weider",
+      "note": "Auszich aus Google-Bewäertungen an der Sprooch vun dëser Säit. Déi ursprénglech Bewäertunge fannt Dir iwwer d’Linken hei uewen."
+    }
+  },
+  "homeMeta": {
+    "fr": {
+      "title": "Ophtalmologue à Mamer, Luxembourg | Dr M’Hamed EL HIRECH",
+      "description": "Le Dr M’Hamed EL HIRECH, ophtalmologue à Mamer, au Luxembourg, reçoit adultes et enfants. Consultez les disponibilités et réservez en ligne."
+    },
+    "en": {
+      "title": "Ophthalmologist in Mamer, Luxembourg | Dr M’Hamed EL HIRECH",
+      "description": "Dr M’Hamed EL HIRECH provides eye consultations for adults and children in Mamer, Luxembourg. View the practice and book an appointment online."
+    },
+    "lb": {
+      "title": "Aendokter zu Mamer, Lëtzebuerg | Dr M’Hamed EL HIRECH",
+      "description": "Den Dr M’Hamed EL HIRECH empfänkt Erwuessener a Kanner a senger Aepraxis zu Mamer, Lëtzebuerg. Kuckt déi fräi Rendez-vousen a reservéiert online."
+    }
+  }
+}

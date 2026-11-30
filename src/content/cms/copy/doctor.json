@@ -1,0 +1,135 @@
+{
+  "doctorPage": {
+    "fr": {
+      "label": "Votre ophtalmologue à Mamer",
+      "title": "Un parcours médical.",
+      "emphasis": "Une présence attentive.",
+      "intro": "Je suis le Dr M’Hamed EL HIRECH, médecin spécialiste en ophtalmologie à Mamer. Je vous accueille pour la vision et la santé des yeux, avec une prise en charge adaptée à votre situation.",
+      "photoLabel": "Au cabinet, à Mamer",
+      "photoNote": "Le bureau de consultation du cabinet au 110 Route d’Arlon.",
+      "profileTitle": "Votre médecin spécialiste",
+      "profileText": "Diplômé de la Faculté de médecine de Besançon, j’ai exercé comme assistant des hôpitaux, praticien hospitalier et attaché des hôpitaux de Paris. Aujourd’hui, je reçois adultes et enfants dans mon cabinet de Mamer.",
+      "profilesTitle": "Retrouvez mes profils professionnels",
+      "proofLabel": "Formation & exercice",
+      "proofTitle": "Un parcours au service de votre vision.",
+      "proofIntro": "Une formation médicale à Besançon, une expérience hospitalière en France et un exercice inscrit au registre du Collège médical du Luxembourg.",
+      "evidence": [
+        {
+          "title": "Formation médicale",
+          "description": "Diplômé de la Faculté de médecine de Besançon, en France. Mon parcours est présenté sur mon profil professionnel Doctena.",
+          "sourceLabel": "Parcours sur Doctena",
+          "sourceUrl": "https://www.doctena.lu/fr/practitioner/cabinet-ophtalmologique-mamer"
+        },
+        {
+          "title": "Expérience hospitalière",
+          "description": "Ancien assistant des hôpitaux et praticien hospitalier, j’ai également exercé comme attaché des hôpitaux de Paris.",
+          "sourceLabel": "Profil professionnel",
+          "sourceUrl": "https://www.doctena.lu/fr/practitioner/cabinet-ophtalmologique-mamer"
+        },
+        {
+          "title": "Inscription professionnelle",
+          "description": "Inscrit au Collège médical du Luxembourg en qualité de médecin spécialiste en ophtalmologie, avec un cabinet à Mamer.",
+          "sourceLabel": "Registre du Collège médical",
+          "sourceUrl": "https://collegemedical.lu/fr/professionals?id=44"
+        }
+      ],
+      "viewDoctena": "Voir le profil Doctena",
+      "viewDoctipro": "Voir le profil Doctipro",
+      "nextLabel": "Poursuivre la découverte",
+      "nextTitle": "Explorez les domaines de consultation.",
+      "nextCare": "Voir les expertises"
+    },
+    "en": {
+      "label": "Your ophthalmologist in Mamer",
+      "title": "Medical expertise.",
+      "emphasis": "Personal attention.",
+      "intro": "I’m Dr M’Hamed EL HIRECH, a specialist ophthalmologist in Mamer, Luxembourg. I welcome you for eye care tailored to your situation, with consultations available in English and French.",
+      "photoLabel": "At the practice in Mamer",
+      "photoNote": "The consultation office at 110 Route d’Arlon.",
+      "profileTitle": "Your eye specialist",
+      "profileText": "I graduated from the Faculty of Medicine of Besançon and worked as a hospital assistant and hospital practitioner. I was also a hospital attaché in Paris. Today, I see adults and children at my practice in Mamer.",
+      "profilesTitle": "Explore my professional profiles",
+      "proofLabel": "Training & professional practice",
+      "proofTitle": "A background in eye care.",
+      "proofIntro": "Medical training in Besançon, hospital experience in France and registration with Luxembourg’s Collège médical.",
+      "evidence": [
+        {
+          "title": "Medical training",
+          "description": "A graduate of the Faculty of Medicine of Besançon, France. My professional background is presented on my Doctena profile.",
+          "sourceLabel": "Background on Doctena",
+          "sourceUrl": "https://www.doctena.lu/fr/practitioner/cabinet-ophtalmologique-mamer"
+        },
+        {
+          "title": "Hospital experience",
+          "description": "Previously a hospital assistant and hospital practitioner, I also worked as a hospital attaché in Paris.",
+          "sourceLabel": "Professional profile",
+          "sourceUrl": "https://www.doctena.lu/fr/practitioner/cabinet-ophtalmologique-mamer"
+        },
+        {
+          "title": "Professional registration",
+          "description": "Registered with Luxembourg’s Collège médical as a specialist in ophthalmology, with a practice in Mamer.",
+          "sourceLabel": "Collège médical register",
+          "sourceUrl": "https://collegemedical.lu/fr/professionals?id=44"
+        }
+      ],
+      "viewDoctena": "View Doctena profile",
+      "viewDoctipro": "View Doctipro profile",
+      "nextLabel": "Continue exploring",
+      "nextTitle": "Explore the areas of care.",
+      "nextCare": "View care areas"
+    },
+    "lb": {
+      "label": "Ären Aendokter zu Mamer",
+      "title": "Medezinesch Erfarung.",
+      "emphasis": "Perséinlech Betreiung.",
+      "intro": "Ech sinn den Dr M’Hamed EL HIRECH, Aendokter zu Mamer, Lëtzebuerg. Ech empfänken Iech fir eng Aebetreiung, déi op Är Situatioun ofgestëmmt ass.",
+      "photoLabel": "An der Praxis zu Mamer",
+      "photoNote": "De Consultatiounsbüro vun der Praxis op der 110 Route d’Arlon.",
+      "profileTitle": "Ären Aespezialist",
+      "profileText": "Ech hunn op der medezinescher Fakultéit zu Besançon ofgeschloss a war als Spidolsassistent, Spidolsdokter an als « attaché des hôpitaux de Paris » täteg. Haut empfänken ech Erwuessener a Kanner a menger Praxis zu Mamer.",
+      "profilesTitle": "Meng berufflech Profiller",
+      "proofLabel": "Ausbildung & berufflech Praxis",
+      "proofTitle": "Erfarung fir Är Aegesondheet.",
+      "proofIntro": "Eng medezinesch Ausbildung zu Besançon, Spidolserfarung a Frankräich an eng Aschreiwung beim Collège médical vu Lëtzebuerg.",
+      "evidence": [
+        {
+          "title": "Medezinesch Ausbildung",
+          "description": "Ofschloss op der medezinescher Fakultéit zu Besançon, a Frankräich. Mäi beruffleche Parcours steet op mengem Doctena-Profil.",
+          "sourceLabel": "Parcours op Doctena",
+          "sourceUrl": "https://www.doctena.lu/fr/practitioner/cabinet-ophtalmologique-mamer"
+        },
+        {
+          "title": "Spidolserfarung",
+          "description": "Fréier Spidolsassistent a Spidolsdokter, souwéi als « attaché des hôpitaux de Paris » täteg.",
+          "sourceLabel": "Beruffleche Profil",
+          "sourceUrl": "https://www.doctena.lu/fr/practitioner/cabinet-ophtalmologique-mamer"
+        },
+        {
+          "title": "Berufflech Aschreiwung",
+          "description": "Beim Collège médical vu Lëtzebuerg als Fachdokter fir Ophtalmologie ageschriwwen, mat enger Praxis zu Mamer.",
+          "sourceLabel": "Register vum Collège médical",
+          "sourceUrl": "https://collegemedical.lu/fr/professionals?id=44"
+        }
+      ],
+      "viewDoctena": "Doctena-Profil ukucken",
+      "viewDoctipro": "Doctipro-Profil ukucken",
+      "nextLabel": "Méi entdecken",
+      "nextTitle": "Entdeckt d’Beräicher vun der Aebetreiung.",
+      "nextCare": "Leeschtungen ukucken"
+    }
+  },
+  "doctorMeta": {
+    "fr": {
+      "title": "Dr M’Hamed EL HIRECH | Ophtalmologue à Mamer",
+      "description": "Découvrez le parcours du Dr M’Hamed EL HIRECH, ophtalmologue à Mamer : formation à Besançon, expérience hospitalière en France et profils professionnels."
+    },
+    "en": {
+      "title": "Dr M’Hamed EL HIRECH | Ophthalmologist in Mamer",
+      "description": "Meet Dr M’Hamed EL HIRECH, ophthalmologist in Mamer, Luxembourg. Explore his training in Besançon, hospital background in France and professional profiles."
+    },
+    "lb": {
+      "title": "Dr M’Hamed EL HIRECH | Aendokter zu Mamer",
+      "description": "Léiert den Dr M’Hamed EL HIRECH, Aendokter zu Mamer, kennen: seng Ausbildung zu Besançon, seng Spidolserfarung a Frankräich a seng berufflech Profiller."
+    }
+  }
+}

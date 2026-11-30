@@ -1,29 +1,41 @@
 import { practice, photoSlots, siteSettings } from './practice';
-import { localePath, locales, pageKeys, translations, type Locale, type PageKey } from '../content/translations';
-import { careGuideIds, careGuides, careGuidePath, type CareGuideId } from '../content/care-guides';
+import { localePath, locales, pageEnabled, pageKeysPublished, translations, type Locale, type PageKey } from '../content/translations';
+import { publishedGuides, careGuidePath, type PublishedGuide } from '../content/care-guides';
+import { customHomepage, customPages, customPagePath, type PublishedPage } from '../content/custom-pages';
+import photoChoices from '../content/cms/photos.json';
 
-export interface SeoRoute {
+export type SeoRoute = {
   locale: Locale;
-  page: PageKey;
-  guide?: CareGuideId;
   path: string;
-}
+} & (
+  | { page: PageKey; guide?: never; custom?: never }
+  | { page: 'expertise'; guide: PublishedGuide; custom?: never }
+  | { page: 'home' | 'custom'; guide?: never; custom: PublishedPage }
+);
 
 export const seoRoutes: SeoRoute[] = locales.flatMap((locale) => [
-  ...pageKeys.map((page) => ({ locale, page, path: localePath(locale, page) })),
-  ...careGuideIds.map((guide) => ({ locale, page: 'expertise' as const, guide, path: careGuidePath(locale, guide) })),
+  ...pageKeysPublished.map((page) => {
+    const path = localePath(locale, page);
+    return page === 'home' && customHomepage ? { locale, page, path, custom: customHomepage } : { locale, page, path };
+  }),
+  ...publishedGuides.map((guide) => ({ locale, page: 'expertise' as const, guide, path: careGuidePath(locale, guide) })),
+  ...customPages.filter(({ id }) => id !== customHomepage?.id)
+    .map((custom) => ({ locale, page: 'custom' as const, custom, path: customPagePath(locale, custom) })),
 ]);
 
-export function pagePath(locale: Locale, page: PageKey, guide?: CareGuideId) {
-  return guide ? careGuidePath(locale, guide) : localePath(locale, page);
+export function pageAlternates(route: SeoRoute): Record<Locale, string> {
+  const path = (locale: Locale) => {
+    if (route.custom) return customPagePath(locale, route.custom);
+    if (route.guide) return careGuidePath(locale, route.guide);
+    return localePath(locale, route.page);
+  };
+  return { fr: path('fr'), en: path('en'), lb: path('lb') };
 }
 
-export function pageAlternates(page: PageKey, guide?: CareGuideId): Record<Locale, string> {
-  return {
-    fr: pagePath('fr', page, guide),
-    en: pagePath('en', page, guide),
-    lb: pagePath('lb', page, guide),
-  };
+export function pageMetadata(route: SeoRoute) {
+  if (route.custom) return route.custom.translation[route.locale];
+  if (route.guide) return route.guide.translation[route.locale];
+  return translations[route.locale].pageMeta[route.page];
 }
 
 export const absoluteUrl = (path: string) => new URL(path, siteSettings.origin).href;
@@ -35,28 +47,24 @@ const practiceImage = {
 };
 
 export const sharingImage = {
-  url: absoluteUrl('/images/og-image.jpg'),
+  url: absoluteUrl(photoChoices.sharing ? '/images/cms-sharing.jpg' : '/images/og-image.jpg'),
   width: 1200,
   height: 630,
   type: 'image/jpeg',
-  alt: {
-    fr: 'Ophtalmo Luxembourg — Dr M’Hamed EL HIRECH, ophtalmologie à Mamer. Photo du cabinet.',
-    en: 'Ophtalmo Luxembourg — Dr M’Hamed EL HIRECH, ophthalmology in Mamer. Photograph of the practice.',
-    lb: 'Ophtalmo Luxembourg — Dr M’Hamed EL HIRECH, Aenheilkunde zu Mamer. Foto vun der Praxis.',
-  },
 };
 
 /** Only supported identity facts belong here; hours, counts and clinical promises are omitted. */
-export function structuredData(locale: Locale, page: PageKey, guide?: CareGuideId) {
+export function structuredData(route: SeoRoute) {
+  const { locale, page, guide } = route;
   const t = translations[locale];
-  const guideContent = guide ? careGuides[locale][guide] : undefined;
-  const metadata = guideContent ?? t.pageMeta[page];
+  const guideContent = guide?.translation[locale];
+  const metadata = pageMetadata(route);
   // Use the same sources readers can open on the guide, without claiming clinical review.
   const citations = guideContent
     ? [...new Set([...guideContent.sections, ...guideContent.questions]
       .flatMap(({ source }) => source ? [source.url] : []))]
     : [];
-  const url = absoluteUrl(pagePath(locale, page, guide));
+  const url = absoluteUrl(route.path);
   const practiceId = absoluteUrl('/#practice');
   const doctorId = absoluteUrl('/#doctor');
   const websiteId = absoluteUrl('/#website');
@@ -64,11 +72,13 @@ export function structuredData(locale: Locale, page: PageKey, guide?: CareGuideI
   const pageId = `${url}#webpage`;
   const breadcrumbId = `${url}#breadcrumb`;
   const breadcrumbs = [{ '@type': 'ListItem', position: 1, name: t.nav.home, item: absoluteUrl(localePath(locale)) }];
-  if (page !== 'home') {
+  if (page === 'custom') {
+    breadcrumbs.push({ '@type': 'ListItem', position: 2, name: metadata.title, item: url });
+  } else if (page !== 'home' && pageEnabled(page)) {
     breadcrumbs.push({ '@type': 'ListItem', position: 2, name: t.nav[page], item: absoluteUrl(localePath(locale, page)) });
   }
-  if (guide) {
-    breadcrumbs.push({ '@type': 'ListItem', position: 3, name: careGuides[locale][guide].name, item: url });
+  if (guideContent) {
+    breadcrumbs.push({ '@type': 'ListItem', position: breadcrumbs.length + 1, name: guideContent.name, item: url });
   }
 
   return {
@@ -85,8 +95,8 @@ export function structuredData(locale: Locale, page: PageKey, guide?: CareGuideI
         address: {
           '@type': 'PostalAddress',
           streetAddress: practice.address.street,
-          addressLocality: 'Mamer',
-          postalCode: '8210',
+          addressLocality: practice.address.postalCity.replace(/^[A-Z-]*\d+\s*/, ''),
+          postalCode: practice.address.postalCity.match(/\d+/)?.[0],
           addressCountry: 'LU',
         },
         medicalSpecialty: 'https://schema.org/Ophthalmologic',
@@ -99,7 +109,7 @@ export function structuredData(locale: Locale, page: PageKey, guide?: CareGuideI
         '@id': doctorId,
         name: practice.doctor,
         jobTitle: t.doctorSection.role,
-        url: absoluteUrl(localePath(locale, 'doctor')),
+        ...(pageEnabled('doctor') ? { url: absoluteUrl(localePath(locale, 'doctor')) } : {}),
         worksFor: { '@id': practiceId },
         sameAs: [practice.profileUrl, practice.doctipro.fr.profileUrl],
       },

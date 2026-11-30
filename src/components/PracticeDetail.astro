@@ -1,28 +1,28 @@
 ---
 import type { Locale, Translation } from '../content/translations';
-import { localePath } from '../content/translations';
+import { localePath, pageEnabled } from '../content/translations';
 import PracticeGallery from './PracticeGallery.astro';
 import BookingOptions from './BookingOptions.astro';
 import Journey from './Journey.astro';
 import Arrow from './Arrow.astro';
-import imageMetadata from '../config/image-metadata.json';
+import { entrancePhoto } from '../config/practice';
 interface Props { t: Translation; locale: Locale }
 const { t, locale } = Astro.props;
-const entrancePhoto = imageMetadata['entrance-detail'];
+const entranceHref = '/images/' + entrancePhoto.base + '.webp';
 ---
 
 <section class="practice-arrival container" aria-labelledby="practice-arrival-title">
   <figure class="practice-arrival-media">
     <a
       class="practice-arrival-photo gallery-open"
-      href="/images/entrance-detail.webp"
+      href={entranceHref}
       data-photo-alt={t.practicePage.entranceDetailAlt}
       data-photo-caption={t.practicePage.entranceDetailCaption}
       aria-label={`${t.accessibility.openPhoto} — ${t.practicePage.entrancePhotoLabel}: ${t.practicePage.entranceDetailCaption}`}
     >
       <div class="photo" style={`--photo-ratio: ${entrancePhoto.width} / ${entrancePhoto.height}`}>
         <img
-          src="/images/entrance-detail.webp"
+          src={entranceHref}
           width={entrancePhoto.width}
           height={entrancePhoto.height}
           alt={t.practicePage.entranceDetailAlt}
@@ -45,9 +45,9 @@ const entrancePhoto = imageMetadata['entrance-detail'];
       <a class="text-link" href={t.directionsUrl} target="_blank" rel="noopener noreferrer" aria-label={`${t.action.directions} (${t.accessibility.newTab})`}>
         {t.action.directions}<Arrow diagonal />
       </a>
-      <a class="text-link" href={localePath(locale, 'contact')}>
+      {pageEnabled('contact') && <a class="text-link" href={localePath(locale, 'contact')}>
         {t.practicePage.hoursLink}<Arrow />
-      </a>
+      </a>}
     </div>
     <div class="practice-arrival-notes">
       {t.practicePage.arrivalNotes.map((note) => (

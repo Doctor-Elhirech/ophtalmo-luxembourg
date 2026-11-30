@@ -6,12 +6,22 @@ import { readFile } from 'node:fs/promises';
 // These are regression assertions, not timed performance measurements.
 const base = (process.env.QA_URL || 'http://127.0.0.1:4321').replace(/\/$/, '');
 const origin = new URL(base).origin;
-const manifest = JSON.parse(
-  await readFile(new URL('../public/images/manifest.json', import.meta.url), 'utf8'),
-);
-const metadata = JSON.parse(
-  await readFile(new URL('../src/config/image-metadata.json', import.meta.url), 'utf8'),
-);
+async function readJson(path, fallback) {
+  try {
+    return JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
+  } catch (error) {
+    if (error.code === 'ENOENT' && fallback !== undefined) return fallback;
+    throw error;
+  }
+}
+const manifest = [
+  ...await readJson('../public/images/manifest.json'),
+  ...await readJson('../public/images/cms-manifest.json', []),
+];
+const metadata = {
+  ...await readJson('../src/config/image-metadata.json'),
+  ...await readJson('../src/config/cms-image-metadata.json', {}),
+};
 const variants = new Map(
   manifest.map((image) => [
     '/' + image.output.replaceAll('\\', '/').replace(/^public\//, ''),

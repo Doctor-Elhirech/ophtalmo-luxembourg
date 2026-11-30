@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CareGuide from '../components/CareGuide.astro';
+import ContactPage from '../components/ContactPage.astro';
+import CustomPage from '../components/CustomPage.astro';
+import DoctorPage from '../components/DoctorPage.astro';
+import ExpertisePage from '../components/ExpertisePage.astro';
+import LegalPage from '../components/LegalPage.astro';
+import PageHero from '../components/PageHero.astro';
+import PracticeDetail from '../components/PracticeDetail.astro';
+import PracticePage from '../components/PracticePage.astro';
+import { translations } from '../content/translations';
+import { seoRoutes, type SeoRoute } from '../config/seo';
+
+export function getStaticPaths() {
+  return seoRoutes.map((route) => ({
+    params: { path: route.path.slice(1, -1) || undefined },
+    props: { route },
+  }));
+}
+
+interface Props {
+  route: SeoRoute;
+}
+const { route } = Astro.props;
+const { locale, page, guide, custom } = route;
+const t = translations[locale];
+const detailHero = { doctor: t.doctorPage, expertise: t.expertisePage, practice: t.practicePage };
+const hero =
+  !guide && (page === 'doctor' || page === 'expertise' || page === 'practice')
+    ? detailHero[page]
+    : undefined;
+---
+
+<BaseLayout route={route}>
+  {hero && (
+    <PageHero label={hero.label} title={hero.title} emphasis={hero.emphasis} intro={hero.intro} />
+  )}
+  {custom && <CustomPage page={custom} t={t} locale={locale} />}
+  {guide && <CareGuide guide={guide} t={t} locale={locale} />}
+  {page === 'home' && !custom && <PracticePage t={t} locale={locale} />}
+  {page === 'doctor' && <DoctorPage t={t} locale={locale} />}
+  {page === 'expertise' && !guide && <ExpertisePage t={t} locale={locale} />}
+  {page === 'practice' && <PracticeDetail t={t} locale={locale} />}
+  {page === 'contact' && <ContactPage t={t} />}
+  {(page === 'legal' || page === 'privacy') && <LegalPage locale={locale} page={page} />}
+</BaseLayout>

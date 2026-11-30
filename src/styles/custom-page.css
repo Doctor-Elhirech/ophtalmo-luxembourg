@@ -1,0 +1,65 @@
+.custom-page {
+  max-width: min(880px, calc(100% - var(--gutter) * 2));
+  display: grid;
+  gap: clamp(24px, 5vw, 52px);
+  padding-block: clamp(48px, 8vw, 90px);
+  overflow-wrap: anywhere;
+}
+.custom-page h1 {
+  font-size: clamp(30px, 6vw, 68px);
+  line-height: 1.1;
+}
+.custom-page h2 {
+  font-size: clamp(24px, 4vw, 38px);
+  line-height: 1.25;
+}
+.custom-page section,
+.custom-page-heading,
+.custom-prose {
+  display: grid;
+  gap: 14px;
+}
+.custom-prose a,
+.custom-links a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.custom-prose ul,
+.custom-prose ol {
+  padding-inline-start: 1.5em;
+}
+.custom-prose ul {
+  list-style: disc;
+}
+.custom-prose ol {
+  list-style: decimal;
+}
+.custom-prose pre,
+.custom-prose table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.custom-page img {
+  max-width: 100%;
+  height: auto;
+}
+.custom-page figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+}
+.custom-page details {
+  padding-block: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.custom-page summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.custom-page details p {
+  margin-top: 8px;
+}
+.custom-links {
+  display: grid;
+  gap: 12px;
+}

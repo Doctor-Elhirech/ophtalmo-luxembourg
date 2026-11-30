@@ -1,53 +1,104 @@
-import imageMetadata from './image-metadata.json';
+import { z } from 'astro/zod';
+import originalImageMetadata from './image-metadata.json';
 import { resolveSiteSettings } from './site.mjs';
-const name = 'Ophtalmo Luxembourg';
-const brandName = 'Ophta Vision';
-/** Single source of truth for factual information and external destinations. */
+import details from '../content/cms/practice.json';
+
+const httpsLink = z.url({ protocol: /^https$/ });
+const bookingProvider = z.object({ profileUrl: httpsLink, bookingUrl: httpsLink });
+const { phone, whatsappNumber, name, brandName, ...content } = z
+  .object({
+    name: z.string().trim().min(1),
+    brandName: z.string().trim().min(1),
+    doctor: z.string().trim().min(1),
+    listingName: z.string().trim().min(1),
+    address: z.object({
+      street: z.string().min(1),
+      postalCity: z.string().min(1),
+      country: z.string().min(1),
+    }),
+    phone: z.string().regex(/^\+[0-9 ()-]+$/),
+    whatsappNumber: z
+      .string()
+      .regex(/^(?:[1-9][0-9]{6,14})?$/)
+      .nullish(),
+    email: z.email(),
+    bookingUrl: httpsLink,
+    directionsUrl: httpsLink,
+    profileUrl: httpsLink,
+    registrationUrl: httpsLink,
+    reviewListingUrl: httpsLink,
+    mapEmbedUrl: httpsLink.refine((link) => {
+      const url = new URL(link);
+      return url.hostname === 'www.google.com' && url.pathname === '/maps/embed';
+    }, 'Use a Google Maps embed link.'),
+    openingHours: z
+      .array(
+        z.object({
+          day: z.enum([
+            'monday',
+            'tuesday',
+            'wednesday',
+            'thursday',
+            'friday',
+            'saturday',
+            'sunday',
+          ]),
+          periods: z.array(z.string().trim().min(1)).min(1),
+        }),
+      )
+      .default([]),
+    doctipro: z.object({ fr: bookingProvider, en: bookingProvider }),
+  })
+  .parse(details);
+
+const phoneDigits = phone.replace(/\D/g, '');
+if (!/^[1-9][0-9]{6,14}$/.test(phoneDigits))
+  throw new Error('Practice details: enter an international phone number.');
+
+const hoursByDay = Map.groupBy(content.openingHours, ({ day }) => day);
+const openingHours = Array.from(hoursByDay, ([day, rows]) => ({
+  day,
+  periods: Array.from(new Set(rows.flatMap(({ periods }) => periods))),
+}));
+
 export const practice = {
+  ...content,
+  openingHours,
   name,
   brandName,
-  fullName: `${name} ${brandName}`,
-  doctor: 'Dr M’Hamed EL HIRECH',
-  listingName: 'Cabinet Ophtalmologique Mamer',
-  address: { street: '110 Route d’Arlon', postalCity: 'L-8210 Mamer', country: 'Luxembourg' },
-  phone: '+352 691 641 064',
-  phoneHref: 'tel:+352691641064',
-  whatsappNumber: '352691641064',
-  email: 'ophtalmo.luxembourg@gmail.com',
-  bookingUrl: 'https://www.doctena.lu/fr/practitioner/mhamed-el-hirech',
-  directionsUrl:
-    "https://www.google.com/maps/dir/?api=1&destination=110+Rte+d'Arlon,+8210+Mamer,+Luxembourg",
-  profileUrl: 'https://www.doctena.lu/fr/practitioner/cabinet-ophtalmologique-mamer',
-  registrationUrl: 'https://collegemedical.lu/fr/professionals?id=44',
-  // Mamer practice opening hours published on Doctena, checked 20 October 2026.
-  // Doctipro publishes a different consultation schedule; never merge the two.
-  openingHours: [
-    { day: 'friday', periods: ['09:00 – 12:00', '15:00 – 21:00'] },
-    { day: 'saturday', periods: ['08:00 – 12:00', '14:00 – 21:00'] },
-    { day: 'sunday', periods: ['08:00 – 12:00', '14:00 – 21:00'] },
-  ] as const,
-  // Each Doctipro booking URL selects the Mamer practice (hospital=90).
-  doctipro: {
-    fr: {
-      profileUrl: 'https://www.doctipro.lu/fr/doctor-profile/254/el-hirech-mhamed',
-      bookingUrl: 'https://www.doctipro.lu/fr/rendez-vous/254?hospital=90',
-    },
-    en: {
-      profileUrl: 'https://www.doctipro.lu/en/doctor-profile/254/el-hirech-mhamed',
-      bookingUrl: 'https://www.doctipro.lu/en/rendez-vous/254?hospital=90',
-    },
-  },
-  reviewListingUrl: 'https://www.google.com/maps/search/?api=1&query=Cabinet+Ophtalmologique+Mamer%2C+110+Route+d%27Arlon%2C+L-8210+Mamer%2C+Luxembourg',
-  reviewers: ['Sarah E.', 'Aya Ads', 'Sadio Dia', 'Mondher Labidi', 'Christian Andreolli', 'Emma'],
-  reviewUrls: [
-    'https://maps.app.goo.gl/VWTVwrPauDuw95F27',
-    'https://maps.app.goo.gl/r4KZSy5kVNKfcjTy6',
-    'https://maps.app.goo.gl/bFsoUqCgXNcvL9ao8',
-    'https://maps.app.goo.gl/JPF2itXUBQ1DzB1g7',
-    'https://maps.app.goo.gl/G8Lknk6nbg9bxS998',
-    'https://maps.app.goo.gl/sSTrMpu44vNHQwUk9',
-  ],
+  fullName: [name, brandName].join(' '),
+  phone,
+  phoneHref: 'tel:+' + phoneDigits,
+  whatsappNumber: whatsappNumber || phoneDigits,
 };
+
+const practiceDetails: Record<string, string> = {
+  practiceName: practice.name,
+  brandName: practice.brandName,
+  doctorName: practice.doctor,
+  email: practice.email,
+  street: practice.address.street,
+  postalCity: practice.address.postalCity,
+};
+
+export function fillPracticeDetails(text: string) {
+  return text.replace(/\{\{(\w+)\}\}/g, (token, name: string) =>
+    Object.hasOwn(practiceDetails, name) ? practiceDetails[name] : token,
+  );
+}
+
+const generatedImageMetadata = import.meta.glob<Partial<typeof originalImageMetadata>>(
+  './cms-image-metadata.json',
+  {
+    eager: true,
+    import: 'default',
+  },
+);
+const imageMetadata = {
+  ...originalImageMetadata,
+  ...generatedImageMetadata['./cms-image-metadata.json'],
+};
+export const entrancePhoto = imageMetadata['entrance-detail'];
 
 export const photoSlots = {
   exteriorWide: imageMetadata['exterior-wide'],

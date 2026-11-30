@@ -13,7 +13,7 @@ if (panel) {
       } catch { return ''; }
     })();
     const page = document.body.dataset.page || '';
-    const pageGroup = ['home', 'doctor', 'expertise', 'practice', 'contact', 'legal', 'privacy'].includes(page)
+    const pageGroup = ['home', 'doctor', 'expertise', 'practice', 'contact', 'legal', 'privacy', 'custom'].includes(page)
       ? page
       : 'care';
     const locale = ['fr', 'en', 'lb'].includes(document.documentElement.lang) ? document.documentElement.lang : 'fr';
@@ -108,13 +108,13 @@ if (panel) {
 
       try {
         const url = new URL(href, window.location.origin);
-        if (url.hostname === 'www.doctena.lu' && url.pathname === '/fr/practitioner/mhamed-el-hirech') {
+        if (url.href === new URL(panel.dataset.bookingDoctena).href) {
           return { name: 'booking_click', provider: 'doctena' };
         }
-        if (url.hostname === 'www.doctipro.lu' && /^\/(?:fr|en)\/rendez-vous\/254\/?$/.test(url.pathname)) {
+        if (url.href === new URL(panel.dataset.bookingDoctipro).href) {
           return { name: 'booking_click', provider: 'doctipro' };
         }
-        if (url.hostname === 'www.google.com' && url.pathname.startsWith('/maps/dir/')) {
+        if (url.href === new URL(panel.dataset.directions).href) {
           return { name: 'directions_click' };
         }
       } catch { /* Ignore non-URL links. */ }

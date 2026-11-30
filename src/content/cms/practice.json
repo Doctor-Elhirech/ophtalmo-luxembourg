@@ -1,0 +1,53 @@
+{
+  "name": "Ophtalmo Luxembourg",
+  "brandName": "Ophta Vision",
+  "doctor": "Dr M’Hamed EL HIRECH",
+  "listingName": "Cabinet Ophtalmologique Mamer",
+  "address": {
+    "street": "110 Route d’Arlon",
+    "postalCity": "L-8210 Mamer",
+    "country": "Luxembourg"
+  },
+  "phone": "+352 691 641 064",
+  "whatsappNumber": "",
+  "email": "ophtalmo.luxembourg@gmail.com",
+  "bookingUrl": "https://www.doctena.lu/fr/practitioner/mhamed-el-hirech",
+  "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=110+Rte+d'Arlon,+8210+Mamer,+Luxembourg",
+  "profileUrl": "https://www.doctena.lu/fr/practitioner/cabinet-ophtalmologique-mamer",
+  "registrationUrl": "https://collegemedical.lu/fr/professionals?id=44",
+  "openingHours": [
+    {
+      "day": "friday",
+      "periods": [
+        "09:00 – 12:00",
+        "15:00 – 21:00"
+      ]
+    },
+    {
+      "day": "saturday",
+      "periods": [
+        "08:00 – 12:00",
+        "14:00 – 21:00"
+      ]
+    },
+    {
+      "day": "sunday",
+      "periods": [
+        "08:00 – 12:00",
+        "14:00 – 21:00"
+      ]
+    }
+  ],
+  "doctipro": {
+    "fr": {
+      "profileUrl": "https://www.doctipro.lu/fr/doctor-profile/254/el-hirech-mhamed",
+      "bookingUrl": "https://www.doctipro.lu/fr/rendez-vous/254?hospital=90"
+    },
+    "en": {
+      "profileUrl": "https://www.doctipro.lu/en/doctor-profile/254/el-hirech-mhamed",
+      "bookingUrl": "https://www.doctipro.lu/en/rendez-vous/254?hospital=90"
+    }
+  },
+  "reviewListingUrl": "https://www.google.com/maps/search/?api=1&query=Cabinet+Ophtalmologique+Mamer%2C+110+Route+d%27Arlon%2C+L-8210+Mamer%2C+Luxembourg",
+  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d645.1!2d6.019671!3d49.632807!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47954d74b6ca8aeb%3A0x85543fbd0ff4d224!2sOphtalmo%20Luxembourg!5e0!3m2!1sfr!2slu!4v1"
+}

@@ -9,6 +9,8 @@ test-results/
 qa/*.png
 qa/screenshots/
 qa/report.json
+public/images/cms-*
+src/config/cms-image-metadata.json
 docs/CLIENT-BRIEF.txt
 docs/PROGRESS.md
 *.log

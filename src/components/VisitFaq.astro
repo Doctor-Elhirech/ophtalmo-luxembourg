@@ -1,5 +1,6 @@
 ---
 import type { Translation } from '../content/translations';
+import { isSiteLink } from '../content/cms-schema';
 import Arrow from './Arrow.astro';
 interface Props {
   t: Translation;
@@ -26,7 +27,7 @@ const { t } = Astro.props;
         </summary>
         <div class="faq-answer">
           <p>{item.answer}</p>
-          {item.href && (
+          {item.href && item.linkLabel && isSiteLink(item.href) && (
             <a class="text-link" href={item.href}>
               {item.linkLabel}
               <Arrow />

@@ -1,6 +1,6 @@
 ---
 import type { Locale, Translation } from '../content/translations';
-import { localePath } from '../content/translations';
+import { localePath, pageEnabled } from '../content/translations';
 import { photoSlots, type PhotoSlot } from '../config/practice';
 import Photo from './Photo.astro';
 import Arrow from './Arrow.astro';
@@ -37,7 +37,7 @@ const captions = compact
     </div>
     <div class="practice-heading-aside">
       <p class="section-description">{compact ? t.practiceSection.intro : t.practicePage.galleryIntro}</p>
-      {compact && (
+      {compact && pageEnabled('practice') && (
         <a class="text-link section-more-link" href={localePath(locale, 'practice')}>
           {t.practiceSection.more}<Arrow />
         </a>
@@ -52,8 +52,8 @@ const captions = compact
           href={`/images/${photoSlots[slot].base}-1600.webp`}
           data-photo-index={index}
           data-photo-alt={t.photos[slot]}
-          data-photo-caption={captions[index]}
-          aria-label={`${t.accessibility.openPhoto} — ${captions[index]}`}
+          data-photo-caption={captions?.[index] || t.photos[slot]}
+          aria-label={`${t.accessibility.openPhoto} — ${captions?.[index] || t.photos[slot]}`}
         >
           <Photo
             slot={slot}

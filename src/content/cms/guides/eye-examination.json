@@ -1,0 +1,214 @@
+{
+  "label": "Consultation et examen de la vue",
+  "published": true,
+  "order": 1,
+  "translation": {
+    "fr": {
+      "slug": "examen-vue",
+      "title": "Consultation et examen de la vue à Mamer | Dr EL HIRECH",
+      "description": "Préparez votre consultation ophtalmologique à Mamer : motifs de visite, examen de la vue, documents utiles et questions à poser au Dr EL HIRECH.",
+      "name": "Consultation et examen de la vue",
+      "heroLabel": "Ophtalmologie générale · Mamer",
+      "heroTitle": "Votre examen de la vue,",
+      "heroEmphasis": "à Mamer.",
+      "intro": "Une difficulté à lire, un changement dans votre vision ou un contrôle prévu : voici des repères pour préparer une consultation avec le Dr M’Hamed EL HIRECH à Mamer, au Luxembourg.",
+      "profileNote": "Une consultation d’ophtalmologie générale permet de faire le point sur votre vision, votre correction et la santé de vos yeux.",
+      "sections": [
+        {
+          "heading": "Décrire ce qui vous amène",
+          "paragraphs": [
+            "Avant le rendez-vous, notez une ou deux situations concrètes : reconnaître un visage au loin, lire un écran ou passer de la lecture à la conduite. Précisez depuis quand la gêne existe, si elle est constante et si elle concerne un œil ou les deux. Ces observations donnent un point de départ au dialogue, sans chercher vous-même à nommer une maladie."
+          ]
+        },
+        {
+          "heading": "Ce qu’un examen peut explorer",
+          "paragraphs": [
+            "Selon vos besoins, l’examen peut évaluer la netteté de la vision et la correction optique, mesurer la pression oculaire et examiner les structures de l’œil. Une dilatation de la pupille peut aider à observer le fond de l’œil. Le médecin détermine les examens utiles et la fréquence du suivi ; une bonne vision ne suffit pas à exclure toute affection."
+          ],
+          "source": {
+            "label": "National Eye Institute · Get a Dilated Eye Exam",
+            "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor/get-dilated-eye-exam"
+          }
+        },
+        {
+          "heading": "Rassembler les informations utiles",
+          "paragraphs": [
+            "Préparez vos lunettes actuelles, les références de vos lentilles si vous en portez, vos ordonnances et les comptes rendus ophtalmologiques disponibles. Une liste lisible des médicaments et des allergies évite de devoir retrouver les noms pendant l’entretien. Signalez également les opérations des yeux déjà réalisées et les antécédents familiaux dont vous avez connaissance."
+          ],
+          "bullets": [
+            "Choisissez la question la plus importante pour vous.",
+            "Demandez à quoi sert un examen si cela n’est pas clair.",
+            "Avant de partir, reformulez la prochaine étape et les consignes reçues."
+          ],
+          "source": {
+            "label": "National Eye Institute · Talking with Your Eye Doctor",
+            "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor/talking-your-eye-doctor"
+          }
+        },
+        {
+          "heading": "Quand la situation ne doit pas attendre",
+          "paragraphs": [
+            "Une perte soudaine de la vision ou une douleur oculaire intense justifie une évaluation en urgence. Des éclairs nouveaux ou une ombre dans le champ visuel nécessitent un avis rapide. N’attendez pas un créneau habituel de réservation en ligne pour ces symptômes."
+          ],
+          "source": {
+            "label": "NHS · Vision loss",
+            "url": "https://www.nhs.uk/conditions/vision-loss/"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question": "Puis-je conduire après la consultation ?",
+          "answer": "Si des gouttes dilatent vos pupilles, la vision peut être floue et la lumière gênante pendant plusieurs heures. Prévoyez un retour accompagné et demandez les consignes avant de reprendre la conduite. Des lunettes de soleil peuvent améliorer votre confort.",
+          "source": {
+            "label": "University Hospitals Plymouth NHS Trust · Dilating drops",
+            "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-dilating-drops-6823"
+          }
+        },
+        {
+          "question": "Quel motif indiquer lors de la réservation ?",
+          "answer": "Décrivez votre besoin principal avec vos propres mots : premier avis, contrôle, changement dans votre vision ou question sur votre correction. Si le motif proposé sur la plateforme ne correspond pas, contactez le cabinet pour orienter votre demande."
+        }
+      ],
+      "bookingIntro": "Consultez les disponibilités ou les coordonnées du cabinet pour organiser votre consultation et préciser votre motif de visite."
+    },
+    "en": {
+      "slug": "eye-examination",
+      "title": "Eye examination and consultation in Mamer | Dr EL HIRECH",
+      "description": "Prepare for an eye appointment in Mamer: reasons to visit, possible examinations, useful records and questions for Dr M’Hamed EL HIRECH.",
+      "name": "Eye consultation and examination",
+      "heroLabel": "General ophthalmology · Mamer",
+      "heroTitle": "Your eye examination,",
+      "heroEmphasis": "in Mamer.",
+      "intro": "A reading difficulty, a change in vision or a planned check: these pointers help you prepare for an appointment with Dr M’Hamed EL HIRECH in Mamer, Luxembourg.",
+      "profileNote": "A general ophthalmology consultation is an opportunity to review your vision, your prescription and the health of your eyes.",
+      "sections": [
+        {
+          "heading": "Explain what brings you in",
+          "paragraphs": [
+            "Before your appointment, note one or two situations that describe the problem: recognising a face at a distance, reading a screen or switching from reading to driving. Note when it started, whether it is constant and whether one eye or both are affected. These observations can start the conversation without needing to identify a condition yourself."
+          ]
+        },
+        {
+          "heading": "What an examination may explore",
+          "paragraphs": [
+            "Depending on your needs, an examination may assess how clearly you see and your prescription, measure eye pressure and examine eye structures. Dilating the pupil can help the doctor look at the back of the eye. Your doctor chooses the appropriate tests and follow-up interval; clear vision alone does not rule out every eye condition."
+          ],
+          "source": {
+            "label": "National Eye Institute · Get a Dilated Eye Exam",
+            "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor/get-dilated-eye-exam"
+          }
+        },
+        {
+          "heading": "Gather useful information",
+          "paragraphs": [
+            "Have your current glasses, contact lens details if relevant, previous prescriptions and available eye reports ready. A readable list of medicines and allergies saves searching for names during the discussion. Mention any previous eye operations and family eye conditions you know about. Keep everything together so that a document from another appointment is easy to find."
+          ],
+          "bullets": [
+            "Choose the question that matters most to you.",
+            "Ask what a proposed test is intended to clarify.",
+            "Before leaving, check that you understand the next step and any instructions."
+          ],
+          "source": {
+            "label": "National Eye Institute · Talking with Your Eye Doctor",
+            "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor/talking-your-eye-doctor"
+          }
+        },
+        {
+          "heading": "When a routine booking is not enough",
+          "paragraphs": [
+            "Sudden loss of sight or severe eye pain needs emergency assessment. New flashes or a shadow across your vision need prompt advice. Do not wait for an ordinary online appointment if these symptoms occur."
+          ],
+          "source": {
+            "label": "NHS · Vision loss",
+            "url": "https://www.nhs.uk/conditions/vision-loss/"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can I drive after the appointment?",
+          "answer": "If drops are used to dilate your pupils, your vision may be blurred and light uncomfortable for several hours. Arrange help getting home and ask about driving before setting off. Sunglasses may make you more comfortable.",
+          "source": {
+            "label": "University Hospitals Plymouth NHS Trust · Dilating drops",
+            "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-dilating-drops-6823"
+          }
+        },
+        {
+          "question": "Which appointment reason should I choose?",
+          "answer": "Describe your main need in your own words: a first opinion, follow-up, change in vision or question about your prescription. If the available booking option does not match, contact the practice so your request can be directed appropriately."
+        }
+      ],
+      "bookingIntro": "View appointment availability or contact the practice to arrange your visit and explain your main concern."
+    },
+    "lb": {
+      "slug": "aenuntersuchung",
+      "title": "Aenënnersichung a Consultatioun zu Mamer | Dr EL HIRECH",
+      "description": "Bereet Är Consultatioun beim Aendokter zu Mamer vir: Grond fir de Besuch, Ënnersichung, nëtzlech Dokumenter a Froen un den Dr EL HIRECH.",
+      "name": "Consultatioun an Aenënnersichung",
+      "heroLabel": "Allgemeng Ophtalmologie · Mamer",
+      "heroTitle": "Är Aenënnersichung,",
+      "heroEmphasis": "zu Mamer.",
+      "intro": "Schwieregkeete beim Liesen, eng Verännerung vun der Siicht oder eng geplangte Kontroll: dës Informatiounen hëllefen Iech, eng Consultatioun beim Dr M’Hamed EL HIRECH zu Mamer virzebereeden.",
+      "profileNote": "Bei enger Consultatioun an der allgemenger Ophtalmologie kënnt Dir Är Siicht, Är Korrektur an d’Gesondheet vun Ären Aen iwwerpréiwe loossen.",
+      "sections": [
+        {
+          "heading": "Beschreiwen, wat Iech opfält",
+          "paragraphs": [
+            "Notéiert virum Rendez-vous eng oder zwou konkret Situatiounen: e Gesiicht aus der Distanz erkennen, en Ecran liesen oder vum Liesen op d’Fuere wiesselen. Schreift op, säit wéini de Problem besteet, ob en ëmmer do ass an ob een A oder béid Ae betraff sinn. Esou kënnt Dir d’Gespréich ufänken, ouni selwer eng Krankheet benennen ze mussen."
+          ]
+        },
+        {
+          "heading": "Wat eng Ënnersichung kucke kann",
+          "paragraphs": [
+            "Jee no Ärem Besoin kann eng Ënnersichung d’Seeschäerft an d’Korrektur iwwerpréiwen, den Aendrock moossen an d’Strukture vum A ënnersichen. Eng Erweiderung vun der Pupill kann hëllefen, den hënneschten Deel vum A ze gesinn. Den Dokter bestëmmt déi néideg Ënnersichungen an den Ofstand tëscht de Kontrollen. Eng gutt Siicht schléisst net all Aekrankheet aus."
+          ],
+          "source": {
+            "label": "National Eye Institute · Get a Dilated Eye Exam",
+            "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor/get-dilated-eye-exam"
+          }
+        },
+        {
+          "heading": "Nëtzlech Informatiounen zesummesichen",
+          "paragraphs": [
+            "Leet Ären aktuelle Brëll, d’Referenze vun Äre Kontaktlënsen, Är Ordonnancen an eventuell Rapporte vu fréieren Aenënnersichunge prett. Eng lieserlech Lëscht vun Äre Medikamenter an Allergië verhënnert, datt Dir d’Nimm eréischt am Gespréich siche musst. Sot och, ob Dir schonn un den Aen operéiert gouft a wéi eng Aekrankheeten Iech an Ärer Famill bekannt sinn."
+          ],
+          "bullets": [
+            "Wielt déi Fro aus, déi Iech am wichtegsten ass.",
+            "Frot no, wann den Zweck vun enger Ënnersichung net kloer ass.",
+            "Kläert virum Heemgoen, wat den nächste Schrëtt ass a wéi eng Consignë gëllen."
+          ],
+          "source": {
+            "label": "National Eye Institute · Talking with Your Eye Doctor",
+            "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor/talking-your-eye-doctor"
+          }
+        },
+        {
+          "heading": "Wéini Dir net waarde sollt",
+          "paragraphs": [
+            "Wann Dir op eemol net méi gesitt oder staark Aepéng hutt, braucht Dir eng Ënnersichung am Noutfall. Nei Liichtblëtzer oder e Schiet am Gesiichtsfeld erfuerderen séier medezinesche Rot. Waart bei dëse Symptomer net op en normale fräie Rendez-vous op enger Buchungsplattform."
+          ],
+          "source": {
+            "label": "NHS · Vision loss",
+            "url": "https://www.nhs.uk/conditions/vision-loss/"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question": "Kann ech no der Consultatioun Auto fueren?",
+          "answer": "Wann Drëpsen Är Pupillen erweideren, kënnt Dir e puer Stonne verschwomme gesinn a méi empfindlech op Liicht reagéieren. Organiséiert eng Begleedung fir den Heemwee a frot no de Consignë fir d’Fueren. E Sonnebrëll kann de Komfort verbesseren.",
+          "source": {
+            "label": "University Hospitals Plymouth NHS Trust · Dilating drops",
+            "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-dilating-drops-6823"
+          }
+        },
+        {
+          "question": "Wat soll ech als Grond fir de Rendez-vous uginn?",
+          "answer": "Beschreift Ären Haaptbesoin mat Ären eegene Wierder: en éischten Avis, eng Kontroll, eng Verännerung vun der Siicht oder eng Fro iwwer Är Korrektur. Wann d’Optiounen op der Plattform net passen, kontaktéiert d’Praxis, fir Är Ufro ze klären."
+        }
+      ],
+      "bookingIntro": "Kuckt déi fräi Rendez-vousen oder kontaktéiert d’Praxis, fir Äre Besuch ze organiséieren an Ären Haaptbesoin matzedeelen."
+    }
+  }
+}

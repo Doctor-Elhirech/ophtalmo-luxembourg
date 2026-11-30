@@ -1,46 +1,41 @@
 ---
 import type { Locale, PageKey, Translation } from '../content/translations';
-import { locales, localePath } from '../content/translations';
+import { locales, localePath, pageEnabled } from '../content/translations';
 import BookingLink from './BookingLink.astro';
 interface Props {
   t: Translation;
   locale: Locale;
-  currentPage?: PageKey;
-  alternates?: Record<Locale, string>;
+  currentPage: PageKey | 'custom';
+  alternates: Record<Locale, string>;
 }
-const { t, locale, currentPage = 'home', alternates } = Astro.props;
-const links = [
-  ['home', t.nav.home],
-  ['doctor', t.nav.doctor],
-  ['expertise', t.nav.expertise],
-  ['practice', t.nav.practice],
-  ['contact', t.nav.contact],
-] as const;
+const { t, locale, currentPage, alternates } = Astro.props;
+const links = (['home', 'doctor', 'expertise', 'practice', 'contact'] as const).filter(pageEnabled);
+const [brandLead, ...brandRest] = t.name.split(/\s+/);
 ---
 
 <header class="site-header" data-current-page={currentPage}>
   <a href={localePath(locale)} class="wordmark" aria-label={t.fullName}>
     <span class="brand-symbol" aria-hidden="true"></span>
     <span>
-      {t.name.split(' ')[0]}{' '}
-      <small>{t.name.split(' ')[1]}</small>
+      {brandLead}{' '}
+      {brandRest.length > 0 && <small>{brandRest.join(' ')}</small>}
     </span>
   </a>
   <nav class="desktop-nav" aria-label={t.accessibility.mainNav}>
-    {links.map(([id, text]) => (
+    {links.map((id) => (
       <a
         class:list={['nav-link', { 'is-active': currentPage === id }]}
         data-nav-page={id}
         href={localePath(locale, id)}
         aria-current={currentPage === id ? 'page' : undefined}
-      >{text}</a>
+      >{t.nav[id]}</a>
     ))}
   </nav>
   <div class="header-actions">
     <div class="language-switch" aria-label={t.accessibility.language}>
       {locales.map((lang) => (
         <a
-          href={alternates?.[lang] ?? localePath(lang, currentPage)}
+          href={alternates[lang]}
           lang={lang}
           hreflang={lang}
           class="language-link"
@@ -65,7 +60,7 @@ const links = [
     </button>
   </div>
   <nav id="mobile-nav" class="mobile-nav" aria-label={t.accessibility.mainNav} inert>
-    {links.map(([id, text], i) => (
+    {links.map((id, i) => (
       <a
         class:list={['nav-link', { 'is-active': currentPage === id }]}
         data-nav-page={id}
@@ -73,7 +68,7 @@ const links = [
         aria-current={currentPage === id ? 'page' : undefined}
       >
         <span class="nav-number">{t.numbers[i]}</span>
-        <span class="nav-label">{text}</span>
+        <span class="nav-label">{t.nav[id]}</span>
       </a>
     ))}
     <BookingLink t={t} />

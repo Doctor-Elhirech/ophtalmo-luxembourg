@@ -1,15 +1,19 @@
 ---
-import { locales, localePath, type Locale, type PageKey, type Translation } from '../content/translations';
+import { locales, localePath, pageEnabled, type Locale, type PageKey, type Translation } from '../content/translations';
+import { customHomepage, customPages, customPagePath } from '../content/custom-pages';
 import Arrow from './Arrow.astro';
 interface Props {
   t: Translation;
   locale: Locale;
-  currentPage?: PageKey;
-  alternates?: Record<Locale, string>;
+  currentPage: PageKey | 'custom';
+  currentCustomPage?: string;
+  alternates: Record<Locale, string>;
   analyticsEnabled?: boolean;
 }
-const { t, locale, currentPage = 'home', alternates, analyticsEnabled = false } = Astro.props;
-const analyticsSettingsLabel = { fr: 'Choix des cookies', en: 'Cookie settings', lb: 'Cookie-Astellungen' }[locale];
+const { t, locale, currentPage, currentCustomPage, alternates, analyticsEnabled = false } = Astro.props;
+const links = (['doctor', 'expertise', 'practice', 'contact'] as const).filter(pageEnabled);
+const extraLinks = customPages.filter((page) => page.showInFooter && page.id !== customHomepage?.id);
+const notices = (['legal', 'privacy'] as const).filter(pageEnabled);
 ---
 
 <footer class="site-footer">
@@ -24,17 +28,20 @@ const analyticsSettingsLabel = { fr: 'Choix des cookies', en: 'Cookie settings',
       </div>
       <nav class="footer-navigation" aria-label={t.accessibility.footerNav}>
         <div class="footer-link-column footer-main-links">
-          <a href={localePath(locale, 'doctor')} aria-current={currentPage === 'doctor' ? 'page' : undefined}>{t.nav.doctor}</a>
-          <a href={localePath(locale, 'expertise')} aria-current={currentPage === 'expertise' ? 'page' : undefined}>{t.nav.expertise}</a>
-          <a href={localePath(locale, 'practice')} aria-current={currentPage === 'practice' ? 'page' : undefined}>{t.nav.practice}</a>
-          <a href={localePath(locale, 'contact')} aria-current={currentPage === 'contact' ? 'page' : undefined}>{t.nav.contact}</a>
-          <a href={`${localePath(locale, 'contact')}#whatsapp-message`}>{t.whatsappForm.link}</a>
+          {links.map((page) => (
+            <a href={localePath(locale, page)} aria-current={currentPage === page ? 'page' : undefined}>{t.nav[page]}</a>
+          ))}
+          {pageEnabled('contact') && <a href={localePath(locale, 'contact') + '#whatsapp-message'}>{t.whatsappForm.link}</a>}
+          {extraLinks.map((page) => (
+            <a class="footer-extra-link" href={customPagePath(locale, page)} aria-current={currentCustomPage === page.id ? 'page' : undefined}>
+              {page.translation[locale].menuTitle || page.translation[locale].title}
+            </a>
+          ))}
         </div>
-        <div class="footer-link-column footer-legal-links">
-          <a class="footer-legal-link" href={localePath(locale, 'legal')} aria-current={currentPage === 'legal' ? 'page' : undefined}>{t.nav.legal}</a>
-          <a class="footer-legal-link" href={localePath(locale, 'privacy')} aria-current={currentPage === 'privacy' ? 'page' : undefined}>{t.nav.privacy}</a>
-          {analyticsEnabled && <button class="footer-privacy-settings" type="button" data-analytics-settings>{analyticsSettingsLabel}</button>}
-        </div>
+        {notices.length > 0 && <div class="footer-link-column footer-legal-links">
+          {notices.map((page) => <a class="footer-legal-link" href={localePath(locale, page)} aria-current={currentPage === page ? 'page' : undefined}>{t.nav[page]}</a>)}
+          {analyticsEnabled && <button class="footer-privacy-settings" type="button" data-analytics-settings>{t.analytics.settings}</button>}
+        </div>}
         <a class="footer-booking" href={t.bookingUrl} target="_blank" rel="noopener noreferrer">
           {t.action.book}
           <Arrow diagonal />
@@ -51,7 +58,7 @@ const analyticsSettingsLabel = { fr: 'Choix des cookies', en: 'Cookie settings',
         <div class="language-switch" aria-label={t.accessibility.language}>
           {locales.map((lang) => (
             <a
-              href={alternates?.[lang] ?? localePath(lang, currentPage)}
+              href={alternates[lang]}
               class="language-link"
               lang={lang}
               hreflang={lang}
@@ -95,3 +102,7 @@ const analyticsSettingsLabel = { fr: 'Choix des cookies', en: 'Cookie settings',
     </a>
   </div>
 )}
+
+<style>
+  .footer-extra-link { overflow-wrap: anywhere; }
+</style>

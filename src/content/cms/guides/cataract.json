@@ -1,0 +1,208 @@
+{
+  "label": "Cataracte : comprendre et consulter",
+  "published": true,
+  "order": 3,
+  "translation": {
+    "fr": {
+      "slug": "cataracte",
+      "title": "Cataracte : information et consultation à Mamer | Dr EL HIRECH",
+      "description": "Comprendre la cataracte et préparer une consultation à Mamer : symptômes, retentissement au quotidien, suivi et questions sur une éventuelle opération.",
+      "name": "Cataracte : comprendre et consulter",
+      "heroLabel": "Cataracte · Consultation à Mamer",
+      "heroTitle": "Comprendre la cataracte",
+      "heroEmphasis": "en consultation.",
+      "intro": "Lorsque la vision devient moins confortable, un examen aide à en rechercher la cause. Ces repères vous permettent d’aborder la cataracte et les prochaines étapes avec le Dr M’Hamed EL HIRECH à Mamer.",
+      "profileNote": "La consultation permet de discuter du diagnostic, du suivi et d’une éventuelle chirurgie. Le lieu de l’intervention, l’équipe et les étapes du suivi sont précisés avec le médecin selon votre situation.",
+      "sections": [
+        {
+          "heading": "Ce que désigne la cataracte",
+          "paragraphs": [
+            "La cataracte correspond à une perte de transparence du cristallin, la lentille naturelle située dans l’œil. Elle peut entraîner une vision trouble, des couleurs moins vives ou un éblouissement. Ces manifestations peuvent avoir d’autres causes : les symptômes seuls ne permettent pas de poser le diagnostic."
+          ],
+          "source": {
+            "label": "National Eye Institute · Cataracts",
+            "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts"
+          }
+        },
+        {
+          "heading": "Décrire l’impact sur votre quotidien",
+          "paragraphs": [
+            "Préparez des exemples précis de ce qui a changé : lire une étiquette, suivre des sous-titres, distinguer les marches ou supporter les phares la nuit. Notez les activités que vous avez réduites et celles que vous souhaitez conserver. Indiquez si vous avez déjà changé de lunettes pour tenter d’améliorer la situation.",
+            "Apportez vos comptes rendus antérieurs, vos lunettes et une liste de vos médicaments. Si un autre professionnel a évoqué une cataracte, reprenez ses conclusions et les questions qui restent ouvertes. Cela vous aide à présenter votre demande sans oublier votre priorité."
+          ]
+        },
+        {
+          "heading": "Discuter du suivi ou d’une opération",
+          "paragraphs": [
+            "Une cataracte ne nécessite pas toujours une opération immédiate. Son effet sur les activités quotidiennes compte dans la décision. Une correction adaptée ou un meilleur éclairage peut aider temporairement. La consultation sert à examiner la situation et à discuter du moment approprié pour envisager un traitement."
+          ],
+          "source": {
+            "label": "NHS · Cataracts in adults",
+            "url": "https://www.nhs.uk/conditions/cataracts/"
+          }
+        },
+        {
+          "heading": "Préparer les questions sur le parcours",
+          "paragraphs": [
+            "Lorsqu’une chirurgie est envisagée, le cristallin opacifié est remplacé par un implant. Les bénéfices attendus et les risques se discutent individuellement. Une correction par lunettes peut rester nécessaire ensuite. Demandez comment les autres problèmes oculaires éventuels influencent le résultat attendu."
+          ],
+          "bullets": [
+            "Qui organiserait l’intervention, et dans quel établissement ?",
+            "Quels documents et examens faudrait-il prévoir avant la décision ?",
+            "À qui adresser vos questions entre les étapes du parcours ?",
+            "Comment seraient organisés les contrôles après une éventuelle opération ?"
+          ],
+          "source": {
+            "label": "National Eye Institute · Cataract Surgery",
+            "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts/cataract-surgery"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question": "Réserver une consultation engage-t-il à se faire opérer ?",
+          "answer": "Non. Vous pouvez venir pour comprendre une suspicion de cataracte, parler d’un diagnostic déjà posé ou préparer vos questions. Le rendez-vous est une occasion d’obtenir des explications et de discuter de votre situation."
+        },
+        {
+          "question": "Que préciser si j’ai déjà un dossier de cataracte ?",
+          "answer": "Indiquez où en est votre démarche : premier avis, suivi ou discussion d’une intervention proposée. Regroupez les documents reçus et notez ce que vous souhaitez faire préciser, notamment les responsabilités de chaque intervenant."
+        }
+      ],
+      "bookingIntro": "Prenez rendez-vous pour parler de votre vision et préparer les questions utiles à votre parcours de consultation."
+    },
+    "en": {
+      "slug": "cataract",
+      "title": "Cataract information and consultation in Mamer | Dr EL HIRECH",
+      "description": "Prepare a cataract consultation in Mamer: understand symptoms, describe everyday difficulties and discuss monitoring or possible surgery.",
+      "name": "Cataract information and consultation",
+      "heroLabel": "Cataract · Consultation in Mamer",
+      "heroTitle": "Understanding cataracts",
+      "heroEmphasis": "at your consultation.",
+      "intro": "When seeing becomes less comfortable, an examination helps explore the cause. These pointers help you discuss cataracts and possible next steps with Dr M’Hamed EL HIRECH in Mamer.",
+      "profileNote": "The consultation is an opportunity to discuss the diagnosis, monitoring and possible surgery. The location, team and follow-up for any operation are discussed with the doctor according to your needs.",
+      "sections": [
+        {
+          "heading": "What a cataract means",
+          "paragraphs": [
+            "A cataract is clouding of the natural lens inside the eye. It may cause blurred vision, less vivid colours or glare. Other conditions can cause similar difficulties, so symptoms alone cannot establish the diagnosis."
+          ],
+          "source": {
+            "label": "National Eye Institute · Cataracts",
+            "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts"
+          }
+        },
+        {
+          "heading": "Describe the effect on everyday life",
+          "paragraphs": [
+            "Prepare specific examples of what has changed: reading a label, following subtitles, seeing steps or coping with headlights at night. Note activities you have reduced and those you want to keep doing. Mention whether you have already changed glasses in an attempt to improve things. It can help to distinguish the difficulty itself from the adjustments you have made around it.",
+            "Bring previous reports, your glasses and a list of medicines. If another professional has mentioned a cataract, gather their findings and the questions you still have. This helps you explain your request while keeping your own priority in view."
+          ]
+        },
+        {
+          "heading": "Discuss monitoring or an operation",
+          "paragraphs": [
+            "A cataract does not always require an immediate operation. Its effect on daily activities matters when deciding what to do. Suitable vision correction or improved lighting may help temporarily. The consultation is an opportunity to assess the situation and discuss when treatment may be appropriate."
+          ],
+          "source": {
+            "label": "NHS · Cataracts in adults",
+            "url": "https://www.nhs.uk/conditions/cataracts/"
+          }
+        },
+        {
+          "heading": "Prepare questions about the care pathway",
+          "paragraphs": [
+            "In cataract surgery, the cloudy lens is replaced with an artificial lens. Expected benefits and risks need an individual discussion. You may still need glasses afterwards. Ask how any other eye conditions could affect the expected result."
+          ],
+          "bullets": [
+            "Who would arrange the operation, and at which facility?",
+            "Which records or examinations would be needed before a decision?",
+            "Whom should you contact with questions between appointments?",
+            "How would follow-up appointments after an operation be organised?"
+          ],
+          "source": {
+            "label": "National Eye Institute · Cataract Surgery",
+            "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts/cataract-surgery"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question": "Does booking a consultation commit me to surgery?",
+          "answer": "No. You can come to discuss a possible cataract, understand an existing diagnosis or work through your questions. An appointment is an opportunity to receive explanations and talk about your circumstances."
+        },
+        {
+          "question": "What if I already have cataract records?",
+          "answer": "Explain your current stage: an initial opinion, monitoring or discussion of a proposed procedure. Collect the documents you have received and note what needs clarification, including the role of each professional involved."
+        }
+      ],
+      "bookingIntro": "Arrange an appointment to discuss your vision and prepare the questions that matter for your consultation pathway."
+    },
+    "lb": {
+      "slug": "groe-star",
+      "title": "Groe Star: Informatioun a Consultatioun zu Mamer | Dr EL HIRECH",
+      "description": "De groe Star verstoen an eng Consultatioun zu Mamer virbereeden: Symptomer, Auswierkungen am Alldag, Kontrollen a Froen iwwer eng méiglech Operatioun.",
+      "name": "Groe Star: verstoen a consultéieren",
+      "heroLabel": "Katarakt · Consultatioun zu Mamer",
+      "heroTitle": "De groe Star verstoen",
+      "heroEmphasis": "bei der Consultatioun.",
+      "intro": "Wann d’Siicht manner komfortabel gëtt, hëlleft eng Ënnersichung, d’Ursaach ze sichen. Dës Informatiounen hëllefen Iech, mam Dr M’Hamed EL HIRECH zu Mamer iwwer de groe Star an déi nächst Schrëtt ze schwätzen.",
+      "profileNote": "Bei der Consultatioun kënnt Dir iwwer d’Diagnos, d’Kontrollen an eng méiglech Operatioun schwätzen. D’Plaz vun der Operatioun, d’Ekipp an d’Nokontrolle ginn zesumme mam Dokter jee no Ärer Situatioun gekläert.",
+      "sections": [
+        {
+          "heading": "Wat ass de groe Star?",
+          "paragraphs": [
+            "Beim groe Star, och Katarakt genannt, gëtt déi natierlech Lëns am A dréif. Dat ka verschwomme Siicht, manner kräfteg Faarwen oder Blendung verursaachen. Déi selwecht Schwieregkeete kënnen och aner Ursaachen hunn. D’Symptomer eleng ginn dofir net duer, fir eng Diagnos ze stellen."
+          ],
+          "source": {
+            "label": "National Eye Institute · Cataracts",
+            "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts"
+          }
+        },
+        {
+          "heading": "D’Auswierkungen am Alldag beschreiwen",
+          "paragraphs": [
+            "Bereet konkret Beispiller vir: eng Etikett liesen, Ënnertitele verfollegen, Träppleken erkennen oder nuets d’Scheinwerfer vun Autoen erdroen. Notéiert, wéi eng Aktivitéiten Dir reduzéiert hutt a wéi eng Dir bäibehale wëllt. Sot och, ob Dir scho probéiert hutt, d’Situatioun mat engem neie Brëll ze verbesseren. Beschreift souwuel de Problem wéi och d’Upassungen, déi Dir am Alldag scho gemaach hutt.",
+            "Bréngt fréier Rapporte mat, Äre Brëll an eng Lëscht vun Äre Medikamenter. Wann en anere Fachmann e groe Star ugeschwat huet, sicht seng Conclusiounen an déi nach oppe Froen zesummen. Sou kënnt Dir Är Ufro erklären an Är eege Prioritéit am Bléck behalen."
+          ]
+        },
+        {
+          "heading": "Kontrollen oder eng Operatioun diskutéieren",
+          "paragraphs": [
+            "E groe Star muss net ëmmer direkt operéiert ginn. Seng Auswierkungen op den Alldag spille bei der Entscheedung eng Roll. Eng ugepasste Korrektur oder besser Beliichtung kann zäitweis hëllefen. Bei der Consultatioun gëtt d’Situatioun ënnersicht an diskutéiert, wéini eng Behandlung sënnvoll ka sinn."
+          ],
+          "source": {
+            "label": "NHS · Cataracts in adults",
+            "url": "https://www.nhs.uk/conditions/cataracts/"
+          }
+        },
+        {
+          "heading": "Froen iwwer de Verlaf virbereeden",
+          "paragraphs": [
+            "Bei enger Kataraktoperatioun gëtt déi dréif Lëns duerch eng kënschtlech Lëns ersat. Déi erwaart Virdeeler an d’Risike ginn individuell beschwat. E Brëll kann duerno nach néideg sinn. Frot, wéi aner méiglech Aekrankheeten dat erwaart Resultat beaflosse kéinten."
+          ],
+          "bullets": [
+            "Wien géif d’Operatioun organiséieren, an a wéi engem Etablissement?",
+            "Wéi eng Dokumenter an Ënnersichunge wiere virun der Entscheedung néideg?",
+            "U wie kënnt Dir Iech mat Froen tëscht de Rendez-vouse wenden?",
+            "Wéi géifen d’Kontrollen no enger méiglecher Operatioun organiséiert ginn?"
+          ],
+          "source": {
+            "label": "National Eye Institute · Cataract Surgery",
+            "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts/cataract-surgery"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question": "Engagéieren ech mech mat enger Consultatioun fir eng Operatioun?",
+          "answer": "Nee. Dir kënnt komme fir e méigleche groe Star ze verstoen, iwwer eng bestoend Diagnos ze schwätzen oder Är Froen ze klären. De Rendez-vous bitt Iech d’Geleeënheet, Erklärungen ze kréien an Är perséinlech Situatioun ze beschwätzen."
+        },
+        {
+          "question": "Wat ginn ech un, wann ech schonn en Dossier hunn?",
+          "answer": "Erkläert, wou Dir an Ärer Demarche stitt: éischten Avis, Kontroll oder Gespréich iwwer eng proposéiert Operatioun. Sammelt déi Dokumenter, déi Dir kritt hutt, a notéiert, wat Dir nach kläre wëllt, och d’Roll vun de verschiddene Fachleit."
+        }
+      ],
+      "bookingIntro": "Maacht e Rendez-vous, fir iwwer Är Siicht ze schwätzen an déi Froen ze klären, déi fir Äre weidere Consultatiounsverlaf wichteg sinn."
+    }
+  }
+}

@@ -1,0 +1,78 @@
+---
+import MarkdownIt from 'markdown-it';
+import BookingOptions from './BookingOptions.astro';
+import Arrow from './Arrow.astro';
+import type { PublishedPage } from '../content/custom-pages';
+import type { Locale, Translation } from '../content/translations';
+
+interface Props {
+  page: PublishedPage;
+  locale: Locale;
+  t: Translation;
+}
+
+const { page, locale, t } = Astro.props;
+const content = page.translation[locale];
+const markdown = new MarkdownIt({ html: false });
+---
+
+<div class="container custom-page">
+  <header class="custom-page-heading">
+    <h1>{content.title}</h1>
+    {content.intro && <p>{content.intro}</p>}
+  </header>
+  {content.sections.map((section) => {
+    switch (section._block) {
+      case 'text':
+        return (
+          <section>
+            {section.heading && <h2>{section.heading}</h2>}
+            <div class="custom-prose" set:html={markdown.render(section.body)} />
+          </section>
+        );
+      case 'photo':
+        return (
+          <figure>
+            <img src={section.image} alt={section.alt} loading="lazy" decoding="async" />
+            {section.caption && <figcaption>{section.caption}</figcaption>}
+          </figure>
+        );
+      case 'faq':
+        return (
+          <section>
+            <h2>{section.heading}</h2>
+            {section.items.map(({ question, answer }) => (
+              <details>
+                <summary>{question}</summary>
+                <p>{answer}</p>
+              </details>
+            ))}
+          </section>
+        );
+      case 'links':
+        return (
+          <section>
+            {section.heading && <h2>{section.heading}</h2>}
+            <ul class="custom-links">
+              {section.links.map(({ label, url }) => (
+                <li>
+                  <a class="text-link" href={url}>
+                    {label}
+                    <Arrow />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        );
+      case 'booking':
+        return (
+          <section>
+            <h2>{section.heading}</h2>
+            {section.text && <p>{section.text}</p>}
+            <BookingOptions t={t} compact />
+          </section>
+        );
+    }
+  })}
+</div>

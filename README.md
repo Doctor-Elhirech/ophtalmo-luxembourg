@@ -23,6 +23,8 @@ The repository is private, so sign in to a GitHub account that has access when p
 
 ## Making changes
 
+For browser editing, use [the Pages CMS setup and editing guide](docs/PAGES-CMS.md).
+
 1. Update your local copy with `git pull` while on the `main` branch.
 2. Edit the relevant files using the guide below. Review text changes in all three languages.
 3. Run `npm run dev` and inspect the affected pages on different screen sizes. Use `npm run build` to check the project and generate the production site.
@@ -35,11 +37,11 @@ Vercel is connected to the repository’s `main` branch. A push to that branch i
 
 | What to update | Location |
 | --- | --- |
-| Practice details, phone number, email, booking links and review links | `src/config/practice.ts` |
-| French and English website text | `src/content/translations.ts` |
-| Luxembourgish website text | `src/content/luxembourgish.ts` |
-| Patient guides in all three languages | `src/content/care-guides.ts` |
-| Legal and privacy notices | `src/content/legal.ts` |
+| Practice details, hours and booking links | `src/content/cms/practice.json` |
+| Website text in French, English and Luxembourgish | `src/content/cms/copy/` |
+| Patient guides and additional pages | `src/content/cms/guides/` and `src/content/cms/pages/` |
+| Legal and privacy notices | `src/content/cms/copy/legal.json` |
+| Pages CMS editor fields and menu | `.pages.yml` |
 | Page routes | `src/pages/` |
 | Page sections and the WhatsApp form | `src/components/` |
 | Layout, navigation and metadata | `src/layouts/BaseLayout.astro` and `src/config/seo.ts` |
@@ -51,6 +53,8 @@ The WhatsApp form opens a prepared message in WhatsApp. The visitor reviews it a
 ## Updating photographs
 
 Replace the appropriate original file in `Photos/`, keeping its filename. Run `npm run build` to regenerate optimized images and image metadata, then review the resulting changes and the site’s photo layouts before committing.
+
+Pages CMS can also select replacement photos from its **Website photos** library. The build processes the replacement selections in `src/content/cms/photos.json`.
 
 | File | Photograph |
 | --- | --- |
@@ -71,6 +75,7 @@ Replace the appropriate original file in `Photos/`, keeping its filename. Run `n
 | `npm run preview` | Serve the built site locally |
 | `npm run qa` | Run browser checks for the main pages |
 | `npm run qa:seo` | Check localized guides and search metadata |
+| `npm run qa:cms` | Check edits, uploads, publishing and deletion using a temporary copy |
 | `npm run qa:legal` | Check legal pages and the map integration |
 | `npm run qa:performance` | Check responsive images, fonts and interactions |
 

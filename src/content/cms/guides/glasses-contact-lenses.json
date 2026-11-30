@@ -1,0 +1,217 @@
+{
+  "label": "Lunettes et lentilles de contact",
+  "published": true,
+  "order": 2,
+  "translation": {
+    "fr": {
+      "slug": "lunettes-lentilles",
+      "title": "Lunettes et lentilles de contact à Mamer | Dr EL HIRECH",
+      "description": "Lunettes et lentilles à Mamer : comprendre la correction visuelle, préparer votre consultation et aborder confort, adaptation et entretien.",
+      "name": "Lunettes et lentilles de contact",
+      "heroLabel": "Correction de la vision · Mamer",
+      "heroTitle": "Lunettes et lentilles,",
+      "heroEmphasis": "pour votre quotidien.",
+      "intro": "Lecture, travail sur écran, déplacements : vos habitudes comptent lorsque vous parlez de lunettes ou de lentilles. Préparez vos questions pour une consultation avec le Dr M’Hamed EL HIRECH à Mamer.",
+      "profileNote": "Le choix de votre correction se discute en fonction de l’examen, de votre confort et des activités de votre quotidien.",
+      "sections": [
+        {
+          "heading": "Comprendre le besoin de correction",
+          "paragraphs": [
+            "La myopie gêne surtout la vision de loin. L’hypermétropie peut gêner la vision de près, l’astigmatisme la netteté à différentes distances et la presbytie la lecture avec l’âge. L’examen aide à identifier le besoin de correction. Une gêne persistante avec vos lunettes mérite d’être signalée plutôt que d’être attribuée automatiquement à la fatigue."
+          ],
+          "source": {
+            "label": "National Eye Institute · Refractive Errors",
+            "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors"
+          }
+        },
+        {
+          "heading": "Parler de vos lunettes actuelles",
+          "paragraphs": [
+            "Apportez les paires que vous utilisez réellement et, si possible, votre dernière ordonnance. Expliquez ce qui fonctionne bien et ce qui reste difficile : texte trop proche, changement fréquent de paire, lecture de documents à côté d’un écran. Mentionnez aussi une nouvelle activité qui modifie vos besoins."
+          ],
+          "bullets": [
+            "À quelle distance regardez-vous votre écran principal ?",
+            "Utilisez-vous la même paire pour lire et vous déplacer ?",
+            "La gêne existe-t-elle avec toutes vos lunettes ou une seule paire ?"
+          ]
+        },
+        {
+          "heading": "Aborder le port de lentilles",
+          "paragraphs": [
+            "Les lentilles reposent directement sur l’œil ; leur choix nécessite une adaptation à votre œil et à votre correction. Discutez du confort, de la manipulation et du rythme de port. Une ordonnance de lunettes ne suffit pas, à elle seule, pour choisir des lentilles.",
+            "Pour un premier échange, notez vos attentes et vos difficultés éventuelles à mettre ou retirer une lentille. Si vous en portez déjà, gardez la boîte ou une photo de l’étiquette et précisez le produit d’entretien utilisé. Demandez au cabinet s’il faut venir avec vos lentilles ou les retirer auparavant."
+          ],
+          "source": {
+            "label": "National Eye Institute · Contact Lenses",
+            "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/contact-lenses"
+          }
+        },
+        {
+          "heading": "Garder de bons gestes d’entretien",
+          "paragraphs": [
+            "Lavez et séchez vos mains avant de manipuler les lentilles. Respectez l’entretien recommandé, évitez l’eau du robinet sur les lentilles et leur étui, et retirez-les pour la douche ou la baignade. Ne dormez pas avec sans consigne spécifique du professionnel qui vous suit."
+          ],
+          "source": {
+            "label": "Moorfields Eye Hospital, NHS · Care of your soft contact lenses",
+            "url": "https://www.moorfields.nhs.uk/for-patients/visual-aids/contact-lenses/care-of-your-soft-contact-lenses"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question": "Que faire si mon œil devient rouge avec mes lentilles ?",
+          "answer": "Retirez les lentilles et demandez rapidement un avis médical. Un œil rouge chez un porteur de lentilles peut être lié à une infection ; une douleur ou une baisse de vision renforce la nécessité d’une évaluation urgente.",
+          "source": {
+            "label": "NHS · Red eye",
+            "url": "https://www.nhs.uk/symptoms/red-eye/"
+          }
+        },
+        {
+          "question": "Comment préparer une demande de renouvellement ?",
+          "answer": "Indiquez la date de votre dernière correction et tout changement depuis. Précisez si vous souhaitez reparler de lunettes, de lentilles ou des deux, afin que votre demande soit compréhensible dès la prise de contact."
+        }
+      ],
+      "bookingIntro": "Pour discuter de votre correction à Mamer, indiquez vos habitudes de port et votre besoin principal lors de la prise de rendez-vous."
+    },
+    "en": {
+      "slug": "glasses-contact-lenses",
+      "title": "Glasses and contact lenses in Mamer | Dr EL HIRECH",
+      "description": "Discuss glasses and contact lenses in Mamer: understand vision correction, prepare your appointment and ask about comfort, fitting and lens care.",
+      "name": "Glasses and contact lenses",
+      "heroLabel": "Vision correction · Mamer",
+      "heroTitle": "Glasses and contacts,",
+      "heroEmphasis": "for everyday life.",
+      "intro": "Reading, working at a screen and getting around all shape what you need from your vision. Prepare your questions about glasses or contact lenses for Dr M’Hamed EL HIRECH in Mamer.",
+      "profileNote": "The choice of vision correction takes account of your examination, comfort and the activities that matter in your daily life.",
+      "sections": [
+        {
+          "heading": "Understand the need for correction",
+          "paragraphs": [
+            "Short-sightedness mainly blurs distance vision. Long-sightedness can affect near vision, astigmatism can blur different distances, and presbyopia makes close work harder with age. An examination helps identify your correction needs. Report persistent difficulty with your glasses rather than assuming it is simply tiredness."
+          ],
+          "source": {
+            "label": "National Eye Institute · Refractive Errors",
+            "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors"
+          }
+        },
+        {
+          "heading": "Talk about the glasses you use",
+          "paragraphs": [
+            "Bring the pairs you actually wear and your latest prescription if available. Explain what works well and what is still difficult: holding text too close, changing pairs frequently or reading paperwork alongside a monitor. Mention a new activity that has changed what you need. Concrete examples are more useful than trying to describe everything as simply blurred."
+          ],
+          "bullets": [
+            "How far away is your main computer screen?",
+            "Do you use the same pair for reading and moving around?",
+            "Does the difficulty occur with every pair or just one?"
+          ]
+        },
+        {
+          "heading": "Discuss contact lens wear",
+          "paragraphs": [
+            "Contact lenses sit on the eye and need to be fitted for your eyes and prescription. Discuss comfort, handling and your wearing routine. A glasses prescription alone is not enough to choose contact lenses.",
+            "For a first discussion, note your expectations and any difficulty inserting or removing lenses. If you already use them, keep the packaging or a photograph of the label and name your cleaning product. Ask the practice whether to arrive wearing lenses or remove them beforehand. You can also explain whether you want occasional wear or a regular alternative to glasses."
+          ],
+          "source": {
+            "label": "National Eye Institute · Contact Lenses",
+            "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/contact-lenses"
+          }
+        },
+        {
+          "heading": "Keep up good lens care",
+          "paragraphs": [
+            "Wash and dry your hands before handling lenses. Follow the recommended cleaning routine, keep tap water away from lenses and their case, and remove lenses before showering or swimming. Do not sleep in them unless specifically advised by your eye care professional."
+          ],
+          "source": {
+            "label": "Moorfields Eye Hospital, NHS · Care of your soft contact lenses",
+            "url": "https://www.moorfields.nhs.uk/for-patients/visual-aids/contact-lenses/care-of-your-soft-contact-lenses"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question": "What if my eye becomes red while wearing lenses?",
+          "answer": "Remove your lenses and seek prompt medical advice. A red eye in a contact lens wearer can indicate infection; pain or reduced vision makes urgent assessment especially important.",
+          "source": {
+            "label": "NHS · Red eye",
+            "url": "https://www.nhs.uk/symptoms/red-eye/"
+          }
+        },
+        {
+          "question": "How should I prepare a renewal request?",
+          "answer": "Give the date of your last prescription and mention any changes since then. Explain whether you want to discuss glasses, lenses or both so that your request is clear from the first contact."
+        }
+      ],
+      "bookingIntro": "When booking a consultation in Mamer, explain your current glasses or lens routine and the main issue you would like to discuss."
+    },
+    "lb": {
+      "slug": "brell-kontaktlensen",
+      "title": "Brëll a Kontaktlënsen zu Mamer | Dr EL HIRECH",
+      "description": "Informatiounen iwwer Brëll a Kontaktlënsen zu Mamer: Korrektur vun der Siicht, Virbereedung vun der Consultatioun, Komfort, Upassung a Fleeg.",
+      "name": "Brëll a Kontaktlënsen",
+      "heroLabel": "Korrektur vun der Siicht · Mamer",
+      "heroTitle": "Brëll a Kontaktlënsen,",
+      "heroEmphasis": "fir Ären Alldag.",
+      "intro": "Liesen, um Ecran schaffen an ënnerwee sinn: Är Gewunnechte si wichteg, wann Dir iwwer Brëll oder Kontaktlënsen schwätzt. Bereet Är Froen un den Dr M’Hamed EL HIRECH zu Mamer vir.",
+      "profileNote": "Bei der Wiel vun Ärer Korrektur ginn d’Resultater vun der Ënnersichung, Äre Komfort an Är Aktivitéiten am Alldag berücksichtegt.",
+      "sections": [
+        {
+          "heading": "De Besoin u Korrektur verstoen",
+          "paragraphs": [
+            "Bei Kuerzsiichtegkeet ass virun allem d’Siicht an d’Distanz onschaarf. Wäitsiichtegkeet kann d’Nosiicht beaflossen, Astigmatismus d’Schäerft op verschidden Distanzen a Presbyopie d’Liese mam Alter. Eng Ënnersichung hëlleft, de Korrekturbedarf ze klären. Sot dem Dokter, wann Dir trotz Brëll weider Schwieregkeeten hutt, amplaz dat automatesch op Middegkeet zeréckzeféieren."
+          ],
+          "source": {
+            "label": "National Eye Institute · Refractive Errors",
+            "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors"
+          }
+        },
+        {
+          "heading": "Iwwer Ären aktuelle Brëll schwätzen",
+          "paragraphs": [
+            "Bréngt déi Brëller mat, déi Dir wierklech benotzt, a wa méiglech Är lescht Ordonnance. Erkläert, wat gutt geet a wat schwéier bleift: Text ganz no un d’Aen halen, dacks d’Brëll wiesselen oder Dokumenter nieft engem Ecran liesen. Sot och, ob eng nei Aktivitéit Är Besoine verännert huet. Konkret Beispiller maachen Är Ufro méi verständlech."
+          ],
+          "bullets": [
+            "Wéi wäit ass Ären Haaptecran vun Iech ewech?",
+            "Benotzt Dir deeselwechte Brëll fir ze liesen a fir ënnerwee?",
+            "Besteet d’Schwieregkeet mat all Äre Brëller oder nëmme mat engem?"
+          ]
+        },
+        {
+          "heading": "Iwwer Kontaktlënse schwätzen",
+          "paragraphs": [
+            "Kontaktlënse leien direkt um A a mussen un Är Aen an Är Korrektur ugepasst ginn. Schwätzt iwwer Komfort, Handhabung a wéi dacks Dir se droe wëllt. Eng Brëllenordonnance eleng geet net duer, fir Kontaktlënsen auszewielen.",
+            "Notéiert fir dat éischt Gespréich Är Erwaardungen an eventuell Problemer beim Asëtzen oder Eraushuele vun de Lënsen. Wann Dir scho Lënsen drot, haalt d’Verpakung oder eng Foto vun der Etikett prett a nennt Äert Fleegemëttel. Frot d’Praxis, ob Dir mat de Lënse komme sollt oder se virdrun eraushuele musst."
+          ],
+          "source": {
+            "label": "National Eye Institute · Contact Lenses",
+            "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/contact-lenses"
+          }
+        },
+        {
+          "heading": "Op eng gutt Fleeg oppassen",
+          "paragraphs": [
+            "Wäscht an dréchent Är Hänn, ier Dir d’Lënsen upaakt. Haalt Iech un déi recommandéiert Fleeg, benotzt kee Krunnewaasser fir Lënsen oder Behälter an huelt d’Lënse virum Duschen oder Schwammen eraus. Schlooft net domat, ausser wann de Fachmann, deen Iech betreit, et ausdrécklech esou virgesinn huet."
+          ],
+          "source": {
+            "label": "Moorfields Eye Hospital, NHS · Care of your soft contact lenses",
+            "url": "https://www.moorfields.nhs.uk/for-patients/visual-aids/contact-lenses/care-of-your-soft-contact-lenses"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "question": "Wat maachen ech, wann mäin A mat Lënse rout gëtt?",
+          "answer": "Huelt d’Lënsen eraus a sicht séier medezinesche Rot. E rout A bei Kontaktlënsedréier kann op eng Infektioun hiweisen. Péng oder eng méi schlecht Siicht maachen eng dréngend Ënnersichung besonnesch wichteg.",
+          "source": {
+            "label": "NHS · Red eye",
+            "url": "https://www.nhs.uk/symptoms/red-eye/"
+          }
+        },
+        {
+          "question": "Wéi bereeden ech eng Erneierung vun der Ordonnance vir?",
+          "answer": "Gitt den Datum vun Ärer leschter Korrektur un an nennt d’Verännerungen zënterhier. Sot, ob Dir iwwer Brëll, Kontaktlënsen oder béides schwätze wëllt, fir datt Är Ufro vum éischte Kontakt u kloer ass."
+        }
+      ],
+      "bookingIntro": "Gitt bei der Buchung zu Mamer un, wéi Dir Äre Brëll oder Lënsen aktuell benotzt a wat Dir gär bespreche wëllt."
+    }
+  }
+}

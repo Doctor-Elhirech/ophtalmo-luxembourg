@@ -1,0 +1,217 @@
+{
+  "practicePage": {
+    "fr": {
+      "label": "Le cabinet à Mamer",
+      "title": "Avant de venir,",
+      "emphasis": "savoir où vous allez.",
+      "intro": "Découvrez les espaces du cabinet d’ophtalmologie au 110 Route d’Arlon à Mamer et préparez votre visite.",
+      "arrivalTitle": "Venir au cabinet",
+      "arrivalHeading": "Nous trouver à Mamer.",
+      "entrancePhotoLabel": "Le cabinet à Mamer",
+      "entrancePhotoNote": "Vue du bâtiment du cabinet, au 110 Route d’Arlon à Mamer.",
+      "entranceDetailCaption": "L’entrée du bâtiment",
+      "entranceDetailAlt": "Vue de la porte vitrée à encadrement rouge et de la façade du bâtiment à Mamer",
+      "hoursLink": "Voir les horaires et coordonnées",
+      "arrivalNotes": [
+        {
+          "title": "Entrée & arrivée",
+          "text": "Le cabinet se situe au rez-de-chaussée du 110 Route d’Arlon. Utilisez l’itinéraire pour préparer votre trajet et gardez votre confirmation de rendez-vous à portée de main."
+        },
+        {
+          "title": "Préparer votre venue",
+          "text": "Apportez vos lunettes, votre ordonnance et vos précédents comptes rendus si vous en avez. Pour une question sur le stationnement ou un besoin d’accès particulier, appelez le cabinet avant votre déplacement."
+        }
+      ],
+      "galleryLabel": "À l’intérieur du cabinet",
+      "galleryTitle": "Les espaces de consultation",
+      "galleryIntro": "Découvrez la salle d’examen et le bureau de consultation du cabinet de Mamer.",
+      "galleryCaptions": [
+        "La salle d’examen",
+        "Un autre angle de la salle d’examen",
+        "Le bureau de consultation"
+      ],
+      "bookingLabel": "Réserver avant de venir",
+      "bookingTitle": "Prêt pour votre visite ?",
+      "bookingIntro": "Consultez les disponibilités et réservez sur la plateforme de votre choix."
+    },
+    "en": {
+      "label": "The practice in Mamer",
+      "title": "Before you arrive,",
+      "emphasis": "know what to expect.",
+      "intro": "Explore the ophthalmology practice at 110 Route d’Arlon in Mamer and prepare for your eye appointment.",
+      "arrivalTitle": "Arriving at the practice",
+      "arrivalHeading": "Find us in Mamer.",
+      "entrancePhotoLabel": "The practice in Mamer",
+      "entrancePhotoNote": "The practice building at 110 Route d’Arlon in Mamer.",
+      "entranceDetailCaption": "The building entrance",
+      "entranceDetailAlt": "View of the red-framed glass door and building facade in Mamer",
+      "hoursLink": "View hours and contact details",
+      "arrivalNotes": [
+        {
+          "title": "Entrance & arrival",
+          "text": "The practice is on the ground floor at 110 Route d’Arlon. Use the directions to plan your journey and keep your appointment confirmation to hand."
+        },
+        {
+          "title": "Preparing for your visit",
+          "text": "Bring your glasses, prescription and previous eye reports if you have them. For parking information or a particular access need, call the practice before travelling."
+        }
+      ],
+      "galleryLabel": "Inside the practice",
+      "galleryTitle": "Consultation spaces",
+      "galleryIntro": "Explore the examination room and consultation office at the Mamer practice.",
+      "galleryCaptions": [
+        "The examination room",
+        "Another view of the examination room",
+        "The consultation office"
+      ],
+      "bookingLabel": "Book before you arrive",
+      "bookingTitle": "Ready for your visit?",
+      "bookingIntro": "Check availability and book on the platform that suits you."
+    },
+    "lb": {
+      "label": "D’Praxis zu Mamer",
+      "title": "Ier Dir kommt,",
+      "emphasis": "wësst Dir, wat Iech erwaart.",
+      "intro": "Entdeckt d’Raim vun der Aepraxis op der 110 Route d’Arlon zu Mamer a bereet Äre Besuch vir.",
+      "arrivalTitle": "Bei d’Praxis kommen",
+      "arrivalHeading": "Hei fannt Dir eis zu Mamer.",
+      "entrancePhotoLabel": "D’Praxis zu Mamer",
+      "entrancePhotoNote": "D’Gebai vun der Praxis op der 110 Route d’Arlon zu Mamer.",
+      "entranceDetailCaption": "D’Entrée vum Gebai",
+      "entranceDetailAlt": "Vue vun der rout agerummter Glasdier an der Fassad vum Gebai zu Mamer",
+      "hoursLink": "Ëffnungszäiten a Kontaktdaten ukucken",
+      "arrivalNotes": [
+        {
+          "title": "Entrée & Ukonft",
+          "text": "D’Praxis läit um Rez-de-chaussée op der 110 Route d’Arlon. Plangt Äre Wee mam Itinéraire an haalt Är Rendez-vous-Bestätegung prett."
+        },
+        {
+          "title": "Äre Besuch virbereeden",
+          "text": "Bréngt Äre Brëll, Är Verschreiwung a fréier Rapporte vun Aenënnersichunge mat, wann Dir der hutt. Fir Froen iwwer d’Parken oder e spezielle Besoin beim Accès, rufft d’Praxis virum Besuch un."
+        }
+      ],
+      "galleryLabel": "An der Praxis",
+      "galleryTitle": "D’Raim vun der Praxis",
+      "galleryIntro": "Entdeckt den Ënnersichungsraum an de Consultatiounsbüro vun der Praxis zu Mamer.",
+      "galleryCaptions": [
+        "Den Ënnersichungsraum",
+        "Eng aner Vue vum Ënnersichungsraum",
+        "De Consultatiounsbüro"
+      ],
+      "bookingLabel": "Virum Besuch reservéieren",
+      "bookingTitle": "Prett fir Äre Besuch?",
+      "bookingIntro": "Kuckt déi fräi Rendez-vousen a reservéiert op der Plattform vun Ärer Wiel."
+    }
+  },
+  "journey": {
+    "fr": {
+      "label": "Votre visite",
+      "title": "Un parcours,",
+      "emphasis": "en toute simplicité.",
+      "steps": [
+        {
+          "title": "Choisir un rendez-vous",
+          "text": "Consultez les disponibilités et réservez directement sur Doctena."
+        },
+        {
+          "title": "Venir au cabinet",
+          "text": "Retrouvez-nous au 110 Route d’Arlon, L‑8210 Mamer."
+        },
+        {
+          "title": "La consultation",
+          "text": "Un échange avec le médecin et un examen ophtalmologique."
+        },
+        {
+          "title": "Et après",
+          "text": "Le médecin vous présente ses recommandations et le suivi adapté."
+        }
+      ]
+    },
+    "en": {
+      "label": "Your visit",
+      "title": "A simple path",
+      "emphasis": "to your appointment.",
+      "steps": [
+        {
+          "title": "Choose an appointment",
+          "text": "Check availability and book directly through Doctena."
+        },
+        {
+          "title": "Come to the practice",
+          "text": "Find us at 110 Route d’Arlon, L‑8210 Mamer."
+        },
+        {
+          "title": "Your consultation",
+          "text": "A conversation with the doctor and an eye examination."
+        },
+        {
+          "title": "What comes next",
+          "text": "Your doctor will discuss recommendations and appropriate follow-up."
+        }
+      ]
+    },
+    "lb": {
+      "label": "Äre Besuch",
+      "title": "E kloere Wee",
+      "emphasis": "bis bei Äre Rendez-vous.",
+      "steps": [
+        {
+          "title": "Rendez-vous auswielen",
+          "text": "Kuckt déi fräi Rendez-vousen a reservéiert direkt iwwer Doctena."
+        },
+        {
+          "title": "An d’Praxis kommen",
+          "text": "Dir fannt eis op der 110 Route d’Arlon, L‑8210 Mamer."
+        },
+        {
+          "title": "D’Consultatioun",
+          "text": "E Gespréich mam Dokter an eng Ënnersichung vun den Aen."
+        },
+        {
+          "title": "Déi nächst Schrëtt",
+          "text": "Den Dokter erkläert Iech seng Recommandatiounen an déi passend weider Betreiung."
+        }
+      ]
+    }
+  },
+  "photos": {
+    "fr": {
+      "exteriorWide": "Vue panoramique extérieure des locaux à Mamer, avec la façade et la rue",
+      "exterior": "Vue rapprochée de la façade des locaux du cabinet à Mamer",
+      "consultation": "Espace de consultation avec bureau, fauteuil gris et drapeau luxembourgeois",
+      "examination": "Salle d’examen ophtalmologique avec fauteuil rouge et bureau",
+      "examinationAlternate": "Autre angle de la salle d’examen avec fauteuil rouge et instruments",
+      "streetReference": "Vue de la rue avec un panneau indiquant plusieurs commerces et le trottoir à Mamer"
+    },
+    "en": {
+      "exteriorWide": "Panoramic exterior view of the premises in Mamer, showing the facade and street",
+      "exterior": "Closer view of the facade of the practice premises in Mamer",
+      "consultation": "Consultation space with a desk, grey chair and Luxembourg flag",
+      "examination": "Ophthalmic examination room with a red chair and desk",
+      "examinationAlternate": "Another view of the examination room with its red chair and instruments",
+      "streetReference": "Street view with a sign for several businesses and the pavement in Mamer"
+    },
+    "lb": {
+      "exteriorWide": "Breet Baussenopnam vun de Raimlechkeeten zu Mamer mat Fassad a Strooss",
+      "exterior": "Vue vun no op d’Fassad vun de Raimlechkeete vun der Praxis zu Mamer",
+      "consultation": "Consultatiounsraum mat Schreifdësch, groe Stull a Lëtzebuerger Fändel",
+      "examination": "Raum fir Aenënnersichunge mat roude Stull a Schreifdësch",
+      "examinationAlternate": "Eng aner Vue op den Ënnersichungsraum mat roude Stull an Instrumenter",
+      "streetReference": "Vue op d’Strooss zu Mamer mat engem Schëld fir verschidde Geschäfter an dem Trottoir"
+    }
+  },
+  "practiceMeta": {
+    "fr": {
+      "title": "Cabinet d’ophtalmologie à Mamer | Ophtalmo Luxembourg",
+      "description": "Visitez en images le cabinet d’ophtalmologie du Dr M’Hamed EL HIRECH au 110 Route d’Arlon, à Mamer, et préparez votre venue au Luxembourg."
+    },
+    "en": {
+      "title": "Ophthalmology Practice in Mamer | Ophtalmo Luxembourg",
+      "description": "See Dr M’Hamed EL HIRECH’s ophthalmology practice at 110 Route d’Arlon in Mamer, Luxembourg. Explore the consultation spaces and prepare for your visit."
+    },
+    "lb": {
+      "title": "Aepraxis zu Mamer | Ophtalmo Luxembourg",
+      "description": "Entdeckt d’Aepraxis vum Dr M’Hamed EL HIRECH op der 110 Route d’Arlon zu Mamer, Lëtzebuerg. Kuckt d’Fotoen a bereet Äre Besuch vir."
+    }
+  }
+}

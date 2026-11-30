@@ -8,6 +8,7 @@ import { extname, resolve, sep } from 'node:path';
 // Check only legal/privacy additions. The temporary static server always closes.
 const build = resolve(process.env.QA_BUILD_DIR || 'dist');
 const output = resolve('qa/screenshots/legal');
+const legalCopy = JSON.parse(await readFile(new URL('../src/content/cms/copy/legal.json', import.meta.url), 'utf8'));
 await mkdir(output, { recursive: true });
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.xml': 'application/xml' };
 const server = createServer(async (request, response) => {
@@ -71,7 +72,7 @@ try {
             assert.deepEqual(errors, []);
             assert.deepEqual(external, []);
             assert.equal(await page.locator('h1').count(), 1);
-            assert.equal(await page.locator('.legal-section').count(), type === 'legal' ? 6 : 9);
+            assert.equal(await page.locator('.legal-section').count(), legalCopy[type][locale].sections.length);
             assert.equal(await page.locator('.mobile-contact-bar').count(), 0);
             const data = await page.evaluate(() => ({
               lang: document.documentElement.lang,

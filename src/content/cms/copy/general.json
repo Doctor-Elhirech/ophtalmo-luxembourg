@@ -1,0 +1,167 @@
+{
+  "nav": {
+    "fr": {
+      "home": "Accueil",
+      "doctor": "Le médecin",
+      "expertise": "Expertises",
+      "practice": "Le cabinet",
+      "contact": "Accès & contact"
+    },
+    "en": {
+      "home": "Home",
+      "doctor": "The doctor",
+      "expertise": "Expertise",
+      "practice": "The practice",
+      "contact": "Find & contact us"
+    },
+    "lb": {
+      "home": "Startsäit",
+      "doctor": "Den Dokter",
+      "expertise": "Leeschtungen",
+      "practice": "D’Praxis",
+      "contact": "Wee & Kontakt"
+    }
+  },
+  "accessibility": {
+    "fr": {
+      "skip": "Aller au contenu",
+      "mainNav": "Navigation principale",
+      "footerNav": "Navigation de pied de page",
+      "language": "Choisir la langue",
+      "menu": "Ouvrir le menu",
+      "closeMenu": "Fermer le menu",
+      "closeGallery": "Fermer la photographie",
+      "previous": "Photographie précédente",
+      "next": "Photographie suivante",
+      "openPhoto": "Agrandir la photographie",
+      "newTab": "nouvel onglet",
+      "imageUnavailable": "Photographie momentanément indisponible",
+      "gallery": "Photographies du cabinet",
+      "copyEmail": "Copier l’adresse e-mail"
+    },
+    "en": {
+      "skip": "Skip to content",
+      "mainNav": "Main navigation",
+      "footerNav": "Footer navigation",
+      "language": "Choose your language",
+      "menu": "Open menu",
+      "closeMenu": "Close menu",
+      "closeGallery": "Close photograph",
+      "previous": "Previous photograph",
+      "next": "Next photograph",
+      "openPhoto": "Enlarge photograph",
+      "newTab": "new tab",
+      "imageUnavailable": "Photograph temporarily unavailable",
+      "gallery": "Practice photographs",
+      "copyEmail": "Copy email address"
+    },
+    "lb": {
+      "skip": "Bei den Inhalt sprangen",
+      "mainNav": "Haaptnavigatioun",
+      "footerNav": "Navigatioun am Foussberäich",
+      "language": "Sprooch auswielen",
+      "menu": "Menü opmaachen",
+      "closeMenu": "Menü zoumaachen",
+      "closeGallery": "Foto zoumaachen",
+      "previous": "Viregt Foto",
+      "next": "Nächst Foto",
+      "openPhoto": "Foto vergréisseren",
+      "newTab": "neien Tab",
+      "imageUnavailable": "D’Foto ass de Moment net verfügbar",
+      "gallery": "Fotoe vun der Praxis",
+      "copyEmail": "E-Mail-Adress kopéieren"
+    }
+  },
+  "action": {
+    "fr": {
+      "book": "Prendre rendez-vous",
+      "home": "Retour à l’accueil",
+      "availability": "Voir les disponibilités",
+      "directions": "Itinéraire Google Maps",
+      "discover": "Découvrir le cabinet",
+      "call": "Appeler le cabinet",
+      "profile": "Parcours sur Doctena",
+      "moreDoctor": "Découvrir le parcours complet",
+      "moreExpertise": "Voir toutes les expertises",
+      "moreContact": "Voir les coordonnées et les horaires"
+    },
+    "en": {
+      "book": "Book an appointment",
+      "home": "Back to home",
+      "availability": "View availability",
+      "directions": "Google Maps directions",
+      "discover": "Discover the practice",
+      "call": "Call the practice",
+      "profile": "Background on Doctena",
+      "moreDoctor": "Read the full background",
+      "moreExpertise": "View all care areas",
+      "moreContact": "View contact details and hours"
+    },
+    "lb": {
+      "book": "Rendez-vous maachen",
+      "home": "Zréck op d’Startsäit",
+      "availability": "Fräi Rendez-vousen ukucken",
+      "directions": "Wee op Google Maps",
+      "discover": "D’Praxis entdecken",
+      "call": "D’Praxis uruffen",
+      "profile": "Beruffleche Wee op Doctena",
+      "moreDoctor": "Méi iwwer den Dokter liesen",
+      "moreExpertise": "All Leeschtunge kucken",
+      "moreContact": "Kontakt an Ëffnungszäite kucken"
+    }
+  },
+  "footer": {
+    "fr": {
+      "descriptor": "Cabinet d’ophtalmologie à Mamer",
+      "rightsReserved": "Tous droits réservés.",
+      "closing": "L’attention, à chaque regard.",
+      "top": "Retour en haut"
+    },
+    "en": {
+      "descriptor": "Ophthalmology practice in Mamer",
+      "rightsReserved": "All rights reserved.",
+      "closing": "Your vision. Our attention.",
+      "top": "Back to top"
+    },
+    "lb": {
+      "descriptor": "Aepraxis zu Mamer",
+      "rightsReserved": "All Rechter virbehalen.",
+      "closing": "Är Siicht. Eis Suergfalt.",
+      "top": "Zréck no uewen"
+    }
+  },
+  "analytics": {
+    "fr": {
+      "label": "Choix de mesure d’audience",
+      "title": "Mesure d’audience facultative",
+      "description": "Autorisez Google Analytics à mesurer les visites du site. Vous pourrez modifier votre choix dans « Choix des cookies ».",
+      "accept": "Accepter",
+      "reject": "Refuser",
+      "privacy": "En savoir plus",
+      "settings": "Choix des cookies"
+    },
+    "en": {
+      "label": "Audience measurement choice",
+      "title": "Optional analytics",
+      "description": "Allow Google Analytics to measure visits to this website. You can change your choice later in Cookie settings.",
+      "accept": "Accept",
+      "reject": "Reject",
+      "privacy": "Learn more",
+      "settings": "Cookie settings"
+    },
+    "lb": {
+      "label": "Auswiel fir d’Visiteursmoossung",
+      "title": "Fräiwëlleg Visiteursmoossung",
+      "description": "Erlaabt Google Analytics, d’Visitten op dëser Websäit ze moossen. Dir kënnt Är Wiel spéider an de Cookie-Astellunge änneren.",
+      "accept": "Akzeptéieren",
+      "reject": "Ofleenen",
+      "privacy": "Méi gewuer ginn",
+      "settings": "Cookie-Astellungen"
+    }
+  },
+  "sharingAlt": {
+    "fr": "Ophtalmo Luxembourg — Dr M’Hamed EL HIRECH, ophtalmologie à Mamer. Photo du cabinet.",
+    "en": "Ophtalmo Luxembourg — Dr M’Hamed EL HIRECH, ophthalmology in Mamer. Photograph of the practice.",
+    "lb": "Ophtalmo Luxembourg — Dr M’Hamed EL HIRECH, Aenheilkunde zu Mamer. Foto vun der Praxis."
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "contactPage": {
+    "fr": {
+      "label": "Accès & rendez-vous à Mamer",
+      "title": "Prenez rendez‑vous.",
+      "emphasis": "Préparez votre visite.",
+      "intro": "Prenez rendez-vous avec votre ophtalmologue à Mamer et retrouvez l’adresse, le téléphone et l’itinéraire du cabinet.",
+      "bookingTitle": "Réserver en ligne",
+      "bookingPanelTitle": "Choisissez votre plateforme",
+      "bookingText": "Consultez les disponibilités et terminez votre réservation sur la plateforme de votre choix.",
+      "doctenaLabel": "Réserver sur Doctena",
+      "doctiproLabel": "Réserver sur Doctipro",
+      "phoneTitle": "Une question avant de réserver ?",
+      "detailsTitle": "L’essentiel avant votre visite",
+      "hoursText": "Horaires d’ouverture publiés sur Doctena. Les disponibilités peuvent varier selon la plateforme : présentez-vous à l’heure confirmée lors de votre réservation.",
+      "directionsLabel": "Ouvrir l’itinéraire Google Maps"
+    },
+    "en": {
+      "label": "Appointments in Mamer",
+      "title": "Book an appointment.",
+      "emphasis": "Plan your visit.",
+      "intro": "Book an appointment with your ophthalmologist in Mamer and find the practice address, phone number and directions.",
+      "bookingTitle": "Book online",
+      "bookingPanelTitle": "Choose a booking platform",
+      "bookingText": "Check availability and complete your booking on the platform you prefer.",
+      "doctenaLabel": "Book on Doctena",
+      "doctiproLabel": "Book on Doctipro",
+      "phoneTitle": "A question before booking?",
+      "detailsTitle": "Before your visit",
+      "hoursText": "Practice opening hours published on Doctena. Availability may differ between booking platforms: arrive at the time confirmed in your booking.",
+      "directionsLabel": "Open Google Maps directions"
+    },
+    "lb": {
+      "label": "Rendez-vous zu Mamer",
+      "title": "Maacht e Rendez-vous.",
+      "emphasis": "Bereet Äre Besuch vir.",
+      "intro": "Maacht e Rendez-vous bei Ärem Aendokter zu Mamer a fannt d’Adress, d’Telefonsnummer an de Wee bei d’Praxis.",
+      "bookingTitle": "Online reservéieren",
+      "bookingPanelTitle": "Wielt Är Plattform",
+      "bookingText": "Kuckt déi fräi Rendez-vousen a schléisst d’Reservatioun op der Plattform vun Ärer Wiel of.",
+      "doctenaLabel": "Op Doctena reservéieren",
+      "doctiproLabel": "Op Doctipro reservéieren",
+      "phoneTitle": "Eng Fro virun der Reservatioun?",
+      "detailsTitle": "Äre Besuch am Iwwerbléck",
+      "hoursText": "Ëffnungszäite vun der Praxis, wéi se op Doctena stinn. D’Disponibilitéite kënnen tëscht de Plattformen ofwäichen: kommt zu der Zäit, déi an Ärer Reservatioun bestätegt ass.",
+      "directionsLabel": "Wee op Google Maps opmaachen"
+    }
+  },
+  "appointment": {
+    "fr": {
+      "label": "Votre prochain rendez-vous",
+      "title": "Prenons le temps",
+      "emphasis": "de votre regard.",
+      "text": "Choisissez votre créneau directement sur Doctena.",
+      "phoneLabel": "Vous préférez nous appeler ?",
+      "bookingNote": "La réservation s’effectue sur Doctena.",
+      "alternativeBooking": "Réserver aussi sur Doctipro — Mamer"
+    },
+    "en": {
+      "label": "Your next appointment",
+      "title": "Let’s make time",
+      "emphasis": "for your vision.",
+      "text": "Choose your appointment directly through Doctena.",
+      "phoneLabel": "Prefer to call us?",
+      "bookingNote": "Booking is handled by Doctena.",
+      "alternativeBooking": "Also book through Doctipro — Mamer"
+    },
+    "lb": {
+      "label": "Ären nächste Rendez-vous",
+      "title": "Mir huelen eis Zäit",
+      "emphasis": "fir Är Siicht.",
+      "text": "Wielt Äre Rendez-vous direkt iwwer Doctena.",
+      "phoneLabel": "Rufft Dir léiwer un?",
+      "bookingNote": "D’Reservatioun leeft iwwer Doctena.",
+      "alternativeBooking": "Och iwwer Doctipro reservéieren — Mamer"
+    }
+  },
+  "faq": {
+    "fr": {
+      "label": "Avant votre visite",
+      "title": "Quelques réponses,",
+      "emphasis": "pour vous guider.",
+      "intro": "Les informations utiles pour organiser votre venue au cabinet.",
+      "items": [
+        {
+          "question": "Comment prendre rendez-vous ?",
+          "answer": "Vous pouvez réserver sur Doctena ou Doctipro pour le cabinet de Mamer. Consultez les disponibilités et finalisez votre réservation sur la plateforme choisie.",
+          "linkLabel": "Voir les options de réservation",
+          "href": "#appointment"
+        },
+        {
+          "question": "Où se trouve le cabinet ?",
+          "answer": "Le cabinet vous accueille au {{street}}, {{postalCity}}, au Luxembourg. Les coordonnées et l’itinéraire sont disponibles sur la page Accès & contact.",
+          "linkLabel": "Accès et coordonnées",
+          "href": "#contact"
+        },
+        {
+          "question": "Quelles langues sont parlées ?",
+          "answer": "Les consultations peuvent se dérouler en français ou en anglais. Ce site est disponible en français, en anglais et en luxembourgeois. Pour une autre langue de consultation, contactez le cabinet lors de la prise de rendez-vous.",
+          "linkLabel": "",
+          "href": ""
+        },
+        {
+          "question": "Comment joindre le cabinet ?",
+          "answer": "Pour une question avant votre visite, vous pouvez joindre le cabinet par téléphone ou par e-mail.",
+          "linkLabel": "Contacter le cabinet",
+          "href": "#contact"
+        }
+      ]
+    },
+    "en": {
+      "label": "Before your visit",
+      "title": "A few answers,",
+      "emphasis": "to guide you.",
+      "intro": "Useful details to help you plan your visit to the practice.",
+      "items": [
+        {
+          "question": "How do I book an appointment?",
+          "answer": "You can book through Doctena or Doctipro for the Mamer practice. Check availability and complete your booking on your chosen platform.",
+          "linkLabel": "View booking options",
+          "href": "#appointment"
+        },
+        {
+          "question": "Where is the practice?",
+          "answer": "The practice is at {{street}}, {{postalCity}}, Luxembourg. Contact details and directions are available on the Find & contact us page.",
+          "linkLabel": "Location and directions",
+          "href": "#contact"
+        },
+        {
+          "question": "Which languages are spoken?",
+          "answer": "Consultations are available in French and English. This website is available in French, English and Luxembourgish. For another consultation language, contact the practice when booking.",
+          "linkLabel": "",
+          "href": ""
+        },
+        {
+          "question": "How can I contact the practice?",
+          "answer": "If you have a question before your visit, you can contact the practice by phone or email.",
+          "linkLabel": "Contact the practice",
+          "href": "#contact"
+        }
+      ]
+    },
+    "lb": {
+      "label": "Ier Dir kommt",
+      "title": "E puer Äntwerten,",
+      "emphasis": "fir Iech ze orientéieren.",
+      "intro": "Praktesch Informatioune fir Äre Besuch an der Praxis.",
+      "items": [
+        {
+          "question": "Wéi maachen ech e Rendez-vous?",
+          "answer": "Dir kënnt fir d’Praxis zu Mamer iwwer Doctena oder Doctipro reservéieren. Kuckt déi fräi Rendez-vousen a schléisst d’Reservatioun op der gewielter Plattform of.",
+          "linkLabel": "Reservatiounsméiglechkeete kucken",
+          "href": "#appointment"
+        },
+        {
+          "question": "Wou ass d’Praxis?",
+          "answer": "D’Praxis ass op der {{street}}, {{postalCity}}, zu Lëtzebuerg. D’Kontaktdaten an de Wee fannt Dir op der Säit Wee & Kontakt.",
+          "linkLabel": "Adress a Wee",
+          "href": "#contact"
+        },
+        {
+          "question": "Wéi eng Sprooche ginn an der Praxis geschwat?",
+          "answer": "D’Consultatioune kënnen op Franséisch oder Englesch stattfannen. Dës Websäit ass op Franséisch, Englesch a Lëtzebuergesch disponibel. Fir eng aner Consultatiounssprooch, kontaktéiert d’Praxis beim Reservéieren.",
+          "linkLabel": "",
+          "href": ""
+        },
+        {
+          "question": "Wéi kann ech d’Praxis kontaktéieren?",
+          "answer": "Wann Dir virun Ärem Besuch eng Fro hutt, kënnt Dir d’Praxis per Telefon oder E-Mail kontaktéieren.",
+          "linkLabel": "D’Praxis kontaktéieren",
+          "href": "#contact"
+        }
+      ]
+    }
+  },
+  "contactSection": {
+    "fr": {
+      "label": "Nous trouver",
+      "title": "À Mamer,",
+      "emphasis": "tout simplement.",
+      "addressLabel": "Le cabinet",
+      "contactLabel": "Nous joindre",
+      "hoursLabel": "Heures d’ouverture",
+      "hoursDays": {
+        "monday": "Lundi",
+        "tuesday": "Mardi",
+        "wednesday": "Mercredi",
+        "thursday": "Jeudi",
+        "friday": "Vendredi",
+        "saturday": "Samedi",
+        "sunday": "Dimanche"
+      },
+      "hoursNote": "Consultations sur rendez-vous.",
+      "hoursSource": "Horaires du cabinet sur Doctena",
+      "mapTitle": "Localisation du cabinet Ophtalmo Luxembourg à Mamer",
+      "country": "Luxembourg"
+    },
+    "en": {
+      "label": "Find us",
+      "title": "Here in Mamer.",
+      "emphasis": "Here for you.",
+      "addressLabel": "The practice",
+      "contactLabel": "Get in touch",
+      "hoursLabel": "Opening hours",
+      "hoursDays": {
+        "monday": "Monday",
+        "tuesday": "Tuesday",
+        "wednesday": "Wednesday",
+        "thursday": "Thursday",
+        "friday": "Friday",
+        "saturday": "Saturday",
+        "sunday": "Sunday"
+      },
+      "hoursNote": "Consultations by appointment.",
+      "hoursSource": "Practice hours on Doctena",
+      "mapTitle": "Location of Ophtalmo Luxembourg practice in Mamer",
+      "country": "Luxembourg"
+    },
+    "lb": {
+      "label": "Hei fannt Dir eis",
+      "title": "Zu Mamer.",
+      "emphasis": "Fir Iech do.",
+      "addressLabel": "D’Praxis",
+      "contactLabel": "Kontakt",
+      "hoursLabel": "Ëffnungszäiten",
+      "hoursDays": {
+        "monday": "Méindeg",
+        "tuesday": "Dënschdeg",
+        "wednesday": "Mëttwoch",
+        "thursday": "Donneschdeg",
+        "friday": "Freideg",
+        "saturday": "Samschdeg",
+        "sunday": "Sonndeg"
+      },
+      "hoursNote": "Consultatiounen op Rendez-vous.",
+      "hoursSource": "Ëffnungszäite vun der Praxis op Doctena",
+      "mapTitle": "Lag vun der Praxis Ophtalmo Luxembourg zu Mamer",
+      "country": "Lëtzebuerg"
+    }
+  },
+  "whatsappForm": {
+    "fr": {
+      "label": "Message direct · WhatsApp",
+      "title": "Une question pour le cabinet ?",
+      "intro": "Rédigez votre message ici, puis vérifiez-le et envoyez-le dans WhatsApp.",
+      "name": "Votre nom",
+      "subject": "Sujet de votre message",
+      "subjectPlaceholder": "Choisissez un sujet",
+      "subjects": [
+        "Question pratique",
+        "Avant un rendez-vous",
+        "Autre demande"
+      ],
+      "message": "Votre message",
+      "messagePlaceholder": "Écrivez votre question ici…",
+      "submit": "Continuer sur WhatsApp",
+      "note": "Le message ne part pas automatiquement. Vous devrez appuyer sur Envoyer dans WhatsApp.",
+      "privacy": "Ne partagez pas de données médicales sensibles ici. Pour un rendez-vous, utilisez Doctena ou Doctipro.",
+      "link": "Écrire sur WhatsApp"
+    },
+    "en": {
+      "label": "Direct message · WhatsApp",
+      "title": "A question for the practice?",
+      "intro": "Write your message here, then review and send it in WhatsApp.",
+      "name": "Your name",
+      "subject": "What is your question about?",
+      "subjectPlaceholder": "Choose a topic",
+      "subjects": [
+        "Practical question",
+        "Before an appointment",
+        "Other enquiry"
+      ],
+      "message": "Your message",
+      "messagePlaceholder": "Write your question here…",
+      "submit": "Continue to WhatsApp",
+      "note": "Your message is not sent automatically. You will need to tap Send in WhatsApp.",
+      "privacy": "Do not share sensitive medical details here. To book, use Doctena or Doctipro.",
+      "link": "Message on WhatsApp"
+    },
+    "lb": {
+      "label": "Direkt Noriicht · WhatsApp",
+      "title": "Eng Fro un d’Praxis?",
+      "intro": "Schreift Är Noriicht hei, kontrolléiert se dono a schéckt se iwwer WhatsApp.",
+      "name": "Ären Numm",
+      "subject": "Wourëms geet Är Fro?",
+      "subjectPlaceholder": "Wielt en Thema",
+      "subjects": [
+        "Praktesch Fro",
+        "Virun engem Rendez-vous",
+        "Aner Ufro"
+      ],
+      "message": "Är Noriicht",
+      "messagePlaceholder": "Schreift Är Fro hei…",
+      "submit": "Weider op WhatsApp",
+      "note": "D’Noriicht gëtt net automatesch geschéckt. Dir musst a WhatsApp op Schécken drécken.",
+      "privacy": "Gitt hei keng sensibel medezinesch Donnéeën un. Fir e Rendez-vous benotzt Doctena oder Doctipro.",
+      "link": "Iwwer WhatsApp schreiwen"
+    }
+  },
+  "contactMeta": {
+    "fr": {
+      "title": "Rendez-vous ophtalmologue à Mamer | Accès & contact",
+      "description": "Prenez rendez-vous avec le Dr M’Hamed EL HIRECH, ophtalmologue à Mamer. Téléphone, adresse, itinéraire et réservation sur Doctena ou Doctipro."
+    },
+    "en": {
+      "title": "Ophthalmology Appointments in Mamer | Contact",
+      "description": "Book an appointment with Dr M’Hamed EL HIRECH, ophthalmologist in Mamer. Find the address, phone, directions and booking links for Doctena and Doctipro."
+    },
+    "lb": {
+      "title": "Rendez-vous beim Aendokter zu Mamer | Wee & Kontakt",
+      "description": "Maacht e Rendez-vous beim Dr M’Hamed EL HIRECH, Aendokter zu Mamer. Fannt d’Adress, den Telefon, de Wee an d’Linke fir Doctena an Doctipro."
+    }
+  }
+}

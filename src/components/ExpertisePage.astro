@@ -1,34 +1,33 @@
 ---
 import type { Locale, Translation } from '../content/translations';
-import { localePath } from '../content/translations';
-import { careGuides, careGuidePath, type CareGuideId } from '../content/care-guides';
+import { localePath, pageEnabled } from '../content/translations';
+import { publishedGuides, careGuidePath } from '../content/care-guides';
 import BookingOptions from './BookingOptions.astro';
 import Arrow from './Arrow.astro';
 interface Props { t: Translation; locale: Locale }
 const { t, locale } = Astro.props;
-const guideForCard: Partial<Record<number, CareGuideId>> = {
-  0: 'eye-examination',
-  2: 'glasses-contact-lenses',
-  3: 'cataract',
-};
+const linkedGuides = new Map(publishedGuides.map((guide) => ['src/content/cms/guides/' + guide.id + '.json', guide]));
+const cards = t.expertisePage.items.map((item) => ({ ...item, guide: item.guide ? linkedGuides.get(item.guide) : undefined }));
+const cardGuides = new Set(cards.map(({ guide }) => guide?.id));
+const moreGuides = publishedGuides.filter(({ id }) => !cardGuides.has(id));
 ---
 
 <section class="detail-page container">
   <div class="detail-intro-row">
     <p class="section-description detail-intro-wide">{t.expertisePage.publishedNote}</p>
-    <a class="text-link" href={localePath(locale, 'contact')}>
+    {pageEnabled('contact') && <a class="text-link" href={localePath(locale, 'contact')}>
       {t.expertisePage.appointmentLabel}<Arrow />
-    </a>
-    <a class="text-link" href={`${localePath(locale, 'contact')}#whatsapp-message`}>
+    </a>}
+    {pageEnabled('contact') && <a class="text-link" href={localePath(locale, 'contact') + '#whatsapp-message'}>
       {t.whatsappForm.link}<Arrow />
-    </a>
+    </a>}
   </div>
   <div class="care-detail-grid">
-    {t.expertisePage.items.map((item, index) => (
+    {cards.map((item, index) => (
       <details class="care-card" name="care-areas">
         <summary class="care-card-summary">
           <h2 class="care-card-heading">
-            <span class="item-number" aria-hidden="true">{t.numbers[index]}</span>
+            <span class="item-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
             <span class="care-card-title">{item.title}</span>
           </h2>
           <span class="care-card-preview">{item.text}</span>
@@ -49,9 +48,9 @@ const guideForCard: Partial<Record<number, CareGuideId>> = {
               <p>{detail.text}</p>
             </div>
           ))}
-          {guideForCard[index] && (
-            <a class="text-link care-guide-link" href={careGuidePath(locale, guideForCard[index]!)}>
-              {careGuides[locale][guideForCard[index]!].name}<Arrow />
+          {item.guide && (
+            <a class="text-link care-guide-link" href={careGuidePath(locale, item.guide)}>
+              {item.guide.translation[locale].name}<Arrow />
             </a>
           )}
         </div>
@@ -59,6 +58,14 @@ const guideForCard: Partial<Record<number, CareGuideId>> = {
     ))}
   </div>
 </section>
+{moreGuides.length > 0 && <section class="container more-care-guides" aria-labelledby="more-care-guides-title">
+  <h2 id="more-care-guides-title">{t.careGuideUi.related}</h2>
+  <ul>
+    {moreGuides.map((guide) => (
+      <li><a class="text-link" href={careGuidePath(locale, guide)}>{guide.translation[locale].name}<Arrow /></a></li>
+    ))}
+  </ul>
+</section>}
 <section class="detail-note-section container">
   <div class="care-information-panel">
     <p class="eyebrow">{t.expertisePage.careNoteTitle}</p>
@@ -69,6 +76,8 @@ const guideForCard: Partial<Record<number, CareGuideId>> = {
 <style>
   .care-guide-link { grid-column: 1 / -1; justify-self: start; max-width: 100%; }
   .care-guide-link :global(.arrow) { flex-shrink: 0; }
+  .more-care-guides { display: grid; gap: 12px; padding-block: 24px; overflow-wrap: anywhere; }
+  .more-care-guides ul { display: grid; gap: 8px; }
 </style>
 <section class="detail-booking-band">
   <div class="container detail-booking-layout">

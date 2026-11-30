@@ -1,10 +1,11 @@
 ---
 import { legalContent, type LegalPage } from '../content/legal';
-import { localePath, translations, type Locale } from '../content/translations';
+import { localePath, pageEnabled, translations, type Locale } from '../content/translations';
 import '../styles/legal.css';
 
 interface Props { locale: Locale; page: LegalPage }
 const { locale, page } = Astro.props;
+const otherNotice = page === 'legal' ? 'privacy' : 'legal';
 const copy = legalContent[locale];
 const entry = copy.pages[page];
 const t = translations[locale];
@@ -49,10 +50,10 @@ const t = translations[locale];
           )}
         </section>
       ))}
-      <nav class="legal-related" aria-label={copy.relatedNavigationLabel}>
-        <a href={localePath(locale, page === 'legal' ? 'privacy' : 'legal')}>{page === 'legal' ? t.nav.privacy : t.nav.legal}</a>
-        <a href={localePath(locale, 'contact')}>{copy.contactLabel}</a>
-      </nav>
+      {(pageEnabled(otherNotice) || pageEnabled('contact')) && <nav class="legal-related" aria-label={copy.relatedNavigationLabel}>
+        {pageEnabled(otherNotice) && <a href={localePath(locale, otherNotice)}>{t.nav[otherNotice]}</a>}
+        {pageEnabled('contact') && <a href={localePath(locale, 'contact')}>{copy.contactLabel}</a>}
+      </nav>}
     </div>
   </div>
 </article>

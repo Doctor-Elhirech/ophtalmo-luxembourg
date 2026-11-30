@@ -1,0 +1,1972 @@
+settings:
+  content:
+    merge: true
+i18n:
+  default: fr
+  locales:
+    - code: fr
+      label: Français
+    - code: en
+      label: English
+    - code: lb
+      label: Lëtzebuergesch
+media:
+  name: website
+  label: Website photos
+  input: public/uploads
+  output: /uploads
+  extensions:
+    - jpg
+    - jpeg
+    - png
+    - webp
+    - avif
+  rename: safe
+content:
+  - name: main-pages
+    type: group
+    label: Existing website pages
+    items:
+      - name: home
+        label: Homepage
+        type: file
+        path: src/content/cms/copy/home.json
+        i18n: &a1
+          scheme: fields
+        operations: false
+        fields:
+          - name: hero
+            label: Main introduction
+            type: object
+            fields:
+              - name: eyebrow
+                label: Eyebrow
+                type: string
+                required: true
+                description:
+                  Text in double braces fills in practice details automatically. Keep it where you want that detail to
+                  appear.
+              - name: line1
+                label: Line1
+                type: string
+                required: true
+              - name: line2
+                label: Line2
+                type: string
+                required: true
+              - name: intro
+                label: Introduction
+                type: text
+                required: true
+              - name: provider
+                label: Provider
+                type: string
+                required: true
+              - name: bookingNote
+                label: Booking Note
+                type: string
+                required: true
+              - name: caption
+                label: Caption
+                type: string
+                required: true
+              - name: coordinate
+                label: Coordinate
+                type: string
+                required: true
+              - name: trustCue
+                label: Trust Cue
+                type: string
+                required: true
+            localized: true
+          - name: introduction
+            label: Welcome text
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: text
+                label: Text
+                type: text
+                required: true
+            localized: true
+          - name: doctorSection
+            label: Doctor preview
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: nameFirst
+                label: Name First
+                type: string
+                required: true
+              - name: nameLast
+                label: Name Last
+                type: string
+                required: true
+              - name: role
+                label: Role
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: qualifications
+                label: Qualifications
+                type: string
+                list:
+                  collapsible: true
+              - name: caption
+                label: Caption
+                type: string
+                required: true
+              - name: source
+                label: Source
+                type: string
+                required: true
+              - name: profilesLabel
+                label: Profiles Label
+                type: string
+                required: true
+              - name: doctenaProfile
+                label: Doctena Profile
+                type: string
+                required: true
+              - name: doctiproProfile
+                label: Doctipro Profile
+                type: string
+                required: true
+            localized: true
+          - name: expertiseSection
+            label: Eye care preview
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: intro
+                label: Introduction
+                type: text
+                required: true
+              - name: items
+                label: Items
+                type: object
+                fields:
+                  - name: name
+                    label: Website name
+                    type: string
+                    required: true
+                  - name: detail
+                    label: Detail
+                    type: string
+                    required: true
+                list:
+                  collapsible: true
+            localized: true
+          - name: practiceSection
+            label: Practice preview
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: intro
+                label: Introduction
+                type: text
+                required: true
+              - name: more
+                label: More
+                type: string
+                required: true
+              - name: view
+                label: View
+                type: string
+                required: true
+              - name: captions
+                label: Captions
+                type: string
+                list:
+                  collapsible: true
+              - name: attribution
+                label: Attribution
+                type: string
+                required: true
+            localized: true
+          - name: reviews
+            label: Reviews heading and labels
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: openQuote
+                label: Open Quote
+                type: string
+                required: true
+              - name: closeQuote
+                label: Close Quote
+                type: string
+                required: true
+              - name: ratingLabel
+                label: Rating Label
+                type: string
+                required: true
+              - name: liveAction
+                label: Live Action
+                type: string
+                required: true
+              - name: source
+                label: Source
+                type: string
+                required: true
+              - name: verifiedTag
+                label: Verified Tag
+                type: string
+                required: true
+              - name: starsAria
+                label: Stars Aria
+                type: string
+                required: true
+              - name: pauseLabel
+                label: Pause Label
+                type: string
+                required: true
+              - name: resumeLabel
+                label: Resume Label
+                type: string
+                required: true
+              - name: pauseText
+                label: Pause Text
+                type: string
+                required: true
+              - name: resumeText
+                label: Resume Text
+                type: string
+                required: true
+              - name: note
+                label: Note
+                type: text
+                required: true
+            localized: true
+          - name: homeMeta
+            label: Search and sharing
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: description
+                label: Description
+                type: text
+                required: true
+            localized: true
+      - name: doctor
+        label: Doctor page
+        type: file
+        path: src/content/cms/copy/doctor.json
+        i18n: *a1
+        operations: false
+        fields:
+          - name: doctorPage
+            label: Doctor profile
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: intro
+                label: Introduction
+                type: text
+                required: true
+              - name: photoLabel
+                label: Photo Label
+                type: string
+                required: true
+              - name: photoNote
+                label: Photo Note
+                type: string
+                required: true
+              - name: profileTitle
+                label: Profile Title
+                type: string
+                required: true
+              - name: profileText
+                label: Profile Text
+                type: text
+                required: true
+              - name: profilesTitle
+                label: Profiles Title
+                type: string
+                required: true
+              - name: proofLabel
+                label: Proof Label
+                type: string
+                required: true
+              - name: proofTitle
+                label: Proof Title
+                type: string
+                required: true
+              - name: proofIntro
+                label: Proof Intro
+                type: text
+                required: true
+              - name: evidence
+                label: Evidence
+                type: object
+                fields:
+                  - name: title
+                    label: Title
+                    type: string
+                    required: true
+                  - name: description
+                    label: Description
+                    type: text
+                    required: true
+                  - name: sourceLabel
+                    label: Source Label
+                    type: string
+                    required: true
+                  - name: sourceUrl
+                    label: Source Url
+                    type: string
+                    required: true
+                    pattern:
+                      regex: ^https://[^\s]+$
+                      message: Enter a link starting with https://.
+                list:
+                  collapsible: true
+              - name: viewDoctena
+                label: View Doctena
+                type: string
+                required: true
+              - name: viewDoctipro
+                label: View Doctipro
+                type: string
+                required: true
+              - name: nextLabel
+                label: Next Label
+                type: string
+                required: true
+              - name: nextTitle
+                label: Next Title
+                type: string
+                required: true
+              - name: nextCare
+                label: Next Care
+                type: string
+                required: true
+            localized: true
+          - name: doctorMeta
+            label: Search and sharing
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: description
+                label: Description
+                type: text
+                required: true
+            localized: true
+      - name: care
+        label: Eye care overview and guide labels
+        type: file
+        path: src/content/cms/copy/care.json
+        i18n: *a1
+        operations: false
+        fields:
+          - name: expertisePage
+            label: Eye care overview
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: intro
+                label: Introduction
+                type: text
+                required: true
+              - name: publishedNote
+                label: Published Note
+                type: text
+                required: true
+              - name: detailsTitle
+                label: Details Title
+                type: string
+                required: true
+              - name: expandLabel
+                label: Expand Label
+                type: string
+                required: true
+              - name: collapseLabel
+                label: Collapse Label
+                type: string
+                required: true
+              - name: items
+                label: Items
+                type: object
+                fields:
+                  - name: title
+                    label: Title
+                    type: string
+                    required: true
+                  - name: text
+                    label: Text
+                    type: text
+                    required: true
+                  - name: expanded
+                    label: Expanded
+                    type: object
+                    fields:
+                      - name: label
+                        label: Label
+                        type: string
+                        required: true
+                      - name: text
+                        label: Text
+                        type: text
+                        required: true
+                    list:
+                      collapsible: true
+                  - name: guide
+                    label: Related care guide
+                    type: reference
+                    options:
+                      collection: guides
+                      label: '{fields.label}'
+                list:
+                  collapsible: true
+              - name: visitTitle
+                label: Visit Title
+                type: string
+                required: true
+              - name: visitIntro
+                label: Visit Intro
+                type: string
+                required: true
+              - name: careNoteTitle
+                label: Care Note Title
+                type: string
+                required: true
+              - name: careNoteText
+                label: Care Note Text
+                type: text
+                required: true
+              - name: appointmentLabel
+                label: Appointment Label
+                type: string
+                required: true
+            localized: true
+          - name: careGuideUi
+            label: Labels used on every guide
+            type: object
+            fields:
+              - name: breadcrumb
+                label: Breadcrumb
+                type: string
+                required: true
+              - name: contents
+                label: Contents
+                type: string
+                required: true
+              - name: questions
+                label: Questions
+                type: string
+                required: true
+              - name: information
+                label: Information
+                type: text
+                required: true
+              - name: profile
+                label: Profile
+                type: string
+                required: true
+              - name: source
+                label: Source
+                type: string
+                required: true
+              - name: practical
+                label: Practical
+                type: string
+                required: true
+              - name: doctor
+                label: Doctor name
+                type: string
+                required: true
+              - name: practice
+                label: Practice
+                type: string
+                required: true
+              - name: contact
+                label: Contact
+                type: string
+                required: true
+              - name: related
+                label: Related
+                type: string
+                required: true
+              - name: booking
+                label: Booking
+                type: string
+                required: true
+            localized: true
+          - name: expertiseMeta
+            label: Search and sharing
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: description
+                label: Description
+                type: text
+                required: true
+            localized: true
+      - name: practice
+        label: Practice page and photo descriptions
+        type: file
+        path: src/content/cms/copy/practice.json
+        i18n: *a1
+        operations: false
+        fields:
+          - name: practicePage
+            label: Visiting the practice
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: intro
+                label: Introduction
+                type: text
+                required: true
+              - name: arrivalTitle
+                label: Arrival Title
+                type: string
+                required: true
+              - name: arrivalHeading
+                label: Arrival Heading
+                type: string
+                required: true
+              - name: entrancePhotoLabel
+                label: Entrance Photo Label
+                type: string
+                required: true
+              - name: entrancePhotoNote
+                label: Entrance Photo Note
+                type: string
+                required: true
+              - name: entranceDetailCaption
+                label: Entrance Detail Caption
+                type: string
+                required: true
+              - name: entranceDetailAlt
+                label: Entrance Detail Alt
+                type: string
+                required: true
+              - name: hoursLink
+                label: Hours Link
+                type: string
+                required: true
+              - name: arrivalNotes
+                label: Arrival Notes
+                type: object
+                fields:
+                  - name: title
+                    label: Title
+                    type: string
+                    required: true
+                  - name: text
+                    label: Text
+                    type: text
+                    required: true
+                list:
+                  collapsible: true
+              - name: galleryLabel
+                label: Gallery Label
+                type: string
+                required: true
+              - name: galleryTitle
+                label: Gallery Title
+                type: string
+                required: true
+              - name: galleryIntro
+                label: Gallery Intro
+                type: string
+                required: true
+              - name: galleryCaptions
+                label: Gallery Captions
+                type: string
+                list:
+                  collapsible: true
+              - name: bookingLabel
+                label: Booking Label
+                type: string
+                required: true
+              - name: bookingTitle
+                label: Booking Title
+                type: string
+                required: true
+              - name: bookingIntro
+                label: Booking introduction
+                type: text
+                required: true
+            localized: true
+          - name: journey
+            label: What to expect
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: steps
+                label: Steps
+                type: object
+                fields:
+                  - name: title
+                    label: Title
+                    type: string
+                    required: true
+                  - name: text
+                    label: Text
+                    type: text
+                    required: true
+                list:
+                  collapsible: true
+            localized: true
+          - name: photos
+            label: Image descriptions
+            type: object
+            fields:
+              - name: exteriorWide
+                label: Exterior Wide
+                type: string
+                required: true
+              - name: exterior
+                label: Exterior
+                type: string
+                required: true
+              - name: consultation
+                label: Consultation
+                type: string
+                required: true
+              - name: examination
+                label: Examination
+                type: string
+                required: true
+              - name: examinationAlternate
+                label: Examination Alternate
+                type: string
+                required: true
+              - name: streetReference
+                label: Street Reference
+                type: string
+                required: true
+            localized: true
+          - name: practiceMeta
+            label: Search and sharing
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: description
+                label: Description
+                type: text
+                required: true
+            localized: true
+      - name: contact
+        label: Contact, booking and FAQs
+        type: file
+        path: src/content/cms/copy/contact.json
+        i18n: *a1
+        operations: false
+        fields:
+          - name: contactPage
+            label: Booking and contact
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: intro
+                label: Introduction
+                type: text
+                required: true
+              - name: bookingTitle
+                label: Booking Title
+                type: string
+                required: true
+              - name: bookingPanelTitle
+                label: Booking Panel Title
+                type: string
+                required: true
+              - name: bookingText
+                label: Booking Text
+                type: string
+                required: true
+              - name: doctenaLabel
+                label: Doctena Label
+                type: string
+                required: true
+              - name: doctiproLabel
+                label: Doctipro Label
+                type: string
+                required: true
+              - name: phoneTitle
+                label: Phone Title
+                type: string
+                required: true
+              - name: detailsTitle
+                label: Details Title
+                type: string
+                required: true
+              - name: hoursText
+                label: Hours Text
+                type: text
+                required: true
+              - name: directionsLabel
+                label: Directions Label
+                type: string
+                required: true
+            localized: true
+          - name: appointment
+            label: Appointment copy
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: text
+                label: Text
+                type: text
+                required: true
+              - name: phoneLabel
+                label: Phone Label
+                type: string
+                required: true
+              - name: bookingNote
+                label: Booking Note
+                type: string
+                required: true
+              - name: alternativeBooking
+                label: Alternative Booking
+                type: string
+                required: true
+            localized: true
+          - name: faq
+            label: Common questions
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: intro
+                label: Introduction
+                type: text
+                required: true
+              - name: items
+                label: Items
+                type: object
+                fields:
+                  - name: question
+                    label: Question
+                    type: string
+                    required: true
+                  - name: answer
+                    label: Answer
+                    type: text
+                    required: true
+                    description:
+                      Text in double braces fills in practice details automatically. Keep it where you want that detail to
+                      appear.
+                  - name: linkLabel
+                    label: Link Label
+                    type: string
+                  - name: href
+                    label: Href
+                    type: string
+                    pattern:
+                      regex: '^(?:https://[^\s]+|/(?!/)[^\s\\]*|#[\w-]+)$'
+                      message: Use a link starting with https://, / or #.
+                list:
+                  collapsible: true
+            localized: true
+          - name: contactSection
+            label: Contact and hours labels
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: emphasis
+                label: Emphasis
+                type: text
+                required: true
+              - name: addressLabel
+                label: Address Label
+                type: string
+                required: true
+              - name: contactLabel
+                label: Contact Label
+                type: string
+                required: true
+              - name: hoursLabel
+                label: Hours Label
+                type: string
+                required: true
+              - name: hoursDays
+                label: Hours Days
+                type: object
+                fields:
+                  - name: monday
+                    label: Monday
+                    type: string
+                    required: true
+                  - name: tuesday
+                    label: Tuesday
+                    type: string
+                    required: true
+                  - name: wednesday
+                    label: Wednesday
+                    type: string
+                    required: true
+                  - name: thursday
+                    label: Thursday
+                    type: string
+                    required: true
+                  - name: friday
+                    label: Friday
+                    type: string
+                    required: true
+                  - name: saturday
+                    label: Saturday
+                    type: string
+                    required: true
+                  - name: sunday
+                    label: Sunday
+                    type: string
+                    required: true
+              - name: hoursNote
+                label: Hours Note
+                type: string
+                required: true
+              - name: hoursSource
+                label: Hours Source
+                type: string
+                required: true
+              - name: mapTitle
+                label: Map Title
+                type: string
+                required: true
+              - name: country
+                label: Country
+                type: string
+                required: true
+            localized: true
+          - name: whatsappForm
+            label: WhatsApp form
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: intro
+                label: Introduction
+                type: text
+                required: true
+              - name: name
+                label: Website name
+                type: string
+                required: true
+              - name: subject
+                label: Subject
+                type: string
+                required: true
+              - name: subjectPlaceholder
+                label: Subject Placeholder
+                type: string
+                required: true
+              - name: subjects
+                label: Subjects
+                type: string
+                list:
+                  collapsible: true
+              - name: message
+                label: Message
+                type: string
+                required: true
+              - name: messagePlaceholder
+                label: Message Placeholder
+                type: string
+                required: true
+              - name: submit
+                label: Submit
+                type: string
+                required: true
+              - name: note
+                label: Note
+                type: text
+                required: true
+              - name: privacy
+                label: Privacy notice
+                type: text
+                required: true
+              - name: link
+                label: Link
+                type: string
+                required: true
+            localized: true
+          - name: contactMeta
+            label: Search and sharing
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: description
+                label: Description
+                type: text
+                required: true
+            localized: true
+      - name: legal
+        label: Legal and privacy pages
+        type: file
+        path: src/content/cms/copy/legal.json
+        i18n: *a1
+        operations: false
+        fields:
+          - name: labels
+            label: Legal page labels
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: updatedLabel
+                label: Updated Label
+                type: string
+                required: true
+              - name: updatedDate
+                label: Updated Date
+                type: string
+                required: true
+              - name: navigationLabel
+                label: Navigation Label
+                type: string
+                required: true
+              - name: relatedNavigationLabel
+                label: Related Navigation Label
+                type: string
+                required: true
+              - name: contactLabel
+                label: Contact Label
+                type: string
+                required: true
+            localized: true
+          - name: legal
+            label: Legal notice
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: description
+                label: Description
+                type: text
+                required: true
+              - name: intro
+                label: Introduction
+                type: text
+                required: true
+              - name: sections
+                label: Sections
+                type: object
+                fields:
+                  - name: id
+                    label: Section link ID
+                    type: string
+                    readonly: true
+                    description: Existing IDs keep links to this section working. New sections get an ID automatically.
+                  - name: title
+                    label: Title
+                    type: string
+                    required: true
+                  - name: paragraphs
+                    label: Paragraphs
+                    type: text
+                    description:
+                      Text in double braces fills in practice details automatically. Keep it where you want that detail to
+                      appear.
+                    list:
+                      collapsible: true
+                  - name: links
+                    label: Links
+                    type: object
+                    fields:
+                      - name: label
+                        label: Label
+                        type: string
+                        required: true
+                      - name: href
+                        label: Href
+                        type: string
+                        required: true
+                        pattern:
+                          regex: ^https://[^\s]+$
+                          message: Enter a link starting with https://.
+                    list:
+                      collapsible: true
+                list:
+                  collapsible: true
+            localized: true
+          - name: privacy
+            label: Privacy notice
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: description
+                label: Description
+                type: text
+                required: true
+              - name: intro
+                label: Introduction
+                type: text
+                required: true
+              - name: sections
+                label: Sections
+                type: object
+                fields:
+                  - name: id
+                    label: Section link ID
+                    type: string
+                    readonly: true
+                    description: Existing IDs keep links to this section working. New sections get an ID automatically.
+                  - name: title
+                    label: Title
+                    type: string
+                    required: true
+                  - name: paragraphs
+                    label: Paragraphs
+                    type: text
+                    description:
+                      Text in double braces fills in practice details automatically. Keep it where you want that detail to
+                      appear.
+                    list:
+                      collapsible: true
+                  - name: links
+                    label: Links
+                    type: object
+                    fields:
+                      - name: label
+                        label: Label
+                        type: string
+                        required: true
+                      - name: href
+                        label: Href
+                        type: string
+                        required: true
+                        description:
+                          Text in double braces fills in practice details automatically. Keep it where you want that detail to
+                          appear.
+                    list:
+                      collapsible: true
+                list:
+                  collapsible: true
+            localized: true
+      - name: visibility
+        label: Show or hide main pages
+        type: file
+        path: src/content/cms/visibility.json
+        operations: false
+        fields:
+          - name: doctor
+            label: Doctor page
+            type: boolean
+            default: true
+            description: Turn off to remove this page in all three languages. Turn it back on to restore it.
+          - name: expertise
+            label: Eye care overview
+            type: boolean
+            default: true
+            description: Turn off to remove this page in all three languages. Turn it back on to restore it.
+          - name: practice
+            label: Practice page
+            type: boolean
+            default: true
+            description: Turn off to remove this page in all three languages. Turn it back on to restore it.
+          - name: contact
+            label: Contact page
+            type: boolean
+            default: true
+            description: Turn off to remove this page in all three languages. Turn it back on to restore it.
+          - name: legal
+            label: Legal notice
+            type: boolean
+            default: true
+            description: Turn off to take the legal notice down in all three languages.
+          - name: privacy
+            label: Privacy notice
+            type: boolean
+            default: true
+            description: Turning this off also pauses Google Analytics until the privacy notice is public again.
+          - name: homepage
+            label: Use an additional page as the homepage
+            type: reference
+            description: Choose a published additional page to use at the three homepage addresses. Clear this to restore the original homepage.
+            options:
+              collection: extra-pages
+              label: '{fields.label}'
+  - name: extra-pages
+    label: Additional pages
+    type: collection
+    path: src/content/cms/pages
+    format: json
+    subfolders: false
+    exclude: ['.gitkeep']
+    filename:
+      template: '{primary}.json'
+      field: false
+    i18n:
+      scheme: fields
+    operations:
+      create: true
+      rename: false
+      delete: true
+    create:
+      label: Add a page
+    view:
+      fields: [label, published, showInFooter, order]
+      primary: label
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: label
+        label: Name in the editor
+        type: string
+        required: true
+        description: A short name to help you find this page in Pages CMS.
+      - name: published
+        label: Show on website
+        type: boolean
+        default: false
+        description: Turn on after French, English and Luxembourgish are ready. Turn off to take the page down without deleting your work.
+      - name: showInFooter
+        label: Add a link at the bottom of the website
+        type: boolean
+        default: true
+      - name: order
+        label: Link order
+        type: number
+        default: 10
+        options:
+          min: 0
+          step: 1
+      - name: translation
+        label: Page content
+        type: object
+        localized: true
+        fields:
+          - name: title
+            label: Page title
+            type: string
+            required: true
+          - name: slug
+            label: Web address ending
+            type: string
+            required: true
+            description: Use a short name such as patient-information. Changing this changes the public address.
+            options:
+              maxlength: 100
+            pattern:
+              regex: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+              message: Use lowercase letters, numbers and single hyphens.
+          - name: menuTitle
+            label: Short link label
+            type: string
+            description: Leave empty to use the page title.
+          - name: intro
+            label: Opening paragraph
+            type: text
+          - name: description
+            label: Description for search results
+            type: text
+            required: true
+          - name: sections
+            label: Page sections
+            description: Add and reorder sections to build your page.
+            type: block
+            list:
+              collapsible: true
+            blocks:
+              - name: text
+                label: Formatted text
+                fields:
+                  - { name: heading, label: Section heading, type: string }
+                  - { name: body, label: Text, type: rich-text, required: true }
+              - name: photo
+                label: Photo
+                fields:
+                  - { name: image, label: Photo, type: image, required: true }
+                  - name: alt
+                    label: Photo description for screen readers
+                    type: string
+                    required: true
+                  - { name: caption, label: Caption, type: string }
+              - name: faq
+                label: Questions and answers
+                fields:
+                  - { name: heading, label: Section heading, type: string, required: true }
+                  - name: items
+                    label: Questions
+                    type: object
+                    list:
+                      min: 1
+                      collapsible: true
+                    fields:
+                      - { name: question, label: Question, type: string, required: true }
+                      - { name: answer, label: Answer, type: text, required: true }
+              - name: links
+                label: Links
+                fields:
+                  - { name: heading, label: Section heading, type: string }
+                  - name: links
+                    label: Links
+                    type: object
+                    list:
+                      min: 1
+                      collapsible: true
+                    fields:
+                      - { name: label, label: Link label, type: string, required: true }
+                      - name: url
+                        label: Link address
+                        type: string
+                        required: true
+                        pattern:
+                          regex: '^(?:https://[^\s]+|/(?!/)[^\s\\]*|#[\w-]+)$'
+                          message: Use a link starting with https://, / or #.
+              - name: booking
+                label: Booking buttons
+                fields:
+                  - { name: heading, label: Section heading, type: string, required: true }
+                  - { name: text, label: Text above booking buttons, type: text }
+  - name: guides
+    label: Care guides
+    type: collection
+    path: src/content/cms/guides
+    filename:
+      template: '{primary}.json'
+      field: create
+    format: json
+    subfolders: false
+    i18n: *a1
+    operations:
+      create: true
+      rename: false
+      delete: true
+    view:
+      fields:
+        - label
+        - published
+        - order
+      primary: label
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: label
+        type: string
+        label: Name in the editor
+        required: true
+      - name: published
+        type: boolean
+        label: Show on website
+        default: false
+      - name: order
+        type: number
+        label: List order
+        default: 10
+      - name: translation
+        label: Guide content
+        type: object
+        fields:
+          - name: slug
+            label: Slug
+            type: string
+            required: true
+            description: Lowercase letters, numbers and hyphens. Changing it changes the public address.
+            pattern:
+              regex: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+              message: Use lowercase letters, numbers and hyphens.
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: description
+            label: Description
+            type: text
+            required: true
+          - name: name
+            label: Website name
+            type: string
+            required: true
+          - name: heroLabel
+            label: Small label above the title
+            type: string
+            required: true
+          - name: heroTitle
+            label: Main title
+            type: string
+            required: true
+          - name: heroEmphasis
+            label: Italic title line
+            type: string
+            required: true
+          - name: intro
+            label: Introduction
+            type: text
+            required: true
+          - name: profileNote
+            label: Note above the public profile link
+            type: text
+            required: true
+          - name: sections
+            label: Sections
+            type: object
+            fields:
+              - name: heading
+                label: Heading
+                type: string
+                required: true
+              - name: paragraphs
+                label: Paragraphs
+                type: text
+                list:
+                  collapsible: true
+              - name: source
+                label: Source
+                type: object
+                fields:
+                  - name: label
+                    label: Label
+                    type: string
+                    required: true
+                  - name: url
+                    label: Link
+                    type: text
+                    required: true
+                    pattern:
+                      regex: ^https://[^\s]+$
+                      message: Enter a link starting with https://.
+              - name: bullets
+                label: Bullet points
+                type: text
+                list:
+                  collapsible: true
+            list:
+              collapsible: true
+          - name: questions
+            label: Questions
+            type: object
+            fields:
+              - name: question
+                label: Question
+                type: string
+                required: true
+              - name: answer
+                label: Answer
+                type: text
+                required: true
+              - name: source
+                label: Source
+                type: object
+                fields:
+                  - name: label
+                    label: Label
+                    type: string
+                    required: true
+                  - name: url
+                    label: Link
+                    type: string
+                    required: true
+                    pattern:
+                      regex: ^https://[^\s]+$
+                      message: Enter a link starting with https://.
+            list:
+              collapsible: true
+          - name: bookingIntro
+            label: Booking introduction
+            type: text
+            required: true
+        localized: true
+  - name: extras
+    type: group
+    label: Practice and website settings
+    items:
+      - name: practice-details
+        label: Practice details, opening hours and links
+        type: file
+        path: src/content/cms/practice.json
+        operations: false
+        fields:
+          - name: name
+            label: Website name
+            type: string
+            required: true
+          - name: brandName
+            label: Practice brand
+            type: string
+            required: true
+          - name: doctor
+            label: Doctor name
+            type: string
+            required: true
+          - name: listingName
+            label: Directory listing name
+            type: string
+            required: true
+          - name: address
+            label: Practice address
+            type: object
+            fields:
+              - name: street
+                label: Street
+                type: string
+                required: true
+              - name: postalCity
+                label: Postcode and city
+                type: string
+                required: true
+              - name: country
+                label: Country
+                type: string
+                required: true
+          - name: phone
+            label: Main phone number
+            type: string
+            required: true
+            description: Include the country code, for example +352 691 641 064.
+            pattern:
+              regex: '^\+[1-9](?:[ ()-]*[0-9]){6,14}[ ()-]*$'
+              message: Enter an international number beginning with + and including the country code.
+          - name: whatsappNumber
+            label: WhatsApp number (digits with country code)
+            type: string
+            description: Leave empty to use the main phone number.
+            pattern:
+              regex: '^[1-9][0-9]{6,14}$'
+              message: Enter the country code and number without spaces or a plus sign.
+          - name: email
+            label: Email
+            type: string
+            required: true
+            pattern:
+              regex: ^[^\s@]+@[^\s@]+\.[^\s@]+$
+              message: Enter an email address.
+          - name: bookingUrl
+            label: Booking link
+            type: string
+            required: true
+            pattern:
+              regex: ^https://[^\s]+$
+              message: Enter a link starting with https://.
+          - name: directionsUrl
+            label: Google Maps directions link
+            type: string
+            required: true
+            pattern:
+              regex: ^https://[^\s]+$
+              message: Enter a link starting with https://.
+          - name: profileUrl
+            label: Doctena listing link
+            type: string
+            required: true
+            pattern:
+              regex: ^https://[^\s]+$
+              message: Enter a link starting with https://.
+          - name: registrationUrl
+            label: Medical register link
+            type: string
+            required: true
+            pattern:
+              regex: ^https://[^\s]+$
+              message: Enter a link starting with https://.
+          - name: openingHours
+            label: Opening Hours
+            type: object
+            fields:
+              - name: day
+                label: Day
+                type: select
+                required: true
+                options:
+                  values:
+                    - value: monday
+                      label: Monday
+                    - value: tuesday
+                      label: Tuesday
+                    - value: wednesday
+                      label: Wednesday
+                    - value: thursday
+                      label: Thursday
+                    - value: friday
+                      label: Friday
+                    - value: saturday
+                      label: Saturday
+                    - value: sunday
+                      label: Sunday
+              - name: periods
+                label: Periods
+                type: string
+                list:
+                  collapsible: true
+            list:
+              collapsible: true
+            description: Add or remove days and enter each time range separately, for example 09:00 – 12:00.
+          - name: doctipro
+            label: Doctipro links
+            type: object
+            fields:
+              - name: fr
+                label: French
+                type: object
+                fields:
+                  - name: profileUrl
+                    label: Doctena listing link
+                    type: string
+                    required: true
+                    pattern:
+                      regex: ^https://[^\s]+$
+                      message: Enter a link starting with https://.
+                  - name: bookingUrl
+                    label: Booking link
+                    type: string
+                    required: true
+                    pattern:
+                      regex: ^https://[^\s]+$
+                      message: Enter a link starting with https://.
+              - name: en
+                label: English
+                type: object
+                fields:
+                  - name: profileUrl
+                    label: Doctena listing link
+                    type: string
+                    required: true
+                    pattern:
+                      regex: ^https://[^\s]+$
+                      message: Enter a link starting with https://.
+                  - name: bookingUrl
+                    label: Booking link
+                    type: string
+                    required: true
+                    pattern:
+                      regex: ^https://[^\s]+$
+                      message: Enter a link starting with https://.
+          - name: reviewListingUrl
+            label: Google reviews listing link
+            type: text
+            required: true
+            pattern:
+              regex: ^https://[^\s]+$
+              message: Enter a link starting with https://.
+          - name: mapEmbedUrl
+            label: Google Maps embed link
+            type: text
+            required: true
+            description: In Google Maps, choose Share, then Embed a map. Paste the address from the embed code.
+            pattern:
+              regex: '^https://www\.google\.com/maps/embed\?[^\s]+$'
+              message: Use the Google Maps embed address.
+      - name: photo-choices
+        label: Choose or replace website photos
+        type: file
+        path: src/content/cms/photos.json
+        operations: false
+        fields:
+          - name: streetReference
+            label: Homepage main photo
+            type: image
+            description: Leave empty to use the original photo.
+          - name: consultation
+            label: Consultation room
+            type: image
+            description: Leave empty to use the original photo.
+          - name: examination
+            label: Examination room
+            type: image
+            description: Leave empty to use the original photo.
+          - name: examinationAlternate
+            label: Alternate examination room photo
+            type: image
+            description: Leave empty to use the original photo.
+          - name: exterior
+            label: Building exterior
+            type: image
+            description: Leave empty to use the original photo.
+          - name: exteriorWide
+            label: Wide exterior photo
+            type: image
+            description: Leave empty to use the original photo.
+          - name: entranceDetail
+            label: Practice entrance
+            type: image
+            description: Leave empty to use the original photo.
+          - name: sharing
+            label: Social sharing card
+            type: image
+            description: Leave empty to use the original photo.
+      - name: reviews
+        label: Google review excerpts
+        type: file
+        path: src/content/cms/reviews.json
+        i18n: *a1
+        operations: false
+        fields:
+          - name: entries
+            label: Reviews
+            type: object
+            list:
+              collapsible: true
+            fields:
+              - name: reviewer
+                label: Reviewer name
+                type: string
+                required: true
+              - name: url
+                label: Link
+                type: string
+                required: true
+                pattern:
+                  regex: ^https://[^\s]+$
+                  message: Enter a link starting with https://.
+              - name: quote
+                label: Review excerpt
+                type: text
+                required: true
+                localized: true
+      - name: general
+        label: Menu, footer and website labels
+        type: file
+        path: src/content/cms/copy/general.json
+        i18n: *a1
+        operations: false
+        fields:
+          - name: nav
+            label: Menu labels
+            type: object
+            fields:
+              - name: home
+                label: Home
+                type: string
+                required: true
+              - name: doctor
+                label: Doctor name
+                type: string
+                required: true
+              - name: expertise
+                label: Expertise
+                type: string
+                required: true
+              - name: practice
+                label: Practice
+                type: string
+                required: true
+              - name: contact
+                label: Contact
+                type: string
+                required: true
+            localized: true
+          - name: accessibility
+            label: Accessibility labels
+            type: object
+            fields:
+              - name: skip
+                label: Skip
+                type: string
+                required: true
+              - name: mainNav
+                label: Main Nav
+                type: string
+                required: true
+              - name: footerNav
+                label: Footer Nav
+                type: string
+                required: true
+              - name: language
+                label: Language
+                type: string
+                required: true
+              - name: menu
+                label: Menu
+                type: string
+                required: true
+              - name: closeMenu
+                label: Close Menu
+                type: string
+                required: true
+              - name: closeGallery
+                label: Close Gallery
+                type: string
+                required: true
+              - name: previous
+                label: Previous
+                type: string
+                required: true
+              - name: next
+                label: Next
+                type: string
+                required: true
+              - name: openPhoto
+                label: Open Photo
+                type: string
+                required: true
+              - name: newTab
+                label: New Tab
+                type: string
+                required: true
+              - name: imageUnavailable
+                label: Image Unavailable
+                type: string
+                required: true
+              - name: gallery
+                label: Gallery
+                type: string
+                required: true
+              - name: copyEmail
+                label: Copy Email
+                type: string
+                required: true
+            localized: true
+          - name: action
+            label: Button labels
+            type: object
+            fields:
+              - name: book
+                label: Book
+                type: string
+                required: true
+              - name: home
+                label: Home
+                type: string
+                required: true
+              - name: availability
+                label: Availability
+                type: string
+                required: true
+              - name: directions
+                label: Directions
+                type: string
+                required: true
+              - name: discover
+                label: Discover
+                type: string
+                required: true
+              - name: call
+                label: Call
+                type: string
+                required: true
+              - name: profile
+                label: Profile
+                type: string
+                required: true
+              - name: moreDoctor
+                label: More Doctor
+                type: string
+                required: true
+              - name: moreExpertise
+                label: More Expertise
+                type: string
+                required: true
+              - name: moreContact
+                label: More Contact
+                type: string
+                required: true
+            localized: true
+          - name: footer
+            label: Footer
+            type: object
+            fields:
+              - name: descriptor
+                label: Descriptor
+                type: string
+                required: true
+              - name: rightsReserved
+                label: Rights Reserved
+                type: string
+                required: true
+              - name: closing
+                label: Closing
+                type: string
+                required: true
+              - name: top
+                label: Top
+                type: string
+                required: true
+            localized: true
+          - name: analytics
+            label: Cookie notice
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: description
+                label: Description
+                type: text
+                required: true
+              - name: accept
+                label: Accept
+                type: string
+                required: true
+              - name: reject
+                label: Reject
+                type: string
+                required: true
+              - name: privacy
+                label: Privacy notice
+                type: string
+                required: true
+              - name: settings
+                label: Settings
+                type: string
+                required: true
+            localized: true
+          - name: sharingAlt
+            label: Social sharing image description
+            type: string
+            required: true
+            localized: true

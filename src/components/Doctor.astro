@@ -1,6 +1,6 @@
 ---
 import type { Locale, Translation } from '../content/translations';
-import { localePath } from '../content/translations';
+import { localePath, pageEnabled } from '../content/translations';
 import Photo from './Photo.astro';
 import { photoSizes } from '../config/photo-sizes';
 import Arrow from './Arrow.astro';
@@ -71,7 +71,7 @@ const qualifications = compact ? t.doctorSection.qualifications.slice(0, 2) : t.
         </li>
       </ul>
     </div>
-    {compact && (
+    {compact && pageEnabled('doctor') && (
       <a class="text-link section-more-link" href={localePath(locale, 'doctor')}>
         {t.action.moreDoctor}
         <Arrow />

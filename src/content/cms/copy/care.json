@@ -1,0 +1,302 @@
+{
+  "expertisePage": {
+    "fr": {
+      "label": "Soins ophtalmologiques",
+      "title": "Une vision claire",
+      "emphasis": "à chaque étape.",
+      "intro": "Vision, lunettes et lentilles : découvrez les domaines de consultation du Dr M’Hamed EL HIRECH, ophtalmologue à Mamer.",
+      "publishedNote": "Un trouble visuel, une correction à adapter ou un suivi des yeux : découvrez les différents domaines de consultation. Les examens et les traitements sont choisis selon votre situation.",
+      "detailsTitle": "Domaines de consultation",
+      "expandLabel": "En savoir plus",
+      "collapseLabel": "Réduire",
+      "items": [
+        {
+          "title": "Ophtalmologie générale",
+          "text": "Consultations pour la vision et la santé des yeux.",
+          "expanded": [
+            {
+              "label": "Évaluation",
+              "text": "Selon le motif de la visite, un examen ophtalmologique peut apprécier la clarté de la vision et la santé des yeux. Le médecin détermine quels contrôles sont utiles."
+            },
+            {
+              "label": "Suivi",
+              "text": "Si un problème doit être surveillé, les prochaines étapes sont discutées selon la situation de chaque patient."
+            }
+          ],
+          "guide": "src/content/cms/guides/eye-examination.json"
+        },
+        {
+          "title": "Ophtalmologie pédiatrique",
+          "text": "Évaluation de la vision et du développement visuel de l’enfant.",
+          "expanded": [
+            {
+              "label": "Vision en développement",
+              "text": "Chez l’enfant, l’examen peut s’intéresser à la vision et à l’alignement des yeux. L’évaluation est adaptée à son âge."
+            },
+            {
+              "label": "Échange avec les parents",
+              "text": "Les parents peuvent évoquer les changements qu’ils ont remarqués, comme un œil qui semble dévier ou une difficulté à voir clairement."
+            }
+          ]
+        },
+        {
+          "title": "Lunettes & lentilles",
+          "text": "Évaluation des besoins de correction visuelle.",
+          "expanded": [
+            {
+              "label": "Comprendre la vision",
+              "text": "La myopie, l’hypermétropie et l’astigmatisme peuvent rendre la vision floue. Un examen aide à déterminer si une correction est utile."
+            },
+            {
+              "label": "Choisir une correction",
+              "text": "Lunettes et lentilles peuvent améliorer la vision. Le choix et la prescription dépendent des besoins et de l’évaluation de chaque personne."
+            }
+          ],
+          "guide": "src/content/cms/guides/glasses-contact-lenses.json"
+        },
+        {
+          "title": "Cataracte, myopie & strabisme",
+          "text": "Évaluation, options de traitement et accompagnement dans un éventuel parcours chirurgical.",
+          "expanded": [
+            {
+              "label": "Cataracte",
+              "text": "La cataracte trouble le cristallin et peut rendre la vision floue. Une évaluation aide à décider si une opération doit être envisagée."
+            },
+            {
+              "label": "Myopie",
+              "text": "La myopie rend les objets éloignés flous. Selon le patient, une correction optique ou une intervention peuvent être discutées après examen."
+            },
+            {
+              "label": "Strabisme",
+              "text": "Le strabisme correspond à des yeux qui ne regardent pas dans la même direction. Un examen aide à discuter des options de prise en charge."
+            }
+          ],
+          "guide": "src/content/cms/guides/cataract.json"
+        }
+      ],
+      "visitTitle": "Prêt à organiser votre visite ?",
+      "visitIntro": "Consultez les disponibilités et choisissez la plateforme de réservation qui vous convient.",
+      "careNoteTitle": "Une prise en charge adaptée à chacun",
+      "careNoteText": "Une consultation permet de préciser le diagnostic et les possibilités de traitement. Si une intervention est envisagée, le médecin vous explique son intérêt, ses risques, le lieu de réalisation et le suivi. Les informations de cette page ne signifient pas qu’une opération est réalisée au cabinet de Mamer.",
+      "appointmentLabel": "Choisir un rendez-vous"
+    },
+    "en": {
+      "label": "Ophthalmology & eye care",
+      "title": "Clear guidance",
+      "emphasis": "at every step.",
+      "intro": "Vision, glasses and contact lenses: explore the care areas of Dr M’Hamed EL HIRECH, ophthalmologist in Mamer.",
+      "publishedNote": "A change in vision, an updated prescription or eye follow-up: explore the areas of consultation below. Examinations and treatments are chosen according to your individual situation.",
+      "detailsTitle": "Areas of consultation",
+      "expandLabel": "Learn more",
+      "collapseLabel": "Show less",
+      "items": [
+        {
+          "title": "General ophthalmology",
+          "text": "Consultations for vision and overall eye health.",
+          "expanded": [
+            {
+              "label": "Assessment",
+              "text": "Depending on the reason for the visit, an eye examination may assess how clearly you see and the health of your eyes. The doctor decides which checks are relevant."
+            },
+            {
+              "label": "Follow-up",
+              "text": "If a concern needs monitoring, the next steps are discussed according to each patient’s situation."
+            }
+          ],
+          "guide": "src/content/cms/guides/eye-examination.json"
+        },
+        {
+          "title": "Paediatric ophthalmology",
+          "text": "Assessment of children’s vision and visual development.",
+          "expanded": [
+            {
+              "label": "Developing vision",
+              "text": "For children, an examination may look at vision and how the eyes align. The assessment is adapted to the child’s age."
+            },
+            {
+              "label": "Parents’ observations",
+              "text": "Parents can describe changes they have noticed, such as an eye that seems to turn or difficulty seeing clearly."
+            }
+          ]
+        },
+        {
+          "title": "Glasses & contact lenses",
+          "text": "Assessment of visual correction needs.",
+          "expanded": [
+            {
+              "label": "Understanding vision",
+              "text": "Short-sightedness, long-sightedness and astigmatism can make vision blurry. An examination helps determine whether correction would help."
+            },
+            {
+              "label": "Choosing correction",
+              "text": "Glasses and contact lenses can improve clarity. The choice and prescription depend on each person’s needs and assessment."
+            }
+          ],
+          "guide": "src/content/cms/guides/glasses-contact-lenses.json"
+        },
+        {
+          "title": "Cataract, myopia & strabismus",
+          "text": "Assessment, treatment options and guidance through a possible surgical pathway.",
+          "expanded": [
+            {
+              "label": "Cataract",
+              "text": "A cataract clouds the eye’s natural lens and can make vision blurry. An assessment helps determine whether surgery should be considered."
+            },
+            {
+              "label": "Myopia",
+              "text": "Myopia makes distant objects look blurry. Depending on the patient, optical correction or surgery may be discussed after an examination."
+            },
+            {
+              "label": "Strabismus",
+              "text": "Strabismus means the eyes do not point in the same direction. An examination helps guide a discussion of care options."
+            }
+          ],
+          "guide": "src/content/cms/guides/cataract.json"
+        }
+      ],
+      "visitTitle": "Ready to arrange your visit?",
+      "visitIntro": "Check availability and choose the booking platform that works for you.",
+      "careNoteTitle": "Care that suits your situation",
+      "careNoteText": "A consultation helps establish a diagnosis and discuss treatment options. If surgery is considered, your doctor explains its benefits, risks, location and follow-up. The information on this page does not mean that an operation takes place at the Mamer practice.",
+      "appointmentLabel": "Choose an appointment"
+    },
+    "lb": {
+      "label": "Ophtalmologie & Aebetreiung",
+      "title": "Eng kloer Siicht",
+      "emphasis": "op all Schrëtt.",
+      "intro": "Siicht, Brëller a Kontaktlënsen: entdeckt d’Fachberäicher vum Dr M’Hamed EL HIRECH, Aendokter zu Mamer.",
+      "publishedNote": "Eng Ännerung vun der Siicht, eng nei Korrektur oder eng Aekontroll: entdeckt déi verschidde Consultatiounsberäicher. D’Ënnersichungen an d’Behandlunge ginn no Ärer perséinlecher Situatioun gewielt.",
+      "detailsTitle": "Consultatiounsberäicher",
+      "expandLabel": "Méi gewuer ginn",
+      "collapseLabel": "Manner weisen",
+      "items": [
+        {
+          "title": "Allgemeng Ophtalmologie",
+          "text": "Consultatiounen iwwer d’Siicht an d’Gesondheet vun den Aen.",
+          "expanded": [
+            {
+              "label": "Ënnersichung",
+              "text": "Jee nom Grond vum Besuch kann eng Aenënnersichung d’Siicht an d’Gesondheet vun den Aen iwwerpréiwen. Den Dokter entscheet, wéi eng Kontrollë sënnvoll sinn."
+            },
+            {
+              "label": "Weider Betreiung",
+              "text": "Wann e Problem observéiert muss ginn, ginn déi nächst Schrëtt no der Situatioun vum Patient beschwat."
+            }
+          ],
+          "guide": "src/content/cms/guides/eye-examination.json"
+        },
+        {
+          "title": "Ophtalmologie fir Kanner",
+          "text": "Ënnersichung vun der Siicht an der visueller Entwécklung vum Kand.",
+          "expanded": [
+            {
+              "label": "Entwécklung vun der Siicht",
+              "text": "Bei Kanner kann d’Ënnersichung d’Siicht an d’Ausriichtung vun den Aen iwwerpréiwen. Si gëtt dem Alter vum Kand ugepasst."
+            },
+            {
+              "label": "Gespréich mat den Elteren",
+              "text": "D’Eltere kënnen Ännerungen uschwätzen, déi hinnen opgefall sinn, zum Beispill wann en A ofwäicht oder d’Kand net kloer gesäit."
+            }
+          ]
+        },
+        {
+          "title": "Brëller & Kontaktlënsen",
+          "text": "Ënnersichung vum Besoin un enger Siichtkorrektur.",
+          "expanded": [
+            {
+              "label": "D’Siicht verstoen",
+              "text": "Kuerzsiichtegkeet, Wäitsiichtegkeet an Astigmatismus kënnen d’Siicht verschwomme maachen. Eng Ënnersichung hëlleft festzestellen, ob eng Korrektur néideg ass."
+            },
+            {
+              "label": "Eng Korrektur auswielen",
+              "text": "E Brëll oder Kontaktlënse kënnen d’Siicht verbesseren. D’Auswiel an d’Verschreiwung hänke vun der Ënnersichung an de Besoine vun all Persoun of."
+            }
+          ],
+          "guide": "src/content/cms/guides/glasses-contact-lenses.json"
+        },
+        {
+          "title": "Katarakt, Kuerzsiichtegkeet & Schielen",
+          "text": "Ënnersichung, Behandlungsméiglechkeeten a Begleedung bei enger méiglecher Operatioun.",
+          "expanded": [
+            {
+              "label": "Katarakt",
+              "text": "Bei engem Katarakt gëtt déi natierlech Lëns am A dréif, an d’Siicht ka verschwommen ginn. Eng Ënnersichung hëlleft ze entscheeden, ob eng Operatioun a Fro kënnt."
+            },
+            {
+              "label": "Kuerzsiichtegkeet",
+              "text": "Bei Kuerzsiichtegkeet gesäit ee Saachen an der Distanz onschaarf. Jee no Patient kann no enger Ënnersichung eng optesch Korrektur oder eng Operatioun beschwat ginn."
+            },
+            {
+              "label": "Schielen",
+              "text": "Beim Schiele kucken d’Aen net an déi selwecht Richtung. Eng Ënnersichung hëlleft, déi méiglech Behandlungen ze beschwätzen."
+            }
+          ],
+          "guide": "src/content/cms/guides/cataract.json"
+        }
+      ],
+      "visitTitle": "Wëllt Dir Äre Besuch plangen?",
+      "visitIntro": "Kuckt déi fräi Rendez-vousen a wielt déi Reservatiounsplattform, déi Iech passt.",
+      "careNoteTitle": "Eng Betreiung fir Är Situatioun",
+      "careNoteText": "Eng Consultatioun hëlleft, eng Diagnos ze stellen an déi méiglech Behandlungen ze beschwätzen. Wann eng Operatioun a Fro kënnt, erkläert den Dokter Iech hiren Notzen, hir Risiken, de Standuert an d’Nobetreiung. D’Informatiounen op dëser Säit bedeiten net, datt eng Operatioun an der Praxis zu Mamer stattfënnt.",
+      "appointmentLabel": "Rendez-vous auswielen"
+    }
+  },
+  "careGuideUi": {
+    "fr": {
+      "breadcrumb": "Fil d’Ariane",
+      "contents": "Dans cette page",
+      "questions": "Vos questions",
+      "information": "Informations générales pour préparer votre échange avec le médecin. Le contenu ne remplace pas un examen ni un avis adapté à votre situation.",
+      "profile": "Profil public sur Doctena",
+      "source": "Pour approfondir, en anglais",
+      "practical": "Votre consultation à Mamer",
+      "doctor": "Découvrir le Dr M’Hamed EL HIRECH",
+      "practice": "Voir le cabinet à Mamer",
+      "contact": "Préparer votre venue : accès et contact",
+      "related": "Poursuivre votre lecture",
+      "booking": "Parlons de votre vision."
+    },
+    "en": {
+      "breadcrumb": "Breadcrumb",
+      "contents": "On this page",
+      "questions": "Your questions",
+      "information": "General information to help you prepare for a discussion with your doctor. This page cannot replace an examination or advice tailored to you.",
+      "profile": "Public profile on Doctena",
+      "source": "Further reading, in English",
+      "practical": "Your appointment in Mamer",
+      "doctor": "Meet Dr M’Hamed EL HIRECH",
+      "practice": "Explore the practice in Mamer",
+      "contact": "Plan your visit: directions and contact",
+      "related": "Continue reading",
+      "booking": "Let’s talk about your vision."
+    },
+    "lb": {
+      "breadcrumb": "Navigatiounswee",
+      "contents": "Op dëser Säit",
+      "questions": "Är Froen",
+      "information": "Allgemeng Informatiounen, fir d’Gespréich mam Dokter virzebereeden. Dës Säit ersetzt keng Ënnersichung a keng Berodung, déi op Är Situatioun ofgestëmmt ass.",
+      "profile": "Ëffentleche Profil op Doctena",
+      "source": "Weider Informatiounen op Englesch",
+      "practical": "Är Consultatioun zu Mamer",
+      "doctor": "Den Dr M’Hamed EL HIRECH kenneléieren",
+      "practice": "D’Praxis zu Mamer entdecken",
+      "contact": "Äre Besuch virbereeden: Wee a Kontakt",
+      "related": "Weiderliesen",
+      "booking": "Loosst eis iwwer Är Siicht schwätzen."
+    }
+  },
+  "expertiseMeta": {
+    "fr": {
+      "title": "Soins des yeux à Mamer | Ophtalmo Luxembourg",
+      "description": "Ophtalmologie générale et pédiatrique, lunettes et lentilles : découvrez les domaines de consultation du Dr M’Hamed EL HIRECH à Mamer, au Luxembourg."
+    },
+    "en": {
+      "title": "Eye Care in Mamer | Ophtalmo Luxembourg",
+      "description": "Explore general and paediatric ophthalmology, glasses and contact lenses with Dr M’Hamed EL HIRECH in Mamer, Luxembourg. Learn about the areas of care."
+    },
+    "lb": {
+      "title": "Aebetreiung zu Mamer | Ophtalmo Luxembourg",
+      "description": "Aebetreiung fir Erwuessener a Kanner, Brëller a Kontaktlënsen: entdeckt d’Fachberäicher vum Dr M’Hamed EL HIRECH zu Mamer, Lëtzebuerg."
+    }
+  }
+}
