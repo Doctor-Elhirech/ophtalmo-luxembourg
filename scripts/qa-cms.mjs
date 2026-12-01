@@ -126,6 +126,15 @@ try {
   const copy = await json(cms + 'copy/home.json');
   for (const locale of locales) copy.hero[locale].line1 = 'Homepage edit ' + locale;
   await save(cms + 'copy/home.json', copy);
+
+  const reviews = await json(cms + 'reviews.json');
+  reviews.entries.push({
+    reviewer: 'CMS review fixture',
+    url: 'https://example.com/review',
+    quote: { fr: 'Extrait français de test', en: ' ' },
+  });
+  await save(cms + 'reviews.json', reviews);
+
   const details = await json(cms + 'practice.json');
   details.phone = '+352 123 456 789';
   details.whatsappNumber = '';
@@ -162,6 +171,12 @@ try {
   for (const locale of locales) {
     const homepage = await built(home(locale) + 'index.html');
     assert.match(homepage, new RegExp('Homepage edit ' + locale));
+    if (locale === 'fr') {
+      assert.match(homepage, /CMS review fixture/);
+      assert.match(homepage, /Extrait français de test/);
+    } else {
+      assert.doesNotMatch(homepage, /CMS review fixture|Extrait français de test/);
+    }
     assert.match(homepage, /cms-street-reference-800\.webp/);
     assert.match(
       homepage,
