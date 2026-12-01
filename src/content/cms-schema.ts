@@ -1,7 +1,7 @@
 import { z } from 'astro/zod';
 import { locales, type Locale } from './locales';
 
-export const requiredText = z.string().trim().min(1);
+export const requiredText = z.string().trim().min(1, 'Enter a value.');
 export const omittedText = z
   .string()
   .trim()
@@ -9,8 +9,8 @@ export const omittedText = z
   .transform((value) => value ?? '');
 export const slug = z
   .string()
-  .max(100)
-  .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+  .max(100, 'Use at most 100 characters for the web address ending.')
+  .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'Use lowercase letters, numbers and single hyphens.');
 export const order = z
   .number()
   .int()
@@ -34,30 +34,56 @@ export function readPublishedEntries<T extends { order: number }>(
   files: Record<string, unknown>,
   schema: z.ZodType<T>,
 ) {
-  return Object.entries(files)
-    .flatMap(([file, raw]) => {
-      // A new entry can be saved while its content is still being drafted.
-      if (
-        raw &&
-        typeof raw === 'object' &&
-        (!('published' in raw) || raw.published == null || raw.published === false)
-      )
-        return [];
-      const result = schema.safeParse(raw);
-      if (!result.success) throw new Error(file + ': ' + z.prettifyError(result.error));
-      const id = file.slice(file.lastIndexOf('/') + 1, -'.json'.length);
-      return [{ id, ...result.data }];
-    })
-    .sort((first, second) => first.order - second.order || first.id.localeCompare(second.id));
+  const errors: string[] = [];
+  const entries = Object.entries(files).flatMap(([file, raw]) => {
+    // A new entry can be saved while its content is still being drafted.
+    if (
+      raw &&
+      typeof raw === 'object' &&
+      (!('published' in raw) || raw.published == null || raw.published === false)
+    )
+      return [];
+    const result = schema.safeParse(raw);
+    if (!result.success) {
+      errors.push(`${file}\n${z.prettifyError(result.error)}`);
+      return [];
+    }
+    const id = file.slice(file.lastIndexOf('/') + 1, -'.json'.length);
+    return [{ id, ...result.data }];
+  });
+
+  if (errors.length) {
+    throw new Error(
+      'Pages CMS could not publish these entries. Complete the fields listed below or turn off "Show on website".\n\n' +
+        errors.join('\n\n'),
+    );
+  }
+
+  return entries.sort((first, second) => first.order - second.order || first.id.localeCompare(second.id));
 }
 
-export function checkUniqueSlugs<T>(items: T[], getSlug: (item: T, locale: Locale) => string) {
+export function checkUniqueSlugs<T extends { id: string }>(
+  items: T[],
+  collection: string,
+  getSlug: (item: T, locale: Locale) => string,
+) {
+  const errors: string[] = [];
   for (const locale of locales) {
-    const seen = new Set<string>();
+    const seen = new Map<string, string>();
     for (const item of items) {
       const value = getSlug(item, locale);
-      if (seen.has(value)) throw new Error('Duplicate published URL in ' + locale + ': ' + value);
-      seen.add(value);
+      const previous = seen.get(value);
+      if (previous) {
+        errors.push(`${locale}: "${value}" is used by ${previous}.json and ${item.id}.json.`);
+      } else {
+        seen.set(value, item.id);
+      }
     }
+  }
+  if (errors.length) {
+    throw new Error(
+      `Pages CMS could not publish ${collection}. Change one "Web address ending" for each conflict below.\n\n` +
+        errors.join('\n'),
+    );
   }
 }

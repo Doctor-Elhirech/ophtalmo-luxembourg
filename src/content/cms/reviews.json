@@ -7,7 +7,8 @@
         "fr": "J’ai particulièrement apprécié son professionnalisme, sa rigueur et son écoute attentive.",
         "en": "I particularly appreciated his professionalism, thoroughness, and attentive listening skills.",
         "lb": "Ech hu besonnesch seng Professionalitéit, seng Grëndlechkeet a seng Opmierksamkeet geschätzt."
-      }
+      },
+      "rating": 5
     },
     {
       "reviewer": "Aya Ads",
@@ -16,7 +17,8 @@
         "fr": "J’ai consulté pour des douleurs oculaires ; l’ophtalmologue était très compétent et à l’écoute. Je le recommande.",
         "en": "I consulted for eye pain; the ophthalmologist was very competent and attentive; I recommend him.",
         "lb": "Ech war wéinst Aeschmäerzen do. Den Aendokter war ganz kompetent an huet gutt nogelauschtert. Ech kann hie recommandéieren."
-      }
+      },
+      "rating": 5
     },
     {
       "reviewer": "Sadio Dia",
@@ -25,7 +27,8 @@
         "fr": "Excellent docteur, hautement recommandé.",
         "en": "Excellent doctor, highly recommended.",
         "lb": "Exzellente Dokter, immens recommandéiert."
-      }
+      },
+      "rating": 5
     },
     {
       "reviewer": "Mondher Labidi",
@@ -34,7 +37,8 @@
         "fr": "Accueil chaleureux et très professionnel.",
         "en": "Warm welcome and very professional.",
         "lb": "Häerze Wëllkomm an immens professionell."
-      }
+      },
+      "rating": 5
     },
     {
       "reviewer": "Christian Andreolli",
@@ -43,7 +47,8 @@
         "fr": "J’ai eu mon premier rendez-vous hier et je n’ai absolument aucune plainte ! Super professionnel, attentionné et sympathique ! Je le recommande vivement.",
         "en": "I had my first appointment yesterday, and I have absolutely no complaints! Super professional, attentive, and friendly! I highly recommend them.",
         "lb": "Ech war gëschter zum ersten Rendezvous, an ech hu keng eenzeg Kloen! Super professionell, opmierksom a frëndlech! Ech recommandéieren si immens."
-      }
+      },
+      "rating": 5
     },
     {
       "reviewer": "Emma",
@@ -52,7 +57,8 @@
         "fr": "Le médecin spécialiste a fait preuve d’un grand professionnalisme. Il est très patient et gentil. Je recommande à 100%",
         "en": "The specialist doctor demonstrated great professionalism. He is very patient and kind. I recommend him 100%.",
         "lb": "De Fachdokter huet e grousse Professionnalismus gewisen. Hien ass ganz gedëlleg a léif. Ech recommandéieren hien zu 100 %."
-      }
+      },
+      "rating": 5
     }
   ]
 }

@@ -62,10 +62,6 @@ content:
                 label: Provider
                 type: string
                 required: true
-              - name: bookingNote
-                label: Booking Note
-                type: string
-                required: true
               - name: caption
                 label: Caption
                 type: string
@@ -218,9 +214,11 @@ content:
                 type: string
                 required: true
               - name: captions
-                label: Captions
+                label: Homepage gallery captions
                 type: string
+                description: First the building exterior, then the examination room.
                 list:
+                  max: 2
                   collapsible: true
               - name: attribution
                 label: Attribution
@@ -264,29 +262,14 @@ content:
                 type: string
                 required: true
               - name: verifiedTag
-                label: Verified Tag
+                label: Review source badge
                 type: string
                 required: true
               - name: starsAria
-                label: Stars Aria
+                label: Star rating for screen readers
                 type: string
                 required: true
-              - name: pauseLabel
-                label: Pause Label
-                type: string
-                required: true
-              - name: resumeLabel
-                label: Resume Label
-                type: string
-                required: true
-              - name: pauseText
-                label: Pause Text
-                type: string
-                required: true
-              - name: resumeText
-                label: Resume Text
-                type: string
-                required: true
+                description: Keep {{rating}} where the review's star count should appear.
               - name: note
                 label: Note
                 type: text
@@ -794,14 +777,6 @@ content:
                 label: Booking Text
                 type: string
                 required: true
-              - name: doctenaLabel
-                label: Doctena Label
-                type: string
-                required: true
-              - name: doctiproLabel
-                label: Doctipro Label
-                type: string
-                required: true
               - name: phoneTitle
                 label: Phone Title
                 type: string
@@ -1274,7 +1249,7 @@ content:
         label: Show on website
         type: boolean
         default: false
-        description: Turn on after French, English and Luxembourgish are ready. Turn off to take the page down without deleting your work.
+        description: Leave off to save a draft. Before turning on, fill in the title, web address ending and search description in all three languages, and complete any sections you added.
       - name: showInFooter
         label: Add a link at the bottom of the website
         type: boolean
@@ -1294,12 +1269,10 @@ content:
           - name: title
             label: Page title
             type: string
-            required: true
           - name: slug
             label: Web address ending
             type: string
-            required: true
-            description: Use a short name such as patient-information. Changing this changes the public address.
+            description: Use a short name such as patient-information. It must differ from the endings of other published additional pages in this language. Changing it changes the public address.
             options:
               maxlength: 100
             pattern:
@@ -1315,7 +1288,6 @@ content:
           - name: description
             label: Description for search results
             type: text
-            required: true
           - name: sections
             label: Page sections
             description: Add and reorder sections to build your page.
@@ -1327,29 +1299,27 @@ content:
                 label: Formatted text
                 fields:
                   - { name: heading, label: Section heading, type: string }
-                  - { name: body, label: Text, type: rich-text, required: true }
+                  - { name: body, label: Text, type: rich-text }
               - name: photo
                 label: Photo
                 fields:
-                  - { name: image, label: Photo, type: image, required: true }
+                  - { name: image, label: Photo, type: image }
                   - name: alt
                     label: Photo description for screen readers
                     type: string
-                    required: true
                   - { name: caption, label: Caption, type: string }
               - name: faq
                 label: Questions and answers
                 fields:
-                  - { name: heading, label: Section heading, type: string, required: true }
+                  - { name: heading, label: Section heading, type: string }
                   - name: items
                     label: Questions
                     type: object
                     list:
-                      min: 1
                       collapsible: true
                     fields:
-                      - { name: question, label: Question, type: string, required: true }
-                      - { name: answer, label: Answer, type: text, required: true }
+                      - { name: question, label: Question, type: string }
+                      - { name: answer, label: Answer, type: text }
               - name: links
                 label: Links
                 fields:
@@ -1358,21 +1328,19 @@ content:
                     label: Links
                     type: object
                     list:
-                      min: 1
                       collapsible: true
                     fields:
-                      - { name: label, label: Link label, type: string, required: true }
+                      - { name: label, label: Link label, type: string }
                       - name: url
                         label: Link address
                         type: string
-                        required: true
                         pattern:
                           regex: '^(?:https://[^\s]+|/(?!/)[^\s\\]*|#[\w-]+)$'
                           message: Use a link starting with https://, / or #.
               - name: booking
                 label: Booking buttons
                 fields:
-                  - { name: heading, label: Section heading, type: string, required: true }
+                  - { name: heading, label: Section heading, type: string }
                   - { name: text, label: Text above booking buttons, type: text }
   - name: guides
     label: Care guides
@@ -1406,6 +1374,7 @@ content:
         type: boolean
         label: Show on website
         default: false
+        description: Leave off to save a draft. Before turning on, complete the required guide content and add at least one section in French, English and Luxembourgish.
       - name: order
         type: number
         label: List order
@@ -1415,45 +1384,38 @@ content:
         type: object
         fields:
           - name: slug
-            label: Slug
+            label: Web address ending
             type: string
-            required: true
-            description: Lowercase letters, numbers and hyphens. Changing it changes the public address.
+            description: Use lowercase letters, numbers and single hyphens. It must differ from the endings of other published care guides in this language. Changing it changes the public address.
+            options:
+              maxlength: 100
             pattern:
               regex: ^[a-z0-9]+(?:-[a-z0-9]+)*$
               message: Use lowercase letters, numbers and hyphens.
           - name: title
             label: Title
             type: string
-            required: true
           - name: description
             label: Description
             type: text
-            required: true
           - name: name
             label: Website name
             type: string
-            required: true
           - name: heroLabel
             label: Small label above the title
             type: string
-            required: true
           - name: heroTitle
             label: Main title
             type: string
-            required: true
           - name: heroEmphasis
             label: Italic title line
             type: string
-            required: true
           - name: intro
             label: Introduction
             type: text
-            required: true
           - name: profileNote
             label: Note above the public profile link
             type: text
-            required: true
           - name: sections
             label: Sections
             type: object
@@ -1461,7 +1423,6 @@ content:
               - name: heading
                 label: Heading
                 type: string
-                required: true
               - name: paragraphs
                 label: Paragraphs
                 type: text
@@ -1474,11 +1435,9 @@ content:
                   - name: label
                     label: Label
                     type: string
-                    required: true
                   - name: url
                     label: Link
                     type: text
-                    required: true
                     pattern:
                       regex: ^https://[^\s]+$
                       message: Enter a link starting with https://.
@@ -1496,11 +1455,9 @@ content:
               - name: question
                 label: Question
                 type: string
-                required: true
               - name: answer
                 label: Answer
                 type: text
-                required: true
               - name: source
                 label: Source
                 type: object
@@ -1508,11 +1465,9 @@ content:
                   - name: label
                     label: Label
                     type: string
-                    required: true
                   - name: url
                     label: Link
                     type: string
-                    required: true
                     pattern:
                       regex: ^https://[^\s]+$
                       message: Enter a link starting with https://.
@@ -1521,7 +1476,6 @@ content:
           - name: bookingIntro
             label: Booking introduction
             type: text
-            required: true
         localized: true
   - name: extras
     type: group
@@ -1760,6 +1714,14 @@ content:
                 pattern:
                   regex: ^https://[^\s]+$
                   message: Enter a link starting with https://.
+              - name: rating
+                label: Google star rating
+                type: number
+                description: Enter the review's actual rating from 1 to 5. Leave blank to show the excerpt without stars.
+                options:
+                  min: 1
+                  max: 5
+                  step: 1
               - name: quote
                 label: Review excerpt
                 type: text

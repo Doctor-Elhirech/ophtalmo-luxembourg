@@ -42,6 +42,7 @@ const localize = (fn) => Object.fromEntries(locales.map((locale) => [locale, fn(
 const home = (locale) => (locale === 'fr' ? '' : locale + '/');
 const pageRoute = (locale) => home(locale) + 'pages/cms-example-' + locale + '/';
 const pathToPage = cms + 'pages/cms-example.json';
+const duplicatePage = cms + 'pages/cms-duplicate.json';
 const originalGuide = cms + 'guides/cataract.json';
 const addedGuide = cms + 'guides/cms-guide.json';
 
@@ -50,12 +51,21 @@ function runNode(args) {
     cwd: fixture,
     env,
     encoding: 'utf8',
+    stdio: 'pipe',
     timeout: 180_000,
   });
 }
 
 function build() {
   return runNode([resolve(root, 'node_modules/astro/bin/astro.mjs'), 'build']);
+}
+
+function expectPublishError(...messages) {
+  assert.throws(build, (error) => {
+    const output = String(error.stderr) + String(error.stdout);
+    for (const message of messages) assert.match(output, message);
+    return true;
+  });
 }
 
 async function missing(path) {
@@ -70,11 +80,22 @@ try {
   );
   const editors = config.content.flatMap((entry) => entry.items ?? [entry]);
   for (const { path } of editors) await access(join(root, path));
+  const homeFields = editors.find(({ name }) => name === 'home').fields;
+  const fieldsOf = (group) => homeFields.find(({ name }) => name === group).fields;
+  assert.ok(!fieldsOf('hero').some(({ name }) => name === 'bookingNote'));
+  assert.ok(!fieldsOf('reviews').some(({ name }) => /^(pause|resume)/.test(name)));
+  const captions = fieldsOf('practiceSection').find(({ name }) => name === 'captions');
+  assert.equal(captions.list.max, 2);
+  const contactFields = editors.find(({ name }) => name === 'contact').fields;
+  const bookingFields = contactFields.find(({ name }) => name === 'contactPage').fields;
+  assert.ok(!bookingFields.some(({ name }) => /^(doctena|doctipro)Label$/.test(name)));
   for (const name of ['extra-pages', 'guides']) {
     const editor = editors.find((entry) => entry.name === name);
     assert.equal(editor.operations.create, true);
     assert.equal(editor.operations.delete, true);
     assert.equal(editor.i18n.scheme, 'fields');
+    const entry = editor.fields.find(({ name }) => name === 'translation');
+    assert.ok(entry.fields.every((field) => !field.required));
   }
 
   await Promise.all(
@@ -118,20 +139,30 @@ try {
     })),
   };
   await save(pathToPage, { label: page.label, published: false });
+  await save(addedGuide, { label: 'CMS guide draft', published: false });
   build();
   await missing(pageRoute('fr') + 'index.html');
   assert.doesNotMatch(await built('sitemap.xml'), /cms-example/);
   assert.match(await built('index.html'), /data-analytics-consent/);
 
   const copy = await json(cms + 'copy/home.json');
-  for (const locale of locales) copy.hero[locale].line1 = 'Homepage edit ' + locale;
+  for (const locale of locales) {
+    copy.hero[locale].line1 = 'Homepage edit ' + locale;
+    assert.equal(copy.practiceSection[locale].captions.length, captions.list.max);
+  }
   await save(cms + 'copy/home.json', copy);
 
   const reviews = await json(cms + 'reviews.json');
   reviews.entries.push({
     reviewer: 'CMS review fixture',
     url: 'https://example.com/review',
+    rating: 4,
     quote: { fr: 'Extrait français de test', en: ' ' },
+  });
+  reviews.entries.push({
+    reviewer: 'Unrated CMS review',
+    url: 'https://example.com/unrated-review',
+    quote: { en: 'An excerpt without a saved rating.' },
   });
   await save(cms + 'reviews.json', reviews);
 
@@ -156,8 +187,23 @@ try {
   runNode(['scripts/prepare-images.mjs']);
 
   page.published = true;
+  await save(pathToPage, {
+    ...page,
+    translation: { ...page.translation, lb: { ...page.translation.lb, title: '' } },
+  });
+  expectPublishError(/cms-example\.json/, /translation\.lb\.title/, /Enter a value/);
   await save(pathToPage, page);
   const guide = await json(originalGuide);
+  await save(duplicatePage, { ...page, label: 'Duplicate CMS page' });
+  expectPublishError(/Additional pages/, /en: "cms-example-en"/, /cms-example\.json/, /cms-duplicate\.json/);
+  await unlink(join(fixture, duplicatePage));
+  await save(addedGuide, {
+    ...guide,
+    translation: { ...guide.translation, fr: { ...guide.translation.fr, sections: [] } },
+  });
+  expectPublishError(/cms-guide\.json/, /translation\.fr\.sections/, /Add at least one guide section/);
+  await save(addedGuide, { ...guide, label: 'Duplicate CMS guide' });
+  expectPublishError(/Care guides/, /en: "cataract"/, /cataract\.json/, /cms-guide\.json/);
   for (const locale of locales) guide.translation[locale].slug = 'cms-guide-' + locale;
   await save(addedGuide, { ...guide, label: 'CMS guide', order: 10 });
   await unlink(join(fixture, originalGuide));
@@ -172,10 +218,21 @@ try {
     const homepage = await built(home(locale) + 'index.html');
     assert.match(homepage, new RegExp('Homepage edit ' + locale));
     if (locale === 'fr') {
-      assert.match(homepage, /CMS review fixture/);
-      assert.match(homepage, /Extrait français de test/);
+      const cards = [...homepage.matchAll(/<figure class="review-card"[^>]*>[\s\S]*?<\/figure>/g)];
+      const rated = cards.find(([card]) => card.includes('CMS review fixture'))?.[0];
+      assert.ok(rated);
+      assert.match(rated, /Extrait français de test/);
+      assert.match(rated, /aria-label="4 étoiles sur 5"/);
+      assert.equal([...rated.matchAll(/class="star-svg"/g)].length, 4);
+      assert.equal([...rated.matchAll(/class="star-mini"/g)].length, 4);
     } else {
       assert.doesNotMatch(homepage, /CMS review fixture|Extrait français de test/);
+    }
+    if (locale === 'en') {
+      const cards = [...homepage.matchAll(/<figure class="review-card"[^>]*>[\s\S]*?<\/figure>/g)];
+      const unrated = cards.find(([card]) => card.includes('Unrated CMS review'))?.[0];
+      assert.ok(unrated);
+      assert.doesNotMatch(unrated, /star-svg|star-mini|Verified Google review/);
     }
     assert.match(homepage, /cms-street-reference-800\.webp/);
     assert.match(
