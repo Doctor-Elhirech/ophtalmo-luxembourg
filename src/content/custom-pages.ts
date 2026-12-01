@@ -65,7 +65,7 @@ const pageSchema = z.object({
 
 const files = import.meta.glob('./cms/pages/*.json', { eager: true, import: 'default' });
 export const customPages = readPublishedEntries(files, pageSchema);
-checkUniqueSlugs(customPages, (page, locale) => page.translation[locale].slug);
+checkUniqueSlugs(customPages, 'Additional pages', (page, locale) => page.translation[locale].slug);
 
 export type PublishedPage = (typeof customPages)[number];
 export const customHomepage = customPages.find(

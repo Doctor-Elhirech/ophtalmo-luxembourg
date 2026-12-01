@@ -30,7 +30,7 @@ const guideContent = z.object({
         source,
       }),
     )
-    .min(1),
+    .min(1, 'Add at least one guide section.'),
   questions: z
     .array(z.object({ question: requiredText, answer: requiredText, source }))
     .default([]),
@@ -45,7 +45,7 @@ const guideSchema = z.object({
 
 const files = import.meta.glob('./cms/guides/*.json', { eager: true, import: 'default' });
 export const publishedGuides = readPublishedEntries(files, guideSchema);
-checkUniqueSlugs(publishedGuides, (guide, locale) => guide.translation[locale].slug);
+checkUniqueSlugs(publishedGuides, 'Care guides', (guide, locale) => guide.translation[locale].slug);
 export type PublishedGuide = (typeof publishedGuides)[number];
 export const careGuidePath = (locale: Locale, guide: PublishedGuide) =>
   localePath(locale, 'expertise') + guide.translation[locale].slug + '/';

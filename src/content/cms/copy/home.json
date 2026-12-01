@@ -218,8 +218,7 @@
       "view": "Voir les photographies",
       "captions": [
         "La façade",
-        "La salle d’examen",
-        "Un autre regard sur le cabinet"
+        "La salle d’examen"
       ],
       "attribution": "Photographies du cabinet fournies depuis Google Maps"
     },
@@ -232,8 +231,7 @@
       "view": "View the photographs",
       "captions": [
         "The facade",
-        "The examination room",
-        "Another view of the practice"
+        "The examination room"
       ],
       "attribution": "Practice photographs supplied from Google Maps"
     },
@@ -246,8 +244,7 @@
       "view": "Fotoen ukucken",
       "captions": [
         "D’Fassad",
-        "Den Ënnersichungsraum",
-        "Eng aner Vue op d’Praxis"
+        "Den Ënnersichungsraum"
       ],
       "attribution": "Fotoe vun der Praxis iwwer Google Maps zur Verfügung gestallt"
     }
@@ -262,8 +259,8 @@
       "ratingLabel": "Avis Google",
       "liveAction": "Voir les avis actuels sur Google Maps",
       "source": "Avis Google",
-      "verifiedTag": "Avis vérifié Google",
-      "starsAria": "5 étoiles sur 5",
+      "verifiedTag": "Avis Google",
+      "starsAria": "{{rating}} étoiles sur 5",
       "pauseLabel": "Mettre en pause le défilement automatique",
       "resumeLabel": "Reprendre le défilement automatique",
       "pauseText": "Pause",
@@ -279,8 +276,8 @@
       "ratingLabel": "Google reviews",
       "liveAction": "See current reviews on Google Maps",
       "source": "Google review",
-      "verifiedTag": "Verified Google review",
-      "starsAria": "5 out of 5 stars",
+      "verifiedTag": "Google review",
+      "starsAria": "{{rating}} out of 5 stars",
       "pauseLabel": "Pause automatic scrolling",
       "resumeLabel": "Resume automatic scrolling",
       "pauseText": "Pause",
@@ -296,8 +293,8 @@
       "ratingLabel": "Google-Bewäertungen",
       "liveAction": "Aktuell Bewäertungen op Google Maps kucken",
       "source": "Google-Bewäertung",
-      "verifiedTag": "Verifizéiert Google-Bewäertung",
-      "starsAria": "5 vu 5 Stären",
+      "verifiedTag": "Google-Bewäertung",
+      "starsAria": "{{rating}} vu 5 Stären",
       "pauseLabel": "Automatescht Scrollen pauséieren",
       "resumeLabel": "Automatescht Scrollen weiderféieren",
       "pauseText": "Paus",
