@@ -9,13 +9,11 @@ interface Props {
 
 const { t, locale } = Astro.props;
 
-// Duplicate quotes to ensure seamless continuous right-to-left marquee on all screen sizes
-const reviewList = (reviews.entries ?? []).map(({ quote, reviewer, url }) => ({
-  quote: quote[locale],
-  reviewer,
-  url,
-  initial: reviewer.charAt(0),
-}));
+const reviewList = (reviews.entries ?? []).flatMap(({ quote, reviewer, url }) => {
+  const excerpt = quote?.[locale];
+  if (!excerpt?.trim()) return [];
+  return [{ quote: excerpt, reviewer, url, initial: reviewer.charAt(0) }];
+});
 
 // Two full sets ensure mathematical seamless loop at -100% translation
 const animate = reviewList.length >= 5;

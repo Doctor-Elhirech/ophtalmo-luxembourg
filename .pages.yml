@@ -721,10 +721,6 @@ content:
             label: Image descriptions
             type: object
             fields:
-              - name: exteriorWide
-                label: Exterior Wide
-                type: string
-                required: true
               - name: exterior
                 label: Exterior
                 type: string
@@ -1730,10 +1726,6 @@ content:
             description: Leave empty to use the original photo.
           - name: exterior
             label: Building exterior
-            type: image
-            description: Leave empty to use the original photo.
-          - name: exteriorWide
-            label: Wide exterior photo
             type: image
             description: Leave empty to use the original photo.
           - name: entranceDetail
