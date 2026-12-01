@@ -53,6 +53,13 @@
         "en": "The specialist doctor demonstrated great professionalism. He is very patient and kind. I recommend him 100%.",
         "lb": "De Fachdokter huet e grousse Professionnalismus gewisen. Hien ass ganz gedëlleg a léif. Ech recommandéieren hien zu 100 %."
       }
+    },
+    {
+      "quote": {
+        "fr": "Ceci est un avis de test pour vérifier son affichage dans l’aperçu privé."
+      },
+      "reviewer": "TEST REVIEW",
+      "url": "https://www.google.com/maps"
     }
   ]
 }
